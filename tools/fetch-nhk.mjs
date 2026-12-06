@@ -141,8 +141,10 @@ async function attachBodies(items, max) {
 }
 
 async function main() {
-  const [latest, sports, science, topicItems, googleItems, seedRaw] = await Promise.all([
-    rssFirst(rssUrls(0), 20),
+  // No general "latest news" section: Duke asked to keep the page kids-focused
+  // (2026-12-06), so cat0 is no longer fetched. Sports / science stay.
+  const latest = [];
+  const [sports, science, topicItems, googleItems, seedRaw] = await Promise.all([
     rssFirst(rssUrls(7), 6),
     rssFirst(rssUrls(3), 6),
     kodomoFromTopic(),
@@ -157,18 +159,20 @@ async function main() {
     const key = it.title.replace(/\s+/g, '');
     if (!byTitle.has(key)) byTitle.set(key, it);
   }
-  const kodomo = [...byTitle.values()].slice(0, 20);
+  // Newest first; undated items (topic-page finds) keep their order at the end.
+  const kodomo = [...byTitle.values()]
+    .sort((a, b) => (b.date ? Date.parse(b.date) : 0) - (a.date ? Date.parse(a.date) : 0))
+    .slice(0, 20);
 
   // Best-effort full text so the Scribe page can show articles in its reader
   // without sending the reader to NHK. NHK blocks many automated requests,
   // so whatever succeeds is stored; the page falls back to summaries + the
   // official link for the rest.
   await attachBodies(kodomo, 14);
-  await attachBodies(latest, 8);
   await attachBodies(sports, 4);
   await attachBodies(science, 4);
 
-  if (!latest.length && !kodomo.length) {
+  if (!kodomo.length && !sports.length && !science.length) {
     console.error('All sources failed; keeping previous nhk-news.json');
     process.exit(1);
   }

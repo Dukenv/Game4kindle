@@ -45,9 +45,15 @@
   }
   function render(data) {
     DATA = data; FLAT = [];
+    // Kids news first, newest first; undated items keep their order at the end.
+    var kodomo = (data.kodomo || []).slice(0);
+    kodomo.sort(function (a, b) {
+      var ta = a.date ? new Date(a.date).getTime() : 0;
+      var tb = b.date ? new Date(b.date).getTime() : 0;
+      return tb - ta;
+    });
     var h = '';
-    h += sectionHtml('こどもニュース', 'NHKが子ども向けに書いた記事', data.kodomo, false);
-    h += sectionHtml('最新のニュース', 'NHK 主要ニュース（新しい順）', data.latest, true);
+    h += sectionHtml('こどもニュース', 'NHKが子ども向けに書いた記事（新しい順）', kodomo, false);
     h += sectionHtml('スポーツ', '', data.sports, true);
     h += sectionHtml('科学・文化', '', data.science, true);
     root.innerHTML = h || '<div class="err">ニュースがまだ届いていません。少し待ってから「更新する」を押してください。</div>';
