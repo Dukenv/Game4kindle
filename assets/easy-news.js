@@ -53,7 +53,10 @@
       return tb - ta;
     });
     for (var j = 0; j < arts.length; j++) {
-      if (!arts[j].description) arts[j].description = arts[j].summary || (arts[j].body && arts[j].body.length ? arts[j].body[0] : '');
+      if (!arts[j].description) {
+        if (arts[j].summary) { var parts = arts[j].summary.split('。'); arts[j].description = parts.slice(0, 2).join('。') + (parts.length > 2 ? '。' : ''); }
+        else if (arts[j].body && arts[j].body.length) arts[j].description = arts[j].body[0];
+      }
     }
     var h = sectionHtml('新しいニュース', 'NHKがやさしい日本語で書いた記事（新しい順）', arts, false);
     root.innerHTML = h || '<div class="err">ニュースがまだ届いていません。少し待ってから「更新する」を押してください。</div>';
