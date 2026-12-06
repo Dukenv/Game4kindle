@@ -162,7 +162,7 @@
     h += '<h1 class="rtitle">' + esc(it.title) + '</h1>';
     if (it.image) h += '<img class="rimg" src="' + esc(it.image) + '" alt="">';
     h += '<div class="rstatus" id="reader-status">本文を読み込み中…</div>';
-    if (it.summary) h += '<div class="rbody"><p><strong>【要約】</strong>' + esc(it.summary) + '</p></div>';
+    if (it.summary) h += '<div class="rbody"><p>' + esc(it.summary) + '</p></div>';
     h += '<div class="rbody" id="reader-body">';
     if (!it.summary && it.body && it.body.length) {
       for (var b = 0; b < it.body.length; b++) h += '<p>' + esc(it.body[b]) + '</p>';
