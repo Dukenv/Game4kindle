@@ -126,7 +126,8 @@
         return;
       }
       var st = steps[i++];
-      xhrGet(st.u, 9000, function (text) {
+      statusEl.innerHTML = '本文を読み込み中…（' + i + '/3）';
+      xhrGet(st.u, 6000, function (text) {
         var paras = null;
         if (text) { try { paras = st.f(text, it.title); } catch (e) { paras = null; } }
         if (paras && paras.length) {
