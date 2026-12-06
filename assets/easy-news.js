@@ -24,8 +24,9 @@
     if (isNaN(d.getTime())) return '';
     var j = new Date(d.getTime() + (9 * 60 + d.getTimezoneOffset()) * 60000);
     var hh = j.getHours(), mm = j.getMinutes();
-    return j.getFullYear() + '年' + (j.getMonth() + 1) + '月' + j.getDate() + '日 ' +
-      hh + ':' + (mm < 10 ? '0' : '') + mm;
+    var base = j.getFullYear() + '年' + (j.getMonth() + 1) + '月' + j.getDate() + '日';
+    if (hh === 0 && mm === 0) return base; // date-only items (sitemap gives no time)
+    return base + ' ' + hh + ':' + (mm < 10 ? '0' : '') + mm;
   }
   function itemHtml(it, idx, plain) {
     var h = '<a class="item' + (plain ? ' plain' : '') + '" href="#" data-idx="' + idx + '">';
