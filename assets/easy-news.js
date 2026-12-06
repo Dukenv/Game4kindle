@@ -164,9 +164,9 @@
     h += '<div class="rstatus" id="reader-status">本文を読み込み中…</div>';
     if (it.summary) h += '<div class="rbody"><p><strong>【要約】</strong>' + esc(it.summary) + '</p></div>';
     h += '<div class="rbody" id="reader-body">';
-    if (it.body && it.body.length) {
+    if (!it.summary && it.body && it.body.length) {
       for (var b = 0; b < it.body.length; b++) h += '<p>' + esc(it.body[b]) + '</p>';
-    } else if (it.description) h += '<p>' + esc(it.description) + '</p>';
+    } else if (!it.summary && it.description) h += '<p>' + esc(it.description) + '</p>';
     h += '</div>';
     h += '<a class="official" href="' + esc(it.url) + '">NHK公式で開く →</a>';
     h += '<button class="backbtn" id="reader-back2" type="button">← 一覧にもどる</button>';
@@ -182,7 +182,7 @@
     };
     document.getElementById('reader-back').onclick = back;
     document.getElementById('reader-back2').onclick = back;
-    if (it.body && it.body.length) {
+    if (!it.summary && it.body && it.body.length) {
       document.getElementById('reader-status').innerHTML = '出典：NHK（記事の冒頭をこのページで表示しています。全文は公式で読めます）';
     } else {
       tryFetchBody(it, document.getElementById('reader-status'), document.getElementById('reader-body'));
