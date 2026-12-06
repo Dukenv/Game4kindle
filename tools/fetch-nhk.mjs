@@ -5,8 +5,9 @@
 //
 // Sources (all official NHK feeds first):
 //   latest  : NHK RSS cat0  (new n-data endpoint, legacy www3 mirror as fallback)
-//   sports  : NHK RSS cat5
-//   science : NHK RSS cat6
+//   sports  : NHK RSS cat7  (cat5/cat6 changed: NHK reorganised feeds Dec 2026 —
+//             cat5 is now 経済, cat6 is now 国際; verified 2026-12-04)
+//   science : NHK RSS cat3  (科学・文化)
 //   kodomo  : the "こどもニュース" topic page HTML when NHK lets us read it,
 //             then Google News search results for NHK kids news,
 //             then tools/kodomo-seed.json (hand-verified article URLs).
@@ -135,8 +136,8 @@ async function attachBodies(items, max) {
 async function main() {
   const [latest, sports, science, topicItems, googleItems, seedRaw] = await Promise.all([
     rssFirst(rssUrls(0), 20),
-    rssFirst(rssUrls(5), 6),
-    rssFirst(rssUrls(6), 6),
+    rssFirst(rssUrls(7), 6),
+    rssFirst(rssUrls(3), 6),
     kodomoFromTopic(),
     kodomoFromGoogleNews(),
     readFile(SEED, 'utf8').catch(() => '[]'),
