@@ -74,10 +74,13 @@
       .replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
   }
   var BAD = ['関連リンク', 'プライバシー', '利用規約', 'NHKについて', '受信料', 'ご意見・お問い合わせ',
-    'Copyright', 'All rights reserved', '天気予報・防災情報', '新着ニュース', '深掘りコンテンツ', '動画を見る'];
+    'Copyright', 'All rights reserved', '天気予報・防災情報', '新着ニュース', '深掘りコンテンツ', '動画を見る',
+    'ご利用意向の確認', 'ご利用にあたって', 'このページを見るには', 'ニュース一覧', 'matchMedia', '(() =>', 'const ', 'function(',
+    'Title:', 'URL Source:', 'Published Time:', 'Markdown Content:'];
   function goodPara(p, title) {
-    if (p.length < 40) return false;
+    if (p.length < 40 || p.length > 600) return false;
     if (p === title) return false;
+    if (p.indexOf('。') < 0) return false;
     for (var i = 0; i < BAD.length; i++) if (p.indexOf(BAD[i]) >= 0) return false;
     return true;
   }
@@ -89,7 +92,7 @@
       seen[p] = 1; out.push(p); total += p.length;
       if (out.length >= 60) break;
     }
-    return total >= 300 ? out : null;
+    return total >= 200 ? out : null;
   }
   function extractFromText(text, title) {
     var lines = String(text || '').split(/\n+/, 200), out = [], total = 0;
@@ -99,7 +102,7 @@
       if (p.charAt(0) === '#' || p.charAt(0) === '[' || p.charAt(0) === '!') continue;
       out.push(p); total += p.length;
     }
-    return total >= 300 ? out : null;
+    return total >= 200 ? out : null;
   }
   function xhrGet(url, ms, cb) {
     var xhr = new XMLHttpRequest(), done = false;

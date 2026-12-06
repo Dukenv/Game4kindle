@@ -103,7 +103,15 @@ async function kodomoFromGoogleNews() {  const q = encodeURIComponent('site:news
 }
 
 const BAD_PARA = ['関連リンク', 'プライバシー', '利用規約', 'NHKについて', '受信料', 'ご意見・お問い合わせ',
-  'Copyright', 'All rights reserved', '天気予報・防災情報', '新着ニュース', '深掘りコンテンツ', '動画を見る'];
+  'Copyright', 'All rights reserved', '天気予報・防災情報', '新着ニュース', '深掘りコンテンツ', '動画を見る',
+  'ご利用意向の確認', 'ご利用にあたって', 'このページを見るには', 'ニュース一覧', 'matchMedia', '(() =>', 'const ', 'function('];
+function goodBodyPara(p, title) {
+  if (p.length < 40 || p.length > 600) return false;
+  if (p === title) return false;
+  if (BAD_PARA.some(b => p.includes(b))) return false;
+  if (!p.includes('。')) return false;
+  return true;
+}
 function extractBody(html, title) {
   const out = [];
   const seen = new Set();
@@ -111,12 +119,11 @@ function extractBody(html, title) {
   let m, total = 0;
   while ((m = re.exec(html))) {
     const p = cleanText(m[1]);
-    if (p.length < 40 || p === title || seen.has(p)) continue;
-    if (BAD_PARA.some(b => p.includes(b))) continue;
+    if (!goodBodyPara(p, title) || seen.has(p)) continue;
     seen.add(p); out.push(p); total += p.length;
     if (out.length >= 14) break;
   }
-  return total >= 300 ? out : null;
+  return total >= 200 ? out : null;
 }
 async function attachBodies(items, max) {
   let done = 0;
