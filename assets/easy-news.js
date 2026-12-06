@@ -54,8 +54,9 @@
     });
     for (var j = 0; j < arts.length; j++) {
       if (!arts[j].description) {
-        if (arts[j].summary) { var parts = arts[j].summary.split('。'); arts[j].description = parts.slice(0, 2).join('。') + (parts.length > 2 ? '。' : ''); }
-        else if (arts[j].body && arts[j].body.length) arts[j].description = arts[j].body[0];
+        var lead = (arts[j].body && arts[j].body.length) ? arts[j].body[0] : (arts[j].summary || '');
+        var cut = lead.indexOf('。');
+        arts[j].description = cut >= 0 ? lead.slice(0, cut + 1) : lead;
       }
     }
     var h = sectionHtml('新しいニュース', 'NHKがやさしい日本語で書いた記事（新しい順）', arts, false);
@@ -159,6 +160,7 @@
     h += '<div class="rdate">' + esc(fmtDate(it.date)) +
       (it.section ? '　' + esc(it.section) : '') + '</div>';
     h += '<h1 class="rtitle">' + esc(it.title) + '</h1>';
+    if (it.image) h += '<img class="rimg" src="' + esc(it.image) + '" alt="">';
     h += '<div class="rstatus" id="reader-status">本文を読み込み中…</div>';
     if (it.summary) h += '<div class="rbody"><p><strong>【要約】</strong>' + esc(it.summary) + '</p></div>';
     h += '<div class="rbody" id="reader-body">';

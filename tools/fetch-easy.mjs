@@ -49,6 +49,8 @@ async function fetchArticle(item) {
   const title = tm ? decodeEntities(tm[1]).replace(/\s*\|\s*NHKやさしいことばニュース\s*$/, '').trim() : '';
   if (!title) return null;
   const dm = html.match(/<meta name="description" content="([\s\S]*?)"/);
+  const im = html.match(/<meta property="og:image" content="([^"]*)"/);
+  const image = im ? im[1] : '';
   let body = [];
   if (dm) {
     body = decodeEntities(dm[1])
@@ -57,7 +59,7 @@ async function fetchArticle(item) {
     // NHK truncates the description mid-sentence; drop a dangling final fragment.
     while (body.length > 1 && !/[。！？」）]$/.test(body[body.length - 1])) body.pop();
   }
-  return { title, url: item.link, date: item.date, body };
+  return { title, url: item.link, date: item.date, image, body };
 }
 
 async function main() {
@@ -87,7 +89,8 @@ async function main() {
     for (const a of articles) a.summary = '';
   }
   if (prev && prev.articles && prev.articles[0] && prev.articles[0].url === articles[0].url
-      && prev.articles.length === articles.length) {
+      && prev.articles.length === articles.length
+      && prev.articles.every(a => a.image)) {
     console.log('No change in the article list; file left untouched.');
     return;
   }
