@@ -53,7 +53,7 @@
       return tb - ta;
     });
     for (var j = 0; j < arts.length; j++) {
-      if (!arts[j].description && arts[j].body && arts[j].body.length) arts[j].description = arts[j].body[0];
+      if (!arts[j].description) arts[j].description = arts[j].summary || (arts[j].body && arts[j].body.length ? arts[j].body[0] : '');
     }
     var h = sectionHtml('新しいニュース', 'NHKがやさしい日本語で書いた記事（新しい順）', arts, false);
     root.innerHTML = h || '<div class="err">ニュースがまだ届いていません。少し待ってから「更新する」を押してください。</div>';
@@ -157,6 +157,7 @@
       (it.section ? '　' + esc(it.section) : '') + '</div>';
     h += '<h1 class="rtitle">' + esc(it.title) + '</h1>';
     h += '<div class="rstatus" id="reader-status">本文を読み込み中…</div>';
+    if (it.summary) h += '<div class="rbody"><p><strong>【要約】</strong>' + esc(it.summary) + '</p></div>';
     h += '<div class="rbody" id="reader-body">';
     if (it.body && it.body.length) {
       for (var b = 0; b < it.body.length; b++) h += '<p>' + esc(it.body[b]) + '</p>';
@@ -177,7 +178,7 @@
     document.getElementById('reader-back').onclick = back;
     document.getElementById('reader-back2').onclick = back;
     if (it.body && it.body.length) {
-      document.getElementById('reader-status').innerHTML = '出典：NHK（記事の冒頭・要約をこのページで表示しています。全文は公式で読めます）';
+      document.getElementById('reader-status').innerHTML = '出典：NHK（記事の冒頭をこのページで表示しています。全文は公式で読めます）';
     } else {
       tryFetchBody(it, document.getElementById('reader-status'), document.getElementById('reader-body'));
     }

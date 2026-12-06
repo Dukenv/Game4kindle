@@ -79,6 +79,13 @@ async function main() {
   const data = { updatedAt: new Date().toISOString(), articles };
   let prev = null;
   try { prev = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
+  // Carry over hand-written summaries (matched by URL) so a refresh keeps them.
+  if (prev && prev.articles) {
+    const byUrl = new Map(prev.articles.map(a => [a.url, a.summary || '']));
+    for (const a of articles) a.summary = byUrl.get(a.url) || '';
+  } else {
+    for (const a of articles) a.summary = '';
+  }
   if (prev && prev.articles && prev.articles[0] && prev.articles[0].url === articles[0].url
       && prev.articles.length === articles.length) {
     console.log('No change in the article list; file left untouched.');
