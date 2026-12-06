@@ -135,7 +135,7 @@
     var i = 0;
     function next() {
       if (i >= steps.length) {
-        statusEl.innerHTML = '本文を自動で取り込めませんでした。上の要約と、NHK公式ページで続きが読めます。';
+        statusEl.style.display = 'none';
         return;
       }
       var st = steps[i++];
