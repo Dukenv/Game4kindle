@@ -1,0 +1,38 @@
+name: NHK news update
+
+# Refreshes the news data for both Kindle Scribe pages:
+#   nhk.html  -> assets/nhk-news.json  (tools/fetch-nhk.mjs)
+#   easy.html -> assets/easy-news.json (tools/fetch-easy.mjs)
+# NOTE: new easy articles arrive with title/photo/lead automatically;
+# the hand-written 6-sentence summaries are added separately by Muse.
+on:
+  schedule:
+    - cron: '15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch NHK kids news
+        run: node tools/fetch-nhk.mjs
+      - name: Fetch NHK easy news
+        run: node tools/fetch-easy.mjs
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- assets/nhk-news.json assets/easy-news.json; then
+            echo "no changes"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add assets/nhk-news.json assets/easy-news.json
+            git commit -m "Update NHK news"
+            git push
+          fi
