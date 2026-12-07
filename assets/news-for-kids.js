@@ -32,7 +32,7 @@
   function itemHtml(it, idx) {
     var h = '<a class="item' + (it.image ? ' hasimg' : '') + '" href="#" data-idx="' + idx + '">';
     h += '<div class="date">' + esc(fmtDate(it.date)) + (it.source ? '<span class="src">' + esc(it.source) + '</span>' : '') + '</div>';
-    h += '<div class="ttl">' + esc(it.title) + '</div>';
+    h += '<div class="title">' + esc(it.title) + '</div>';
     if (it.lead) h += '<div class="desc">' + esc(it.lead) + '</div>';
     h += '<div class="read">このページで読む →</div>';
     if (it.image) h += '<img class="thumb" src="' + esc(it.image) + '" alt="">';
@@ -61,6 +61,7 @@
     h += '<h2 class="rtitle">' + esc(it.title) + '</h2>';
     var paras = String(it.summary || '').split('\n');
     h += '<div class="rbody">';
+    if (it.image) h += '<figure class="rfig"><img src="' + esc(it.image) + '" alt=""><figcaption>写真：' + esc(it.source || '') + '</figcaption></figure>';
     for (var i = 0; i < paras.length; i++) if (paras[i]) h += '<p>' + richText(paras[i]) + '</p>';
     h += '</div>';
     if (it.words && it.words.length) {
@@ -71,7 +72,6 @@
       }
       h += '</div>';
     }
-    if (it.image) h += '<img class="rimg" src="' + esc(it.image) + '" alt="">';
     h += '<a class="official" href="' + esc(it.url) + '">元の記事を読む →</a>';
     h += '<a class="backbtn" href="#" id="reader-back2">← 一覧にもどる</a>';
     readerEl.innerHTML = h;
