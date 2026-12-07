@@ -18,6 +18,8 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;');
   }
+  // Summary text may carry furigana as <ruby>kanji<rt>yomi</rt></ruby>; escape everything else.
+  function richText(s) { return esc(s).replace(/&lt;ruby&gt;/g, '<ruby>').replace(/&lt;\/ruby&gt;/g, '</ruby>').replace(/&lt;rt&gt;/g, '<rt>').replace(/&lt;\/rt&gt;/g, '</rt>'); }
   function fmtDate(iso) {
     if (!iso) return '';
     var d = new Date(iso);
@@ -163,7 +165,7 @@
       (it.section ? '　' + esc(it.section) : '') + '</div>';
     h += '<h1 class="rtitle">' + esc(it.title) + '</h1>';
     h += '<div class="rstatus" id="reader-status" style="display:none"></div>';
-    if (it.summary) h += '<div class="rbody"><p>' + esc(it.summary) + '</p></div>';
+    if (it.summary) h += '<div class="rbody"><p>' + richText(it.summary) + '</p></div>';
     h += '<div class="rbody" id="reader-body">';
     if (!it.summary && it.body && it.body.length) {
       for (var b = 0; b < it.body.length; b++) h += '<p>' + esc(it.body[b]) + '</p>';
