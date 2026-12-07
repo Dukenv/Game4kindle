@@ -10,6 +10,8 @@ const FEEDS = [
 { name: 'Yahoo!ニュース', url: 'https://news.yahoo.co.jp/rss/topics/top-picks.xml'},
 { name: '朝日新聞', url: 'https://www.asahi.com/rss/asahi/newsheadlines.rdf'},
 { name: '毎日新聞', url: 'https://mainichi.jp/rss/etc/mainichi-flash.rss'},
+{ name: 'Googleニュース', corner: 'baseball', url: 'https://news.google.com/rss/search?q=%E9%87%8E%E7%90%83&hl=ja&gl=JP&ceid=JP:ja'},
+{ name: 'Googleニュース', corner: 'insect', url: 'https://news.google.com/rss/search?q=%E6%98%86%E8%99%AB&hl=ja&gl=JP&ceid=JP:ja'},
 ];
 const UA = { headers: { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36'}};
 
@@ -55,6 +57,7 @@ try {
 const r = await fetch(f.url, {...UA, signal: AbortSignal.timeout(12000)});
 if (!r.ok) { console.error('feed failed', f.name, r.status); continue;}
 const items = parseFeed(await r.text(), f.name);
+if (f.corner) for (const it of items) it.corner = f.corner;
 console.error('feed ok', f.name, items.length);
 all.push(...items);
 } catch (e) { console.error('feed error', f.name, e.message);}
@@ -66,10 +69,13 @@ const key = it.title.replace(/[\s　「」『』・:：]/g, '').slice(0, 18);
 if (seen.has(key) || seen.has(it.url)) continue;
 seen.add(key); seen.add(it.url);
 out.push(it);
-if (out.length >= 60) break;
 }
+// Keep a balanced pool: newest 70 general + up to 40 per special corner.
+const general = out.filter((x) => !x.corner).slice(0, 70);
+const corners = ['baseball', 'insect'].flatMap((c) => out.filter((x) => x.corner === c).slice(0, 40));
+const pool = [...general, ...corners].sort((a, b) => (b.published || '').localeCompare(a.published || ''));
 // Resolve Google News redirect URLs to the publisher's article URL.
-for (const it of out) {
+for (const it of pool) {
 if (it.url.includes('news.google.com')) it.url = await resolveUrl(it.url);
 }
 console.log(JSON.stringify({ fetchedAt: new Date().toISOString(), candidates: out}, null, 1));

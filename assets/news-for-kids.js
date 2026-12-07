@@ -34,8 +34,14 @@
     h += '<div class="date">' + esc(fmtDate(it.date)) + (it.source ? '<span class="src">' + esc(it.source) + '</span>' : '') + '</div>';
     h += '<div class="title">' + esc(it.title) + '</div>';
     if (it.lead) h += '<div class="desc">' + esc(it.lead) + '</div>';
-    h += '<div class="read">このページで読む →</div>';
     if (it.image) h += '<img class="thumb" src="' + esc(it.image) + '" alt="">';
+    h += '</a>';
+    return h;
+  }
+  function miniHtml(it, idx) {
+    var h = '<a class="mini" href="#" data-idx="' + idx + '">';
+    if (it.image) h += '<img src="' + esc(it.image) + '" alt="">';
+    h += '<div class="mtitle">' + esc(it.title) + '</div>';
     h += '</a>';
     return h;
   }
@@ -43,10 +49,17 @@
     FLAT = (data && data.articles) || [];
     updatedEl.innerHTML = '一覧の更新： ' + esc(fmtUpdated(data && data.updatedAt)) + '（日本時間）';
     if (!FLAT.length) { listWrap.innerHTML = '<p class="empty">ニュースがまだありません。</p>'; return; }
-    var h = '';
-    for (var i = 0; i < FLAT.length; i++) h += itemHtml(FLAT[i], i);
+    var h = '<h2 class="sechead">一般記事</h2>';
+    var i;
+    for (i = 0; i < FLAT.length; i++) if ((FLAT[i].corner || 'general') === 'general') h += itemHtml(FLAT[i], i);
+    h += '<h2 class="sechead">特別コーナー</h2><div class="corners">';
+    h += '<div class="corner"><h3>野球についてのニュース</h3>';
+    for (i = 0; i < FLAT.length; i++) if (FLAT[i].corner === 'baseball') h += miniHtml(FLAT[i], i);
+    h += '</div><div class="corner"><h3>昆虫についての記事</h3>';
+    for (i = 0; i < FLAT.length; i++) if (FLAT[i].corner === 'insect') h += miniHtml(FLAT[i], i);
+    h += '</div></div>';
     listWrap.innerHTML = h;
-    var links = listWrap.querySelectorAll('a.item');
+    var links = listWrap.querySelectorAll('a.item, a.mini');
     for (var j = 0; j < links.length; j++) {
       links[j].addEventListener('click', function (ev) {
         ev.preventDefault();
@@ -72,7 +85,6 @@
       }
       h += '</div>';
     }
-    h += '<a class="official" href="' + esc(it.url) + '">元の記事を読む →</a>';
     h += '<a class="backbtn" href="#" id="reader-back2">← 一覧にもどる</a>';
     readerEl.innerHTML = h;
     listWrap.style.display = 'none';
