@@ -8,6 +8,7 @@
   var readerEl = document.getElementById('reader');
   var updatedEl = document.getElementById('updated');
   var refreshBtn = document.getElementById('refresh-btn');
+  var rootEl = document.getElementById('news-root');
   var FLAT = [];
   var savedScroll = 0;
 
@@ -110,11 +111,17 @@
   }
   function load() {
     updatedEl.innerHTML = '読み込み中…';
+    rootEl.innerHTML = '<p class="note">ニュースを読み込んでいます…</p>';
     fetch(DATA_URL + '?t=' + new Date().getTime())
       .then(function (r) { return r.json(); })
       .then(render)
       .catch(function () { listWrap.innerHTML = '<p class="empty">ニュースを読み込めませんでした。通信の状態を確認して、もう一度開いてください。</p>'; updatedEl.innerHTML = ''; });
   }
   refreshBtn.addEventListener('click', function () { load(); });
+  // If the browser restores the previous rendered page from its page cache
+  // (common on the Scribe browser), reload once so stale articles never flash.
+  window.addEventListener('pageshow', function (ev) {
+    if (ev.persisted) { window.location.reload(); }
+  });
   load();
 })();
