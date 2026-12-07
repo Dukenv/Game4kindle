@@ -18,7 +18,9 @@
   .refresh:active{transform:translateY(1px)}
   h2{font-size:26px;margin:28px 0 4px;border-bottom:2px solid #111;padding-bottom:6px}
   h2 small{font-size:15px;color:#444;font-weight:600}
-  .item{display:block;text-decoration:none;color:#111;border:2px solid #111;border-radius:10px;padding:14px 16px;margin:12px 0;background:#fff}
+  .item{display:block;position:relative;text-decoration:none;color:#111;border:2px solid #111;border-radius:10px;padding:14px 16px;margin:12px 0;background:#fff}
+  .item.hasimg{padding-right:132px}
+  .thumb{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:108px;height:76px;object-fit:cover;border:1.5px solid #111;border-radius:8px}
   .item:active{background:#eee}
   .item .date{font-size:14px;color:#444;font-weight:700}
   .item .sec{font-size:13px;font-weight:700;border:1.5px solid #111;border-radius:999px;padding:1px 9px;margin-left:8px;color:#111}
@@ -67,6 +69,6 @@
   <div id="reader"></div>
   <footer>NHK やさしいことばニュース for Kindle Scribe — Ink &amp; Play</footer>
 </div>
-<script src="assets/easy-news.js?v=20261207h"></script>
+<script src="assets/easy-news.js?v=20261207i"></script>
 </body>
 </html>

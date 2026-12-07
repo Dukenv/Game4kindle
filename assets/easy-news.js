@@ -29,12 +29,13 @@
     return base + ' ' + hh + ':' + (mm < 10 ? '0' : '') + mm;
   }
   function itemHtml(it, idx, plain) {
-    var h = '<a class="item' + (plain ? ' plain' : '') + '" href="#" data-idx="' + idx + '">';
+    var h = '<a class="item' + (plain ? ' plain' : '') + (it.image ? ' hasimg' : '') + '" href="#" data-idx="' + idx + '">';
     h += '<span class="date">' + esc(fmtDate(it.date)) + '</span>';
     if (it.section) h += '<span class="sec">' + esc(it.section) + '</span>';
     h += '<div class="title">' + esc(it.title) + '</div>';
     if (it.description) h += '<div class="desc">' + esc(it.description) + '</div>';
     h += '<div class="read">このページで読む →</div>';
+    if (it.image) h += '<img class="thumb" src="' + esc(it.image) + '" alt="">';
     h += '</a>';
     return h;
   }
