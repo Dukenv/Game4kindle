@@ -31,11 +31,19 @@
     if (isNaN(d.getTime())) return '';
     return d.getFullYear() + '年' + (d.getMonth() + 1) + '月' + d.getDate() + '日 ' + d.getHours() + ':' + ('0' + d.getMinutes()).slice(-2);
   }
+  // The list lead is the first sentence of the summary's first paragraph,
+  // shown with the summary's furigana (the stored plain "lead" is its text).
+  function leadHtml(it) {
+    var s = (it.summary || '').split('\n')[0];
+    var cut = s.indexOf('。');
+    var first = cut >= 0 ? s.slice(0, cut + 1) : s;
+    return richText(first);
+  }
   function itemHtml(it, idx) {
     var h = '<a class="item' + (it.image ? ' hasimg' : '') + '" href="#" data-idx="' + idx + '">';
     h += '<div class="date">' + esc(fmtDate(it.date)) + (it.source ? '<span class="src">' + esc(it.source) + '</span>' : '') + '</div>';
     h += '<div class="title">' + richText(it.titleRuby || it.title) + '</div>';
-    if (it.lead) h += '<div class="desc">' + esc(it.lead) + '</div>';
+    if (it.lead || it.summary) h += '<div class="desc">' + leadHtml(it) + '</div>';
     if (it.image) h += '<img class="thumb" src="' + esc(it.image) + '" alt="">';
     h += '</a>';
     return h;
