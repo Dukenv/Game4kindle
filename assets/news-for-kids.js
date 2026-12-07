@@ -1,0 +1,106 @@
+/* News for Kids (news-for-kids.html) — daily 10 articles from several news
+   sites, rewritten for grades 4-6. Data: assets/news-for-kids.json, produced
+   twice a day by the Muse cron agent (selection + rewrite + furigana).
+   The reader shows only the rewritten text (no fetching of originals). */
+(function () {
+  var DATA_URL = 'assets/news-for-kids.json';
+  var listWrap = document.getElementById('list-wrap');
+  var readerEl = document.getElementById('reader');
+  var updatedEl = document.getElementById('updated');
+  var refreshBtn = document.getElementById('refresh-btn');
+  var FLAT = [];
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+  // Rewritten text may carry furigana as <ruby>kanji<rt>yomi</rt></ruby>; escape everything else.
+  function richText(s) { return esc(s).replace(/&lt;ruby&gt;/g, '<ruby>').replace(/&lt;\/ruby&gt;/g, '</ruby>').replace(/&lt;rt&gt;/g, '<rt>').replace(/&lt;\/rt&gt;/g, '</rt>'); }
+  function fmtDate(iso) {
+    if (!iso) return '';
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return '';
+    return d.getFullYear() + '年' + (d.getMonth() + 1) + '月' + d.getDate() + '日';
+  }
+  function fmtUpdated(iso) {
+    if (!iso) return '';
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return '';
+    return d.getFullYear() + '年' + (d.getMonth() + 1) + '月' + d.getDate() + '日 ' + d.getHours() + ':' + ('0' + d.getMinutes()).slice(-2);
+  }
+  function itemHtml(it, idx) {
+    var h = '<a class="item' + (it.image ? ' hasimg' : '') + '" href="#" data-idx="' + idx + '">';
+    h += '<div class="date">' + esc(fmtDate(it.date)) + (it.source ? '<span class="src">' + esc(it.source) + '</span>' : '') + '</div>';
+    h += '<div class="ttl">' + esc(it.title) + '</div>';
+    if (it.lead) h += '<div class="desc">' + esc(it.lead) + '</div>';
+    h += '<div class="read">このページで読む →</div>';
+    if (it.image) h += '<img class="thumb" src="' + esc(it.image) + '" alt="">';
+    h += '</a>';
+    return h;
+  }
+  function render(data) {
+    FLAT = (data && data.articles) || [];
+    updatedEl.innerHTML = '一覧の更新： ' + esc(fmtUpdated(data && data.updatedAt)) + '（日本時間）';
+    if (!FLAT.length) { listWrap.innerHTML = '<p class="empty">ニュースがまだありません。</p>'; return; }
+    var h = '';
+    for (var i = 0; i < FLAT.length; i++) h += itemHtml(FLAT[i], i);
+    listWrap.innerHTML = h;
+    var links = listWrap.querySelectorAll('a.item');
+    for (var j = 0; j < links.length; j++) {
+      links[j].addEventListener('click', function (ev) {
+        ev.preventDefault();
+        openReader(FLAT[parseInt(this.getAttribute('data-idx'), 10)]);
+      });
+    }
+  }
+  function openReader(it) {
+    if (!it) return;
+    var h = '<a class="backbtn" href="#" id="reader-back">← 一覧にもどる</a>';
+    h += '<div class="rdate">' + esc(fmtDate(it.date)) + (it.source ? '　出典：' + esc(it.source) : '') + '</div>';
+    h += '<h2 class="rtitle">' + esc(it.title) + '</h2>';
+    var paras = String(it.summary || '').split('\n');
+    h += '<div class="rbody">';
+    for (var i = 0; i < paras.length; i++) if (paras[i]) h += '<p>' + richText(paras[i]) + '</p>';
+    h += '</div>';
+    if (it.words && it.words.length) {
+      h += '<div class="words"><div class="wt">ことばの説明</div>';
+      for (var k = 0; k < it.words.length; k++) {
+        var w = it.words[k];
+        h += '<p class="w"><b>' + esc(w.t) + '（' + esc(w.r) + '）</b>：' + esc(w.m) + '</p>';
+      }
+      h += '</div>';
+    }
+    if (it.image) h += '<img class="rimg" src="' + esc(it.image) + '" alt="">';
+    h += '<a class="official" href="' + esc(it.url) + '">元の記事を読む →</a>';
+    h += '<a class="backbtn" href="#" id="reader-back2">← 一覧にもどる</a>';
+    readerEl.innerHTML = h;
+    listWrap.style.display = 'none';
+    document.getElementById('page-head').style.display = 'none';
+    updatedEl.style.display = 'none';
+    refreshBtn.style.display = 'none';
+    readerEl.style.display = 'block';
+    window.scrollTo(0, 0);
+    var back = function (ev) {
+      ev.preventDefault();
+      readerEl.style.display = 'none';
+      readerEl.innerHTML = '';
+      listWrap.style.display = 'block';
+      document.getElementById('page-head').style.display = '';
+      updatedEl.style.display = '';
+      refreshBtn.style.display = '';
+      window.scrollTo(0, 0);
+    };
+    document.getElementById('reader-back').addEventListener('click', back);
+    document.getElementById('reader-back2').addEventListener('click', back);
+  }
+  function load() {
+    updatedEl.innerHTML = '読み込み中…';
+    fetch(DATA_URL + '?t=' + new Date().getTime())
+      .then(function (r) { return r.json(); })
+      .then(render)
+      .catch(function () { listWrap.innerHTML = '<p class="empty">ニュースを読み込めませんでした。通信の状態を確認して、もう一度開いてください。</p>'; updatedEl.innerHTML = ''; });
+  }
+  refreshBtn.addEventListener('click', function () { load(); });
+  load();
+})();
