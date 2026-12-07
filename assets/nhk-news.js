@@ -82,7 +82,7 @@
   var BAD = ['関連リンク', 'プライバシー', '利用規約', 'NHKについて', '受信料', 'ご意見・お問い合わせ',
     'Copyright', 'All rights reserved', '天気予報・防災情報', '新着ニュース', '深掘りコンテンツ', '動画を見る',
     'ご利用意向の確認', 'ご利用にあたって', 'このページを見るには', 'ニュース一覧', 'matchMedia', '(() =>', 'const ', 'function(',
-    'Title:', 'URL Source:', 'Published Time:', 'Markdown Content:'];
+    'Title:', 'URL Source:', 'Published Time:', 'Markdown Content:', 'NHK ONEは', '受信契約', '放送法に基づき', '該当のボタンをお選びください', '地域（放送局）の選択', '利用開始後', '閉じる', 'メニュー', 'アカウントをお持ちの方は', '| NHKやさしいことばニュース'];
   function goodPara(p, title) {
     if (p.length < 40 || p.length > 600) return false;
     if (p === title) return false;
