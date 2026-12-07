@@ -174,12 +174,14 @@
     h += '<button class="backbtn" id="reader-back2" type="button">← 一覧にもどる</button>';
     readerEl.innerHTML = h;
     listWrap.style.display = 'none';
+    document.getElementById('page-head').style.display = 'none';
     readerEl.style.display = 'block';
     window.scrollTo(0, 0);
     var back = function () {
       readerEl.style.display = 'none';
       readerEl.innerHTML = '';
       listWrap.style.display = 'block';
+      document.getElementById('page-head').style.display = '';
       window.scrollTo(0, 0);
     };
     document.getElementById('reader-back').onclick = back;
