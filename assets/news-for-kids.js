@@ -9,6 +9,7 @@
   var updatedEl = document.getElementById('updated');
   var refreshBtn = document.getElementById('refresh-btn');
   var FLAT = [];
+  var savedScroll = 0;
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -69,6 +70,7 @@
   }
   function openReader(it) {
     if (!it) return;
+    savedScroll = window.scrollY || document.documentElement.scrollTop || 0;
     var h = '<a class="backbtn" href="#" id="reader-back">← 一覧にもどる</a>';
     h += '<div class="rdate">' + esc(fmtDate(it.date)) + (it.source ? '　出典：' + esc(it.source) : '') + '</div>';
     h += '<h2 class="rtitle">' + richText(it.titleRuby || it.title) + '</h2>';
@@ -101,7 +103,7 @@
       document.getElementById('page-head').style.display = '';
       updatedEl.style.display = '';
       refreshBtn.style.display = '';
-      window.scrollTo(0, 0);
+      window.scrollTo(0, savedScroll);
     };
     document.getElementById('reader-back').addEventListener('click', back);
     document.getElementById('reader-back2').addEventListener('click', back);

@@ -12,6 +12,7 @@
   var listWrap = document.getElementById('list-wrap');
   var DATA = null;
   var FLAT = [];
+  var savedScroll = 0;
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -160,6 +161,7 @@
   }
   function openReader(it) {
     if (!it) return;
+    savedScroll = window.scrollY || document.documentElement.scrollTop || 0;
     var h = '<button class="backbtn" id="reader-back" type="button">← 一覧にもどる</button>';
     h += '<div class="rdate">' + esc(fmtDate(it.date)) +
       (it.section ? '　' + esc(it.section) : '') + '</div>';
@@ -184,7 +186,7 @@
       readerEl.innerHTML = '';
       listWrap.style.display = 'block';
       document.getElementById('page-head').style.display = '';
-      window.scrollTo(0, 0);
+      window.scrollTo(0, savedScroll);
     };
     document.getElementById('reader-back').onclick = back;
     document.getElementById('reader-back2').onclick = back;
