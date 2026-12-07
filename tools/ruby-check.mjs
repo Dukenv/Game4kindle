@@ -19,6 +19,13 @@ for (const a of data.articles) {
     bad++;
     console.log('MISSING FURIGANA:', a.title, '->', missing.join(' '));
   }
+  if (a.titleRuby != null) {
+    const stripped = a.titleRuby.replace(/<ruby>([\s\S]*?)<rt>[\s\S]*?<\/rt><\/ruby>/g, '$1');
+    if (stripped !== a.title) { bad++; console.log('TITLE MISMATCH:', a.title); }
+    const tBare = a.titleRuby.replace(/<ruby>[\s\S]*?<\/ruby>/g, '');
+    const tMiss = [...new Set([...tBare].filter((c) => isKanji(c) && !set.has(c)))];
+    if (tMiss.length) { bad++; console.log('TITLE MISSING FURIGANA:', a.title, '->', tMiss.join(' ')); }
+  }
 }
 if (bad) { console.log(bad + ' article(s) violate the furigana rule'); process.exit(1); }
 console.log('OK: all summaries follow the grade-5 furigana rule');

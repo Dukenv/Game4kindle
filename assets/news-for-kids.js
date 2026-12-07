@@ -32,7 +32,7 @@
   function itemHtml(it, idx) {
     var h = '<a class="item' + (it.image ? ' hasimg' : '') + '" href="#" data-idx="' + idx + '">';
     h += '<div class="date">' + esc(fmtDate(it.date)) + (it.source ? '<span class="src">' + esc(it.source) + '</span>' : '') + '</div>';
-    h += '<div class="title">' + esc(it.title) + '</div>';
+    h += '<div class="title">' + richText(it.titleRuby || it.title) + '</div>';
     if (it.lead) h += '<div class="desc">' + esc(it.lead) + '</div>';
     if (it.image) h += '<img class="thumb" src="' + esc(it.image) + '" alt="">';
     h += '</a>';
@@ -41,7 +41,7 @@
   function miniHtml(it, idx) {
     var h = '<a class="mini" href="#" data-idx="' + idx + '">';
     if (it.image) h += '<img src="' + esc(it.image) + '" alt="">';
-    h += '<div class="mtitle">' + esc(it.title) + '</div>';
+    h += '<div class="mtitle">' + richText(it.titleRuby || it.title) + '</div>';
     h += '</a>';
     return h;
   }
@@ -71,7 +71,7 @@
     if (!it) return;
     var h = '<a class="backbtn" href="#" id="reader-back">← 一覧にもどる</a>';
     h += '<div class="rdate">' + esc(fmtDate(it.date)) + (it.source ? '　出典：' + esc(it.source) : '') + '</div>';
-    h += '<h2 class="rtitle">' + esc(it.title) + '</h2>';
+    h += '<h2 class="rtitle">' + richText(it.titleRuby || it.title) + '</h2>';
     var paras = String(it.summary || '').split('\n');
     h += '<div class="rbody">';
     if (it.image) h += '<figure class="rfig"><img src="' + esc(it.image) + '" alt=""><figcaption>写真：' + esc(it.source || '') + '</figcaption></figure>';
