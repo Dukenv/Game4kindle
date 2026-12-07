@@ -139,7 +139,7 @@
         return;
       }
       var st = steps[i++];
-      statusEl.innerHTML = '本文を読み込み中…（' + i + '/3）';
+      statusEl.style.display = 'none';
       xhrGet(st.u, 6000, function (text) {
         var paras = null;
         if (text) { try { paras = st.f(text, it.title); } catch (e) { paras = null; } }
@@ -147,6 +147,7 @@
           var h = '';
           for (var k = 0; k < paras.length; k++) h += '<p>' + esc(paras[k]) + '</p>';
           bodyEl.innerHTML = h;
+          statusEl.style.display = '';
           statusEl.innerHTML = '出典：NHK（公式記事をこのページで表示しています）';
           window.scrollTo(0, 0);
         } else { next(); }
@@ -160,14 +161,14 @@
     h += '<div class="rdate">' + esc(fmtDate(it.date)) +
       (it.section ? '　' + esc(it.section) : '') + '</div>';
     h += '<h1 class="rtitle">' + esc(it.title) + '</h1>';
-    if (it.image) h += '<img class="rimg" src="' + esc(it.image) + '" alt="">';
-    h += '<div class="rstatus" id="reader-status">本文を読み込み中…</div>';
+    h += '<div class="rstatus" id="reader-status" style="display:none"></div>';
     if (it.summary) h += '<div class="rbody"><p>' + esc(it.summary) + '</p></div>';
     h += '<div class="rbody" id="reader-body">';
     if (!it.summary && it.body && it.body.length) {
       for (var b = 0; b < it.body.length; b++) h += '<p>' + esc(it.body[b]) + '</p>';
     } else if (!it.summary && it.description) h += '<p>' + esc(it.description) + '</p>';
     h += '</div>';
+    if (it.image) h += '<img class="rimg" src="' + esc(it.image) + '" alt="">';
     h += '<a class="official" href="' + esc(it.url) + '">NHK公式で開く →</a>';
     h += '<button class="backbtn" id="reader-back2" type="button">← 一覧にもどる</button>';
     readerEl.innerHTML = h;
@@ -183,7 +184,7 @@
     document.getElementById('reader-back').onclick = back;
     document.getElementById('reader-back2').onclick = back;
     if (!it.summary && it.body && it.body.length) {
-      document.getElementById('reader-status').innerHTML = '出典：NHK（記事の冒頭をこのページで表示しています。全文は公式で読めます）';
+      var rs = document.getElementById('reader-status'); rs.style.display = ''; rs.innerHTML = '出典：NHK（記事の冒頭をこのページで表示しています。全文は公式で読めます）';
     } else {
       tryFetchBody(it, document.getElementById('reader-status'), document.getElementById('reader-body'));
     }
