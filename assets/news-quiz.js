@@ -86,7 +86,7 @@
     var h = '<div class="qhead">結果</div>';
     h += '<div class="score">5問中 ' + score + '問 正解！</div>';
     if (score === 5) {
-      h += '<div class="congrats">おめでとう！<br>本日追加で10分ゲームできます！</div>';
+      h += '<div class="congrats">おめでとうございます！<br>この画面をお父さんお母さんに見せると<br>今日は追加で10分ゲームできます！</div>';
     } else {
       h += '<p class="note" style="text-align:center">全問正解まであと少し。ニュースを読み直して、もう一度挑戦してみよう。</p>';
     }
