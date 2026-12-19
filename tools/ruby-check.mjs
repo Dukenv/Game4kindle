@@ -31,7 +31,9 @@ if (Array.isArray(data.quiz)) {
   for (const [i, q] of data.quiz.entries()) {
     const texts = [q.q, ...(q.choices || []), q.explain || ''];
     for (const t of texts) {
-      const bare = String(t).replace(/<ruby>[\s\S]*?<\/ruby>/g, '');
+      // Reading questions wrap the target word in <span class="noread">…</span>
+      // so its reading is not given away; exempt that span from the check.
+      const bare = String(t).replace(/<span class="noread">[\s\S]*?<\/span>/g, '').replace(/<ruby>[\s\S]*?<\/ruby>/g, '');
       const missing = [...new Set([...bare].filter((c) => isKanji(c) && !set.has(c)))];
       if (missing.length) {
         bad++;

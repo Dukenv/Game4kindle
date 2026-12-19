@@ -922,6 +922,116 @@
       ],
       "answer": 3,
       "explain": "イギリスでは、<ruby>終身<rt>しゅうしん</rt></ruby><ruby>任命<rt>にんめい</rt></ruby>の<ruby>貴族院<rt>きぞくいん</rt></ruby>を選挙で選ぶ<ruby>議院<rt>ぎいん</rt></ruby>に<ruby>置き換える<rt>おきかえる</rt></ruby><ruby>方針<rt>ほうしん</rt></ruby>が示されました。"
+    },
+    {
+      "q": "「<span class=\"noread\">政策金利</span>」の読み方は？",
+      "choices": [
+        "せいさくぎんり",
+        "せいさくきんり",
+        "まつりごと",
+        "せいさくかねり"
+      ],
+      "answer": 1,
+      "explain": "「<ruby>政策金利<rt>せいさくきんり</rt></ruby>」は、<ruby>中央銀行<rt>ちゅうおうぎんこう</rt></ruby>が決める金利の目安です。"
+    },
+    {
+      "q": "「<span class=\"noread\">圧倒</span>」の読み方は？",
+      "choices": [
+        "あつとう",
+        "おっとう",
+        "あっとう",
+        "あっと"
+      ],
+      "answer": 2,
+      "explain": "「<ruby>圧倒<rt>あっとう</rt></ruby>」は、相手を強く上回ることです。"
+    },
+    {
+      "q": "「<span class=\"noread\">根絶</span>」の読み方は？",
+      "choices": [
+        "こんぜつ",
+        "ねぜつ",
+        "こんせつ",
+        "ねだち"
+      ],
+      "answer": 0,
+      "explain": "「<ruby>根絶<rt>こんぜつ</rt></ruby>」は、すっかりなくすことです。平島ではドブネズミが<ruby>根絶<rt>こんぜつ</rt></ruby>されました。"
+    },
+    {
+      "q": "「<span class=\"noread\">備蓄</span>」の読み方は？",
+      "choices": [
+        "びしゅく",
+        "そなえちく",
+        "びちゅう",
+        "びちく"
+      ],
+      "answer": 3,
+      "explain": "「<ruby>備蓄<rt>びちく</rt></ruby>」は、非常時に備えて<ruby>蓄える<rt>たくわえる</rt></ruby>ことです。"
+    },
+    {
+      "q": "「<span class=\"noread\">答申</span>」の読み方は？",
+      "choices": [
+        "こたえしん",
+        "とうしん",
+        "とうじん",
+        "だっしん"
+      ],
+      "answer": 1,
+      "explain": "「<ruby>答申<rt>とうしん</rt></ruby>」は、問われて意見を述べることです。"
+    },
+    {
+      "q": "「<ruby>生態系<rt>せいたいけい</rt></ruby>」の意味は？",
+      "choices": [
+        "動物園のこと",
+        "植物の名前",
+        "生き物と<ruby>環境<rt>かんきょう</rt></ruby>のつながり全体",
+        "天気の変化"
+      ],
+      "answer": 2,
+      "explain": "島の<ruby>生態系<rt>せいたいけい</rt></ruby>を守る取り組みが、周辺の島でも続けられる見通しです。"
+    },
+    {
+      "q": "「<ruby>保障<rt>ほしょう</rt></ruby>」の意味は？",
+      "choices": [
+        "<ruby>権利<rt>けんり</rt></ruby>などを守ると約束すること",
+        "お金を貸すこと",
+        "<ruby>秘密<rt>ひみつ</rt></ruby>を<ruby>隠す<rt>かくす</rt></ruby>こと",
+        "約束を破ること"
+      ],
+      "answer": 0,
+      "explain": "「<ruby>通信の秘密<rt>つうしんのひみつ</rt></ruby>」は<ruby>憲法<rt>けんぽう</rt></ruby>が<ruby>保障<rt>ほしょう</rt></ruby>しています。安全と<ruby>権利<rt>けんり</rt></ruby>の両方を守る<ruby>議論<rt>ぎろん</rt></ruby>が続いています。"
+    },
+    {
+      "q": "「<ruby>財政<rt>ざいせい</rt></ruby>」の意味は？",
+      "choices": [
+        "会社の売上",
+        "<ruby>家計簿<rt>かけいぼ</rt></ruby>のこと",
+        "銀行の金利",
+        "国や自治体のお金のやりくり"
+      ],
+      "answer": 3,
+      "explain": "<ruby>物価<rt>ぶっか</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>と財政のバランスをどう取るかが課題になっています。"
+    },
+    {
+      "q": "「<ruby>交渉<rt>こうしょう</rt></ruby>」の意味は？",
+      "choices": [
+        "けんかをすること",
+        "話し合って決めること",
+        "一方的に命令すること",
+        "手紙を書くこと"
+      ],
+      "answer": 1,
+      "explain": "<ruby>春闘<rt>しゅんとう</rt></ruby>は、働く人と会社が<ruby>賃金<rt>ちんぎん</rt></ruby>などを話し合う<ruby>交渉<rt>こうしょう</rt></ruby>です。"
+    },
+    {
+      "q": "「<ruby>復興<rt>ふっこう</rt></ruby>」の意味は？",
+      "choices": [
+        "新しく建てること",
+        "昔に<ruby>戻す<rt>もどす</rt></ruby>こと",
+        "<ruby>衰えた<rt>おとろえた</rt></ruby>ものが再び<ruby>盛ん<rt>さかん</rt></ruby>になること",
+        "<ruby>引っ越し<rt>ひっこし</rt></ruby>をすること"
+      ],
+      "answer": 2,
+      "explain": "<ruby>浅間山<rt>あさまやま</rt></ruby>の<ruby>遺跡<rt>いせき</rt></ruby>には、災害のあと人々が復興していく過程が残っています。"
     }
   ]
 }

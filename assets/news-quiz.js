@@ -15,7 +15,7 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;');
   }
-  function richText(s) { return esc(s).replace(/&lt;ruby&gt;/g, '<ruby>').replace(/&lt;\/ruby&gt;/g, '</ruby>').replace(/&lt;rt&gt;/g, '<rt>').replace(/&lt;\/rt&gt;/g, '</rt>'); }
+  function richText(s) { return esc(s).replace(/&lt;ruby&gt;/g, '<ruby>').replace(/&lt;\/ruby&gt;/g, '</ruby>').replace(/&lt;rt&gt;/g, '<rt>').replace(/&lt;\/rt&gt;/g, '</rt>').replace(/&lt;span class=&quot;noread&quot;&gt;/g, '<span class="noread">').replace(/&lt;\/span&gt;/g, '</span>'); }
   function fmtUpdated(iso) {
     if (!iso) return '';
     var d = new Date(iso);
