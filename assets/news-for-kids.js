@@ -1,15 +1,19 @@
-/* News for Kids (news-for-kids.html) — daily 10 articles from several news
-   sites, rewritten for grades 4-6. Data: assets/news-for-kids.json, produced
-   twice a day by the Muse cron agent (selection + rewrite + furigana).
+/* News for Kids (news-for-kids.html) — 25 articles from several news sites,
+   rewritten for grades 4-6, plus a news quiz (5 questions picked at random
+   from the 30 in the data). Data: assets/news-for-kids.json, produced three
+   times a day by the Muse cron agent (selection + rewrite + furigana + quiz).
    The reader shows only the rewritten text (no fetching of originals). */
 (function () {
   var DATA_URL = 'assets/news-for-kids.json';
   var listWrap = document.getElementById('list-wrap');
   var readerEl = document.getElementById('reader');
+  var quizEl = document.getElementById('quiz');
   var updatedEl = document.getElementById('updated');
   var refreshBtn = document.getElementById('refresh-btn');
   var rootEl = document.getElementById('news-root');
   var FLAT = [];
+  var QUIZ = [];
+  var UPDATED_AT = '';
   var savedScroll = 0;
 
   function esc(s) {
@@ -17,8 +21,10 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;');
   }
-  // Rewritten text may carry furigana as <ruby>kanji<rt>yomi</rt></ruby>; escape everything else.
-  function richText(s) { return esc(s).replace(/&lt;ruby&gt;/g, '<ruby>').replace(/&lt;\/ruby&gt;/g, '</ruby>').replace(/&lt;rt&gt;/g, '<rt>').replace(/&lt;\/rt&gt;/g, '</rt>'); }
+  // Rewritten text may carry furigana as <ruby>kanji<rt>yomi</rt></ruby>; escape
+  // everything else. Quiz reading questions wrap the target word in
+  // <span class="noread">…</span> so its reading is not given away.
+  function richText(s) { return esc(s).replace(/&lt;ruby&gt;/g, '<ruby>').replace(/&lt;\/ruby&gt;/g, '</ruby>').replace(/&lt;rt&gt;/g, '<rt>').replace(/&lt;\/rt&gt;/g, '</rt>').replace(/&lt;span class=&quot;noread&quot;&gt;/g, '<span class="noread">').replace(/&lt;\/span&gt;/g, '</span>'); }
   function fmtDate(iso) {
     if (!iso) return '';
     var d = new Date(iso);
@@ -57,13 +63,15 @@
   }
   function render(data) {
     FLAT = (data && data.articles) || [];
-    updatedEl.innerHTML = '一覧の更新： ' + esc(fmtUpdated(data && data.updatedAt)) + '（日本時間）';
+    QUIZ = (data && data.quiz) || [];
+    UPDATED_AT = (data && data.updatedAt) || '';
+    updatedEl.innerHTML = '一覧の更新： ' + esc(fmtUpdated(UPDATED_AT)) + '（日本時間）';
     if (!FLAT.length) { rootEl.innerHTML = '<p class="empty">ニュースがまだありません。</p>'; return; }
     var h = '<h2 class="sechead">一般記事</h2>';
     var i;
     for (i = 0; i < FLAT.length; i++) if ((FLAT[i].corner || 'general') === 'general') h += itemHtml(FLAT[i], i);
-    if (data.quiz && data.quiz.length >= 5) {
-      h += '<a class="quizlink" href="news-quiz.html">ニュースクイズに挑戦！<span>一般記事の内容から5問出題されます。全問正解を目指そう</span></a>';
+    if (QUIZ.length >= 5) {
+      h += '<a class="quizlink" href="#" id="quiz-link">ニュースクイズに挑戦！<span>一般記事の内容から5問出題されます。全問正解を目指そう</span></a>';
     }
     h += '<h2 class="sechead">特別コーナー</h2><div class="corners">';
     h += '<div class="corner"><h3>野球についてのニュース</h3>';
@@ -79,10 +87,31 @@
         openReader(FLAT[parseInt(this.getAttribute('data-idx'), 10)]);
       });
     }
+    var ql = document.getElementById('quiz-link');
+    if (ql) ql.addEventListener('click', function (ev) { ev.preventDefault(); openQuiz(); });
+  }
+  function showList() {
+    readerEl.style.display = 'none';
+    readerEl.innerHTML = '';
+    quizEl.style.display = 'none';
+    quizEl.innerHTML = '';
+    listWrap.style.display = 'block';
+    document.getElementById('page-head').style.display = '';
+    updatedEl.style.display = '';
+    refreshBtn.style.display = '';
+    window.scrollTo(0, savedScroll);
+  }
+  function hideList() {
+    savedScroll = window.scrollY || document.documentElement.scrollTop || 0;
+    listWrap.style.display = 'none';
+    document.getElementById('page-head').style.display = 'none';
+    updatedEl.style.display = 'none';
+    refreshBtn.style.display = 'none';
+    window.scrollTo(0, 0);
   }
   function openReader(it) {
     if (!it) return;
-    savedScroll = window.scrollY || document.documentElement.scrollTop || 0;
+    hideList();
     var h = '<a class="backbtn" href="#" id="reader-back">← 一覧にもどる</a>';
     h += '<div class="rdate">' + esc(fmtDate(it.date)) + (it.source ? '　出典：' + esc(it.source) : '') + '</div>';
     h += '<h2 class="rtitle">' + richText(it.titleRuby || it.title) + '</h2>';
@@ -101,25 +130,103 @@
     }
     h += '<a class="backbtn" href="#" id="reader-back2">← 一覧にもどる</a>';
     readerEl.innerHTML = h;
-    listWrap.style.display = 'none';
-    document.getElementById('page-head').style.display = 'none';
-    updatedEl.style.display = 'none';
-    refreshBtn.style.display = 'none';
     readerEl.style.display = 'block';
-    window.scrollTo(0, 0);
-    var back = function (ev) {
-      ev.preventDefault();
-      readerEl.style.display = 'none';
-      readerEl.innerHTML = '';
-      listWrap.style.display = 'block';
-      document.getElementById('page-head').style.display = '';
-      updatedEl.style.display = '';
-      refreshBtn.style.display = '';
-      window.scrollTo(0, savedScroll);
-    };
+    var back = function (ev) { ev.preventDefault(); showList(); };
     document.getElementById('reader-back').addEventListener('click', back);
     document.getElementById('reader-back2').addEventListener('click', back);
   }
+
+  // ---- News quiz (same page) ----
+  var quizQuestions = [];
+  var quizIdx = 0;
+  var quizScore = 0;
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function openQuiz() {
+    hideList();
+    var h = '<a class="backbtn" href="#" id="quiz-back">← ニュース一覧にもどる</a>';
+    h += '<h1>ニュースクイズ</h1>';
+    h += '<p class="lede">今日の一般記事の内容から5問出題されます。全問正解を目指そう！</p>';
+    h += '<p class="updated">一覧の更新： ' + esc(fmtUpdated(UPDATED_AT)) + '（日本時間）</p>';
+    h += '<div id="quiz-root"></div>';
+    quizEl.innerHTML = h;
+    quizEl.style.display = 'block';
+    document.getElementById('quiz-back').addEventListener('click', function (ev) { ev.preventDefault(); showList(); });
+    startQuiz();
+  }
+  function startQuiz() {
+    quizQuestions = shuffle(QUIZ).slice(0, 5);
+    quizIdx = 0;
+    quizScore = 0;
+    showQuestion();
+  }
+  function showQuestion() {
+    var root = document.getElementById('quiz-root');
+    var q = quizQuestions[quizIdx];
+    var order = shuffle([0, 1, 2, 3]);
+    var h = '<div class="qhead">第' + (quizIdx + 1) + '問 / 5問</div>';
+    h += '<div class="qtext">' + richText(q.q) + '</div>';
+    for (var i = 0; i < order.length; i++) {
+      h += '<button class="choice" type="button" data-choice="' + order[i] + '">' + richText(q.choices[order[i]]) + '</button>';
+    }
+    h += '<div id="quiz-feedback"></div>';
+    root.innerHTML = h;
+    window.scrollTo(0, 0);
+    var btns = root.querySelectorAll('button.choice');
+    for (var j = 0; j < btns.length; j++) {
+      btns[j].addEventListener('click', function () { answerQuiz(parseInt(this.getAttribute('data-choice'), 10)); });
+    }
+  }
+  function answerQuiz(picked) {
+    var root = document.getElementById('quiz-root');
+    var q = quizQuestions[quizIdx];
+    var correct = picked === q.answer;
+    if (correct) quizScore++;
+    var btns = root.querySelectorAll('button.choice');
+    for (var j = 0; j < btns.length; j++) {
+      var c = parseInt(btns[j].getAttribute('data-choice'), 10);
+      btns[j].disabled = true;
+      if (c === q.answer) {
+        btns[j].className = 'choice correct';
+        btns[j].innerHTML = '<span class="mark">○</span>' + btns[j].innerHTML;
+      } else if (c === picked) {
+        btns[j].className = 'choice wrong';
+        btns[j].innerHTML = '<span class="mark">✕</span>' + btns[j].innerHTML;
+      }
+    }
+    var fb = document.getElementById('quiz-feedback');
+    var h = '<div class="feedback">' + (correct ? '正解！' : 'ざんねん…') + '</div>';
+    if (q.explain) h += '<p class="explain">' + richText(q.explain) + '</p>';
+    h += '<button class="nextbtn" type="button" id="quiz-next">' + (quizIdx < 4 ? 'つぎの問題へ' : '結果を見る') + '</button>';
+    fb.innerHTML = h;
+    document.getElementById('quiz-next').addEventListener('click', function () {
+      quizIdx++;
+      if (quizIdx < 5) showQuestion(); else showQuizResult();
+    });
+  }
+  function showQuizResult() {
+    var root = document.getElementById('quiz-root');
+    var h = '<div class="qhead">結果</div>';
+    h += '<div class="score">5問中 ' + quizScore + '問 正解！</div>';
+    if (quizScore === 5) {
+      h += '<div class="congrats">おめでとうございます！<br>この画面をお父さんお母さんに見せると<br>今日は追加で10分ゲームできます！</div>';
+    } else {
+      h += '<p class="note" style="text-align:center">全問正解まであと少し。ニュースを読み直して、もう一度挑戦してみよう。</p>';
+    }
+    h += '<button class="nextbtn" type="button" id="quiz-retry">もう一度挑戦する</button>';
+    h += '<button class="nextbtn sub" type="button" id="quiz-home">ニュース一覧にもどる</button>';
+    root.innerHTML = h;
+    window.scrollTo(0, 0);
+    document.getElementById('quiz-retry').addEventListener('click', startQuiz);
+    document.getElementById('quiz-home').addEventListener('click', showList);
+  }
+
   function load() {
     updatedEl.innerHTML = '読み込み中…';
     rootEl.innerHTML = '<p class="note">ニュースを読み込んでいます…</p>';
