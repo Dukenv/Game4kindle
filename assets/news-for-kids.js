@@ -58,18 +58,21 @@
   function render(data) {
     FLAT = (data && data.articles) || [];
     updatedEl.innerHTML = '一覧の更新： ' + esc(fmtUpdated(data && data.updatedAt)) + '（日本時間）';
-    if (!FLAT.length) { listWrap.innerHTML = '<p class="empty">ニュースがまだありません。</p>'; return; }
+    if (!FLAT.length) { rootEl.innerHTML = '<p class="empty">ニュースがまだありません。</p>'; return; }
     var h = '<h2 class="sechead">一般記事</h2>';
     var i;
     for (i = 0; i < FLAT.length; i++) if ((FLAT[i].corner || 'general') === 'general') h += itemHtml(FLAT[i], i);
+    if (data.quiz && data.quiz.length >= 5) {
+      h += '<a class="quizlink" href="news-quiz.html">ニュースクイズに挑戦！<span>一般記事の内容から5問出題されます。全問正解を目指そう</span></a>';
+    }
     h += '<h2 class="sechead">特別コーナー</h2><div class="corners">';
     h += '<div class="corner"><h3>野球についてのニュース</h3>';
     for (i = 0; i < FLAT.length; i++) if (FLAT[i].corner === 'baseball') h += miniHtml(FLAT[i], i);
     h += '</div><div class="corner"><h3>昆虫についての記事</h3>';
     for (i = 0; i < FLAT.length; i++) if (FLAT[i].corner === 'insect') h += miniHtml(FLAT[i], i);
     h += '</div></div>';
-    listWrap.innerHTML = h;
-    var links = listWrap.querySelectorAll('a.item, a.mini');
+    rootEl.innerHTML = h;
+    var links = rootEl.querySelectorAll('a.item, a.mini');
     for (var j = 0; j < links.length; j++) {
       links[j].addEventListener('click', function (ev) {
         ev.preventDefault();
@@ -123,7 +126,7 @@
     fetch(DATA_URL + '?t=' + new Date().getTime())
       .then(function (r) { return r.json(); })
       .then(render)
-      .catch(function () { listWrap.innerHTML = '<p class="empty">ニュースを読み込めませんでした。通信の状態を確認して、もう一度開いてください。</p>'; updatedEl.innerHTML = ''; });
+      .catch(function () { rootEl.innerHTML = '<p class="empty">ニュースを読み込めませんでした。通信の状態を確認して、もう一度開いてください。</p>'; updatedEl.innerHTML = ''; });
   }
   refreshBtn.addEventListener('click', function () { load(); });
   // If the browser restores the previous rendered page from its page cache

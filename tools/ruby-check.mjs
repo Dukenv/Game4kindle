@@ -27,5 +27,22 @@ for (const a of data.articles) {
     if (tMiss.length) { bad++; console.log('TITLE MISSING FURIGANA:', a.title, '->', tMiss.join(' ')); }
   }
 }
+if (Array.isArray(data.quiz)) {
+  for (const [i, q] of data.quiz.entries()) {
+    const texts = [q.q, ...(q.choices || []), q.explain || ''];
+    for (const t of texts) {
+      const bare = String(t).replace(/<ruby>[\s\S]*?<\/ruby>/g, '');
+      const missing = [...new Set([...bare].filter((c) => isKanji(c) && !set.has(c)))];
+      if (missing.length) {
+        bad++;
+        console.log('QUIZ MISSING FURIGANA:', 'Q' + (i + 1), '->', missing.join(' '));
+      }
+    }
+    if (!Array.isArray(q.choices) || q.choices.length !== 4 || !(q.answer >= 0 && q.answer < 4)) {
+      bad++;
+      console.log('QUIZ FORMAT ERROR:', 'Q' + (i + 1));
+    }
+  }
+}
 if (bad) { console.log(bad + ' article(s) violate the furigana rule'); process.exit(1); }
 console.log('OK: all summaries follow the grade-5 furigana rule');
