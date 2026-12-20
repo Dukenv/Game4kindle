@@ -140,6 +140,22 @@
   var quizQuestions = [];
   var quizIdx = 0;
   var quizScore = 0;
+  // Consecutive perfect runs, kept for today only (localStorage when available).
+  function todayKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+  }
+  function loadStreak() {
+    try {
+      var s = JSON.parse(window.localStorage.getItem('newsQuizStreak') || 'null');
+      if (s && s.d === todayKey() && s.n > 0) return s.n;
+    } catch (e) { /* storage unavailable: streak lives in memory only */ }
+    return 0;
+  }
+  function saveStreak(n) {
+    try { window.localStorage.setItem('newsQuizStreak', JSON.stringify({ d: todayKey(), n: n })); } catch (e) { /* ignore */ }
+  }
+  var quizStreak = loadStreak();
   function shuffle(arr) {
     var a = arr.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -215,8 +231,16 @@
     var h = '<div class="qhead">結果</div>';
     h += '<div class="score">5問中 ' + quizScore + '問 正解！</div>';
     if (quizScore === 5) {
-      h += '<div class="congrats">おめでとうございます！<br>この画面をお父さんお母さんに見せると<br>今日は追加で10分ゲームできます！</div>';
+      quizStreak++;
+      saveStreak(quizStreak);
+      if (quizStreak >= 2) {
+        h += '<div class="congrats">おめでとうございます！<br>' + quizStreak + '回連続全問正解です！<br>今日は追加で15分ゲームできます！</div>';
+      } else {
+        h += '<div class="congrats">おめでとうございます！<br>この画面をお父さんお母さんに見せると<br>今日は追加で10分ゲームできます！</div>';
+      }
     } else {
+      quizStreak = 0;
+      saveStreak(0);
       h += '<p class="note" style="text-align:center">全問正解まであと少し。ニュースを読み直して、もう一度挑戦してみよう。</p>';
     }
     h += '<button class="nextbtn" type="button" id="quiz-retry">もう一度挑戦する</button>';
