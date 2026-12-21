@@ -41,7 +41,11 @@
   // shown with the summary's furigana (the stored plain "lead" is its text).
   function leadHtml(it) {
     var s = (it.summary || '').split('\n')[0];
-    var cut = s.indexOf('。');
+    var cutJ = s.indexOf('。');
+    var cutE = s.indexOf('. ');
+    var cut = -1;
+    if (cutJ >= 0 && cutE >= 0) cut = Math.min(cutJ, cutE);
+    else cut = Math.max(cutJ, cutE);
     var first = cut >= 0 ? s.slice(0, cut + 1) : s;
     return richText(first);
   }
@@ -72,6 +76,12 @@
     for (i = 0; i < FLAT.length; i++) if ((FLAT[i].corner || 'general') === 'general') h += itemHtml(FLAT[i], i);
     if (QUIZ.length >= 5) {
       h += '<a class="quizlink" href="#" id="quiz-link">ニュースクイズに挑戦！<span>一般記事の内容から5問出題されます。全問正解を目指そう</span></a>';
+    }
+    var hasWorld = false;
+    for (i = 0; i < FLAT.length; i++) if (FLAT[i].corner === 'world') hasWorld = true;
+    if (hasWorld) {
+      h += '<h2 class="sechead">World News</h2>';
+      for (i = 0; i < FLAT.length; i++) if (FLAT[i].corner === 'world') h += itemHtml(FLAT[i], i);
     }
     h += '<h2 class="sechead">特別コーナー</h2><div class="corners">';
     h += '<div class="corner"><h3>野球についてのニュース</h3>';
@@ -121,10 +131,10 @@
     for (var i = 0; i < paras.length; i++) if (paras[i]) h += '<p>' + richText(paras[i]) + '</p>';
     h += '</div>';
     if (it.words && it.words.length) {
-      h += '<div class="words"><div class="wt">ことばの説明</div>';
+      h += '<div class="words"><div class="wt">' + (it.corner === 'world' ? 'Word Help' : 'ことばの説明') + '</div>';
       for (var k = 0; k < it.words.length; k++) {
         var w = it.words[k];
-        h += '<p class="w"><b>' + esc(w.t) + '（' + esc(w.r) + '）</b>：' + esc(w.m) + '</p>';
+        h += '<p class="w"><b>' + esc(w.t) + (w.r ? '（' + esc(w.r) + '）' : '') + '</b>：' + esc(w.m) + '</p>';
       }
       h += '</div>';
     }
