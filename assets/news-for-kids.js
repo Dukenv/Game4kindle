@@ -49,18 +49,32 @@
     var first = cut >= 0 ? s.slice(0, cut + 1) : s;
     return richText(first);
   }
+  // Route photos through a resizing proxy: some og:images are tens of MB
+  // (a 23MB NASA photo white-screened the Kindle browser on scroll,
+  // 2026-12-28). Thumbnails only need ~216px, reader photos ~900px.
+  function imgUrl(url, w, h) {
+    if (!url) return '';
+    var u = 'https://images.weserv.nl/?url=' + encodeURIComponent(url) + '&w=' + w + '&output=jpg&q=72';
+    if (h) u += '&h=' + h + '&fit=cover';
+    return u;
+  }
+  function imgTag(cls, url, w, h) {
+    return '<img' + (cls ? ' class="' + cls + '"' : '') + ' src="' + esc(imgUrl(url, w, h)) +
+      '" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\'' +
+      esc(url).replace(/'/g, '%27') + '\'">';
+  }
   function itemHtml(it, idx) {
     var h = '<a class="item' + (it.image ? ' hasimg' : '') + '" href="#" data-idx="' + idx + '">';
     h += '<div class="date">' + esc(fmtDate(it.date)) + (it.source ? '<span class="src">' + esc(it.source) + '</span>' : '') + '</div>';
     h += '<div class="title">' + richText(it.titleRuby || it.title) + '</div>';
     if (it.lead || it.summary) h += '<div class="desc">' + leadHtml(it) + '</div>';
-    if (it.image) h += '<img class="thumb" src="' + esc(it.image) + '" alt="">';
+    if (it.image) h += imgTag('thumb', it.image, 216, 152);
     h += '</a>';
     return h;
   }
   function miniHtml(it, idx) {
     var h = '<a class="mini" href="#" data-idx="' + idx + '">';
-    if (it.image) h += '<img src="' + esc(it.image) + '" alt="">';
+    if (it.image) h += imgTag('', it.image, 168, 128);
     h += '<div class="mtitle">' + richText(it.titleRuby || it.title) + '</div>';
     h += '</a>';
     return h;
@@ -127,7 +141,7 @@
     h += '<h2 class="rtitle">' + richText(it.titleRuby || it.title) + '</h2>';
     var paras = String(it.summary || '').split('\n');
     h += '<div class="rbody">';
-    if (it.image) h += '<figure class="rfig"><img src="' + esc(it.image) + '" alt=""><figcaption>写真：' + esc(it.source || '') + '</figcaption></figure>';
+    if (it.image) h += '<figure class="rfig">' + imgTag('', it.image, 900, 0) + '<figcaption>写真：' + esc(it.source || '') + '</figcaption></figure>';
     for (var i = 0; i < paras.length; i++) if (paras[i]) h += '<p>' + richText(paras[i]) + '</p>';
     h += '</div>';
     if (it.words && it.words.length) {
