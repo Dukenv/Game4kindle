@@ -1,1157 +1,1177 @@
 {
-  "updatedAt": "2026-12-29T03:16:46.024Z",
-  "articles": [
+ "updatedAt": "2026-12-29T09:08:21.020521Z",
+ "articles": [
+  {
+   "corner": "general",
+   "title": "月の南極を跳んで調べる3機のドローン",
+   "titleRuby": "月の<ruby>南極<rt>なんきょく</rt></ruby>を<ruby>跳んで<rt>とんで</rt></ruby>調べる3機のドローン",
+   "lead": "アメリカのNASAは、月の南極の近くを調べる3機の無人機「ムーンフォール」の製造を始める段階に入りました。",
+   "summary": "アメリカのNASAは、月の<ruby>南極<rt>なんきょく</rt></ruby>の近くを調べる3機の<ruby>無人機<rt>むじんき</rt></ruby>「ムーンフォール」の<ruby>製造<rt>せいぞう</rt></ruby>を始める<ruby>段階<rt>だんかい</rt></ruby>に入りました。2028年の終わりまでに<ruby>打ち上げる<rt>うちあげる</rt></ruby>計画です。\n月には空気がほとんどないので、プロペラでは飛べません。そこでこの<ruby>無人機<rt>むじんき</rt></ruby>は、小さなロケットエンジンを6基積み、<ruby>跳ぶ<rt>とぶ</rt></ruby>ように移動します。重さは約250キログラム、<ruby>差し渡し<rt>さしわたし</rt></ruby>は約2メートルです。1機が合計で約5キロメートルを移動し、<ruby>宇宙<rt>うちゅう</rt></ruby>飛行士や<ruby>探査車が<rt>たんさしゃが</rt></ruby>入りにくい場所を上から<ruby>撮影<rt>さつえい</rt></ruby>します。10台のカメラで<ruby>地形<rt>ちけい</rt></ruby>の地図を作るほか、地下に水の氷がある手がかりを<ruby>探す<rt>さがす</rt></ruby><ruby>装置<rt>そうち</rt></ruby>や、<ruby>放射線<rt>ほうしゃせん</rt></ruby>を測る<ruby>装置<rt>そうち</rt></ruby>も積みます。月の<ruby>南極<rt>なんきょく</rt></ruby>には、太陽の光が当たらない場所に氷が残っていると考えられています。\n集めた情報は、<ruby>将来<rt>しょうらい</rt></ruby>の月面<ruby>基地<rt>きち</rt></ruby>の場所選びに役立ちます。<ruby>跳び<rt>とび</rt></ruby>終わった後も、<ruby>地震計<rt>じしんけい</rt></ruby>などが月の夜を<ruby>越えて<rt>こえて</rt></ruby>動き続ける設計です。4機目も作られ、地球に<ruby>予備<rt>よび</rt></ruby>として残されます。",
+   "words": [
     {
-      "corner": "general",
-      "date": "2026-12-29T02:45:14.000Z",
-      "image": "https://image.kingsoft.jp/starthome/mainichi/2026-12-29/0ab03433f70815825711db99f432fadd_md.jpg",
-      "lead": "北九州市漫画ミュージアムで、国際コンテスト「北九州国際漫画大賞」の受賞作品展が開かれている。",
-      "source": "毎日新聞",
-      "summary": "北九州市<ruby>漫画<rt>まんが</rt></ruby>ミュージアムで、国際コンテスト「北九州国際<ruby>漫画<rt>まんが</rt></ruby>大賞」の受賞<ruby>作品展<rt>さくひんてん</rt></ruby>が開かれている。テーマは「歌う」で、44の国と<ruby>地域<rt>ちいき</rt></ruby>の818人から1428作品が集まった。\n大賞は日本のドリルボンバーさんの「遠回しに」で、小鳥の歌声をめぐる意外な結末が<ruby>審査<rt>しんさ</rt></ruby>員4人の<ruby>満場一致<rt>まんじょういっち</rt></ruby>で選ばれた。海外部門賞はフィリピンの作品で、<ruby>仕掛け<rt>しかけ</rt></ruby>時計の鳥を題材に文化の<ruby>違い<rt>ちがい</rt></ruby>も感じさせる。受賞17作品と館長賞10作品が<ruby>並び<rt>ならび</rt></ruby>、海外の作品には<ruby>起承転結<rt>きしょうてんけつ</rt></ruby>にとらわれないものもある。コンテストは2015年に始まり、今回は11回目だ。会場では<ruby>審査<rt>しんさ</rt></ruby>員の<ruby>講評<rt>こうひょう</rt></ruby>が書かれたリーフレットも配られ、作品の工夫を後から確かめられる。\n4コマ<ruby>漫画<rt>まんが</rt></ruby>は短いが、最後の1コマで笑いや<ruby>驚き<rt>おどろき</rt></ruby>を生む工夫がいる。<ruby>展示<rt>てんじ</rt></ruby>は1月17日までで、公式ホームページでは受賞作と<ruby>優秀<rt>ゆうしゅう</rt></ruby>作129作品も見られる。言葉が<ruby>違って<rt>ちがって</rt></ruby>も絵の面白さが伝わるか、比べながら読める。",
-      "title": "44の国と地域から集まった4コマ漫画の展示",
-      "titleRuby": "44の国と<ruby>地域<rt>ちいき</rt></ruby>から集まった4コマ<ruby>漫画<rt>まんが</rt></ruby>の<ruby>展示<rt>てんじ</rt></ruby>",
-      "url": "https://mainichi.jp/articles/20261228/k00/00m/310/156000c",
-      "words": [
-        {
-          "t": "受賞",
-          "r": "じゅしょう",
-          "m": "賞を受けること"
-        },
-        {
-          "t": "起承転結",
-          "r": "きしょうてんけつ",
-          "m": "話の組み立て方"
-        },
-        {
-          "t": "満場一致",
-          "r": "まんじょういっち",
-          "m": "全員の意見がそろうこと"
-        }
-      ]
+     "t": "無人機",
+     "r": "むじんき",
+     "m": "人が乗らずに動く機械"
     },
     {
-      "corner": "general",
-      "date": "2026-12-29T02:24:00.000Z",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99183/20261229de99183_E0000322188_1_l.jpg",
-      "lead": "帝国データバンクは、2027年1月から3月に値上げ予定の飲食料品が4445品目に上ると発表した。",
-      "source": "NHK",
-      "summary": "<ruby>帝国<rt>ていこく</rt></ruby>データバンクは、2027年1月から3月に<ruby>値上げ<rt>ねあげ</rt></ruby>予定の飲食料品が4445品目に上ると発表した。2026年の同じ時期1493品目の約3倍で、主要食品メーカー195社を調べた結果だ。\n1月は1710品目、2月は2376品目に集中し、4月は474品目にとどまる。<ruby>値上げ<rt>ねあげ</rt></ruby>は例年4月に多いが、2027年4月から飲食料品の消費税が8%から1%に下がる予定のため、メーカーが<ruby>値上げ<rt>ねあげ</rt></ruby>を<ruby>前倒し<rt>まえだおし</rt></ruby>している可能性がある。原材料の価格<ruby>上昇<rt>じょうしょう</rt></ruby>も理由に挙げられている。例えば、食パンなど276品目を平均4.7%<ruby>値上げ<rt>ねあげ</rt></ruby>する会社や、チーズやバターなどを上げる会社がある。2026年1年間の<ruby>値上げ<rt>ねあげ</rt></ruby>は2万368品目で、2年連続で2万品目を<ruby>超えた<rt>こえた</rt></ruby>。\n消費税が下がっても、本体価格が先に上がれば、店で<ruby>払う<rt>はらう</rt></ruby>金額がどれだけ下がるかは分かりにくい。4月<ruby>以降<rt>いこう</rt></ruby>、<ruby>値札<rt>ねふだ</rt></ruby>がどう変わるかを、税率と本体価格の両方で確かめる必要がある。",
-      "title": "食品の値上げ、来年1月から3月で4445品目",
-      "titleRuby": "食品の<ruby>値上げ<rt>ねあげ</rt></ruby>、来年1月から3月で4445品目",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
-      "words": [
-        {
-          "t": "品目",
-          "r": "ひんもく",
-          "m": "商品の種類の数え方"
-        },
-        {
-          "t": "消費税",
-          "r": "しょうひぜい",
-          "m": "買い物にかかる税金"
-        },
-        {
-          "t": "前倒し",
-          "r": "まえだおし",
-          "m": "予定より早く行うこと"
-        }
-      ]
+     "t": "探査",
+     "r": "たんさ",
+     "m": "未知の場所を調べること"
     },
     {
-      "corner": "baseball",
-      "title": "巨人・浦田選手、故郷の長崎で野球教室",
-      "titleRuby": "<ruby>巨人<rt>きょじん</rt></ruby>・<ruby>浦田選手<rt>うらたせんしゅ</rt></ruby>、<ruby>故郷<rt>こきょう</rt></ruby>の長崎で野球教室",
-      "lead": "巨人の浦田俊輔選手が、地元の長崎で開かれた野球教室に参加しました。",
-      "summary": "<ruby>巨人<rt>きょじん</rt></ruby>の<ruby>浦田俊輔選手<rt>うらたしゅんすけせんしゅ</rt></ruby>が、地元の長崎で開かれた野球教室に参加しました。長崎出身のプロ野球選手が集まる「長崎県人会」の行事で、<ruby>川棚町<rt>かわたなまち</rt></ruby>で開かれました。<ruby>浦田選手<rt>うらたせんしゅ</rt></ruby>が参加するのは2年連続で、選手たちは笑顔の写真も公開しました。\n教室には西武の<ruby>隅田知一郎投手<rt>すみだちひろとうしゅ</rt></ruby>やヤクルトの<ruby>増田珠選手<rt>ますだたませんしゅ</rt></ruby>も参加し、阪神などで<ruby>活躍<rt>かつやく</rt></ruby>した<ruby>下柳剛さん<rt>しもやなぎつよしさん</rt></ruby>も子どもたちと交流しました。<ruby>浦田選手<rt>うらたせんしゅ</rt></ruby>は「色んな方と会えて話せて楽しかったです。<ruby>子供<rt>こども</rt></ruby>たちがかわいすぎて<ruby>癒やされ<rt>いやされ</rt></ruby>ました」と<ruby>振り返り<rt>ふりかえり</rt></ruby>、<ruby>下柳さん<rt>しもやなぎさん</rt></ruby>のことを「<ruby>優しい<rt>やさしい</rt></ruby>おじちゃんです」と<ruby>紹介<rt>しょうかい</rt></ruby>しました。\n<ruby>故郷<rt>こきょう</rt></ruby>の子どもたちにとって、プロ選手から直接教えてもらえる時間は特別です。<ruby>浦田選手<rt>うらたせんしゅ</rt></ruby>は「また来年も楽しみにしてます」と話し、来年の教室への<ruby>意欲<rt>いよく</rt></ruby>も見せました。ファンからは「地元愛、とっても良いな」という声が寄せられています。",
-      "words": [
-        {
-          "t": "県人会",
-          "r": "けんじんかい",
-          "m": "同じ県の出身者が集まる会"
-        },
-        {
-          "t": "交流",
-          "r": "こうりゅう",
-          "m": "人と人が出会って話したり一緒に活動したりすること"
-        }
-      ],
-      "date": "2026-12-29T02:05:00.000Z",
-      "source": "日刊スポーツ",
-      "url": "https://www.nikkansports.com/baseball/news/202612290000440.html",
-      "image": "https://www.nikkansports.com/baseball/news/img/202612290000440-w500_0.jpg"
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-29T02:00:00.000Z",
-      "image": "https://imgopt.asahi.com/ogp/AS20261222002672_comm.jpg",
-      "lead": "北海道の名物ジンギスカンに使う羊肉の値段が上がり、気軽な食べ物から「ごちそう」になりつつある。",
-      "source": "朝日新聞",
-      "summary": "北海道の名物ジンギスカンに使う羊肉の<ruby>値段<rt>ねだん</rt></ruby>が上がり、気軽な食べ物から「ごちそう」になりつつある。日本で消費される羊肉は99%以上が輸入で、国産は1%未満だ。\n2025年の羊肉の平均輸入価格は1キロ当たり1369円で、2000年の271円の5倍を<ruby>超えた<rt>こえた</rt></ruby>。2026年1月から10月も1716円と前年より約<ruby>3割<rt>3わり</rt></ruby>高い。世界最大の輸出国オーストラリアでは、羊毛中心から肉の質を<ruby>重視<rt>じゅうし</rt></ruby>する生産へ変わり、<ruby>冷蔵<rt>れいぞう</rt></ruby>輸送の技術も進んだ。羊肉は<ruby>宗教<rt>しゅうきょう</rt></ruby>上の食のタブーに<ruby>触れ<rt>ふれ</rt></ruby>にくく、世界の<ruby>需要<rt>じゅよう</rt></ruby>も大きいと<ruby>指摘<rt>してき</rt></ruby>する声もある。北海道<ruby>滝川市<rt>たきかわし</rt></ruby>の<ruby>老舗<rt>しにせ</rt></ruby>では、<ruby>創業<rt>そうぎょう</rt></ruby>70周年の行事に多くの客が集まり、開店<ruby>時刻<rt>じこく</rt></ruby>を早めるほどだった。地元の人にとって身近だった料理の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>家計<rt>かけい</rt></ruby>に<ruby>響く<rt>ひびく</rt></ruby>水準になっている。\n輸入に<ruby>頼る<rt>たよる</rt></ruby>食品は、海外の生産や輸送の変化で価格が動きやすい。ジンギスカンの<ruby>値段<rt>ねだん</rt></ruby>は、北海道の食文化が世界の市場とつながっていることを示している。",
-      "title": "羊肉が高くなった理由とジンギスカン",
-      "titleRuby": "羊肉が高くなった理由とジンギスカン",
-      "url": "http://www.asahi.com/articles/ASVDQ24DMVDQIIPE003M.html?ref=rss",
-      "words": [
-        {
-          "t": "輸入",
-          "r": "ゆにゅう",
-          "m": "外国から買って入れること"
-        },
-        {
-          "t": "需要",
-          "r": "じゅよう",
-          "m": "買いたいと思う量"
-        },
-        {
-          "t": "消費",
-          "r": "しょうひ",
-          "m": "使ってなくすこと"
-        }
-      ]
-    },
-    {
-      "corner": "baseball",
-      "title": "度会選手、苦手だった守備が楽しくなった",
-      "titleRuby": "度会選手、苦手だった守備が楽しくなった",
-      "lead": "DeNAの度会隆輝選手は、プロ3年目の今季、初めてゴールデン・グラブ賞とベストナインの両方に選ばれました。",
-      "summary": "DeNAの<ruby>度会隆輝選手<rt>わたらいりゅうきせんしゅ</rt></ruby>は、プロ3年目の今季、初めてゴールデン・グラブ賞とベストナインの両方に選ばれました。134試合に出て<ruby>打率2割7分4厘<rt>だりつにわりななぶよんりん</rt></ruby>、9本のホームランを打ち、チームの日本シリーズ進出に力を貸しました。28日に出演したテレビ番組で、今季を<ruby>振り返って<rt>ふりかえって</rt></ruby>話しました。\n度会選手は1年目、守備でとても苦労したと言います。プロの打球は速く、強い打球がたくさん飛んでくるからです。ところが今季は、守備に入るときに「飛んでこい」という気持ちになれるようになりました。苦手だった守備が楽しくなったことが、大きな成長につながったのです。テレビ番組に出た高木豊さんも「急成長ですよ」とほめました。\n打つことだけでなく守ることも上達した度会選手は、「プロに入って一番<ruby>充実<rt>じゅうじつ</rt></ruby>した1年だった」と話しています。来季は<ruby>打撃<rt>だげき</rt></ruby>と守備の両方で、さらにチームを引っぱる<ruby>存在<rt>そんざい</rt></ruby>を目指します。",
-      "words": [
-        {
-          "t": "ゴールデン・グラブ賞",
-          "r": "ごーるでん・ぐらぶしょう",
-          "m": "守備のうまい選手に贈られる賞"
-        },
-        {
-          "t": "打率",
-          "r": "だりつ",
-          "m": "打席でヒットを打った割合"
-        }
-      ],
-      "date": "2026-12-29T01:41:42.000Z",
-      "source": "日刊スポーツ",
-      "url": "https://www.nikkansports.com/baseball/news/202612290000422.html",
-      "image": "https://www.nikkansports.com/baseball/news/img/202612290000422-w500_0.jpg"
-    },
-    {
-      "corner": "baseball",
-      "title": "ロッテジュニアからプロ19人、12球団で最多",
-      "titleRuby": "ロッテジュニアからプロ19人、12球団で最多",
-      "lead": "小学生がプロ球団のユニホームを着て日本一を争うNPBジュニアトーナメントで、千葉ロッテマリーンズジュニアの出身選手が19人もプロ入りしています。",
-      "summary": "小学生がプロ球団のユニホームを着て日本一を争うNPBジュニアトーナメントで、千葉ロッテマリーンズジュニアの出身選手が19人もプロ入りしています。これは12球団のジュニアチームの中で最も多い数です。\n2005年の第1回大会のメンバーからは、<ruby>近藤健介選手<rt>こんどうけんすけせんしゅ</rt></ruby>ら4人がプロになりました。その後も、<ruby>藤平尚真投手<rt>ふじひらしょうまとうしゅ</rt></ruby>や<ruby>木澤尚文投手<rt>きざわなおふみとうしゅ</rt></ruby>のようにドラフト1位で選ばれる選手が続き、<ruby>田宮裕涼選手<rt>たみやゆうりょうせんしゅ</rt></ruby>など<ruby>捕手<rt>ほしゅ</rt></ruby>も生まれています。ドラフト1位の出身者は5人で、これも最多です。2位のソフトバンクジュニアは14人なので、ロッテは5人の差をつけています。\n小学生のときにプロのユニホームを着て全国の強い選手と戦った経験は、その後の成長の力になります。今年の大会は12月26日から29日まで、神宮球場などで開かれ、全国から小学5、6年生の<ruby>精鋭<rt>せいえい</rt></ruby>が集まりました。この中から次のプロ選手が生まれるかもしれません。",
-      "words": [
-        {
-          "t": "ドラフト",
-          "r": "どらふと",
-          "m": "プロ球団が新しい選手を選ぶ会議のこと"
-        },
-        {
-          "t": "輩出",
-          "r": "はいしゅつ",
-          "m": "すぐれた人を次々と送り出すこと"
-        }
-      ],
-      "date": "2026-12-29T01:22:22.000Z",
-      "source": "Full-Count",
-      "url": "https://full-count.jp/2026/12/29/post2065078/",
-      "image": "https://full-count.jp/wp-content/uploads/2026/12/29102310/20261230_kondoh_tamiya_kri_mr.jpg"
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-29T01:20:31.000Z",
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/29/da08fa295dbc1aed65640f5f2bb46310056703863fbafaea88ebbe0a4107556a.jpg",
-      "lead": "気象庁によると、2027年1月1日から少なくとも4日ごろまで、日本付近は強い冬型の気圧配置になる見込みだ。",
-      "source": "Yahoo!ニュース",
-      "summary": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によると、2027年1月1日から少なくとも4日ごろまで、日本付近は強い冬型の気圧配置になる<ruby>見込み<rt>みこみ</rt></ruby>だ。北日本から西日本で<ruby>荒れた<rt>あれた</rt></ruby>天気となり、<ruby>警報<rt>けいほう</rt></ruby>級の大雪になる所もある。\n元日は低気圧が発達しながら北へ進み、その後、上空約1500メートルに平年より5度から10度低い寒気が<ruby>流れ込む<rt>ながれこむ</rt></ruby>。31日ごろにいったん寒さが和らぐため、元日に雨から雪へ変わる所も多い。日本海側を中心に雪が強まり、太平洋側にも雪雲が<ruby>流れ込む<rt>ながれこむ</rt></ruby>可能性がある。<ruby>気象庁<rt>きしょうちょう</rt></ruby>は1月3日ごろから約5日間、日本海側を中心に雪がかなり多くなる可能性も示している。急な気温の変化による体調不良や、水道の<ruby>凍結<rt>とうけつ</rt></ruby>にも注意が<ruby>呼びかけ<rt>よびかけ</rt></ruby>られている。\n年末年始は帰省や旅行で移動する人が多い。道路や鉄道、空の便に<ruby>影響<rt>えいきょう</rt></ruby>が出るおそれがあるため、出かける前に最新の気象情報と交通情報を確かめ、水道管の<ruby>凍結<rt>とうけつ</rt></ruby>にも備えたい。",
-      "title": "元日から強い寒波、日本海側で大雪のおそれ",
-      "titleRuby": "元日から強い寒波、日本海側で大雪のおそれ",
-      "url": "https://news.yahoo.co.jp/pickup/6608016?source=rss",
-      "words": [
-        {
-          "t": "気圧配置",
-          "r": "きあつはいち",
-          "m": "高気圧と低気圧の並び方"
-        },
-        {
-          "t": "寒気",
-          "r": "かんき",
-          "m": "冷たい空気"
-        },
-        {
-          "t": "警報",
-          "r": "けいほう",
-          "m": "危険を知らせる知らせ"
-        }
-      ]
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-29T01:15:12.000Z",
-      "image": "https://image.kingsoft.jp/starthome/mainichi/2026-12-29/b639d6c17b08c4d689869ce511aff9e8_md.jpg",
-      "lead": "石川県輪島市門前町の仮設団地で12月26日と27日、大学生ら約30人が通路や階段に滑り止めの「わらこも」を敷いた。",
-      "source": "毎日新聞",
-      "summary": "石川県輪島市門前町の仮設<ruby>団地<rt>だんち</rt></ruby>で12月26日と27日、大学生ら約30人が通路や<ruby>階段<rt>かいだん</rt></ruby>に<ruby>滑り止め<rt>すべりどめ</rt></ruby>の「わらこも」を<ruby>敷いた<rt>しいた</rt></ruby>。3年連続の<ruby>支援<rt>しえん</rt></ruby>活動で、約1300<ruby>枚<rt>まい</rt></ruby>を一<ruby>枚<rt>まい</rt></ruby>ずつ固定した。\n仮設<ruby>団地<rt>だんち</rt></ruby>300戸には現在243世帯が<ruby>暮らし<rt>ぐらし</rt></ruby>、仮住まいで3度目の<ruby>年の瀬<rt>としのせ</rt></ruby>を<ruby>迎える<rt>むかえる</rt></ruby>。活動は2024年の<ruby>暮れ<rt>くれ</rt></ruby>に大学教授が「一人のけが人も出したくない」と<ruby>呼びかけ<rt>よびかけ</rt></ruby>て始まった。今年は4大学の学生と教職員が参加した。家を直して出る人がいる一方、別の<ruby>団地<rt>だんち</rt></ruby>から移ってきた世帯もある。別の<ruby>団地<rt>だんち</rt></ruby>から移ってきた住民は、道路や電気、水道の<ruby>復旧<rt>ふっきゅう</rt></ruby>に4年から5年かかると話し、<ruby>繰り返し<rt>くりかえし</rt></ruby><ruby>訪れる<rt>おとずれる</rt></ruby>学生に元気をもらえると喜んだ。\n雪や<ruby>凍結<rt>とうけつ</rt></ruby>で転ぶ事故は、<ruby>高齢<rt>こうれい</rt></ruby>の人ほど大きなけがにつながりやすい。わらこもは昔ながらの材料だが、毎日の歩行を守る具体的な備えになる。復興には家だけでなく、冬を安全に過ごす支えも欠かせない。",
-      "title": "仮設住宅にわらこも、大学生が雪道の安全を守る",
-      "titleRuby": "仮設<ruby>住宅<rt>じゅうたく</rt></ruby>にわらこも、大学生が雪道の安全を守る",
-      "url": "https://mainichi.jp/articles/20261227/k00/00m/310/150000c",
-      "words": [
-        {
-          "t": "仮設",
-          "r": "かせつ",
-          "m": "一時的に作ること"
-        },
-        {
-          "t": "復興",
-          "r": "ふっこう",
-          "m": "災害の前より良く立て直すこと"
-        },
-        {
-          "t": "凍結",
-          "r": "とうけつ",
-          "m": "凍って固まること"
-        }
-      ]
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-29T00:15:14.000Z",
-      "image": "https://image.kingsoft.jp/starthome/mainichi/2026-12-29/157fc805fc0438c59aea2cae6b84c7f0_md.jpg",
-      "lead": "千葉県銚子市は、銚子漁港の2026年の年間水揚げ量が8万トン台と、過去最低になる見通しを発表した。",
-      "source": "毎日新聞",
-      "summary": "千葉県<ruby>銚子<rt>ちょうし</rt></ruby>市は、<ruby>銚子<rt>ちょうし</rt></ruby>漁港の2026年の年間<ruby>水揚げ<rt>みずあげ</rt></ruby>量が8万トン台と、過去最低になる見通しを発表した。2025年は22万3994トンで日本一だったが、1年で大きく減った。\n12月23日までに8万2964トンで、順位は5位にとどまる<ruby>見込み<rt>みこみ</rt></ruby>だ。統計を始めた1971年以来、10万トンを切った年はなかった。主な理由はマイワシの不漁で、2025年の約19万トンから2026年は2万トンあまりに減った。一方、<ruby>値段<rt>ねだん</rt></ruby>の高いマグロ類は好調で、<ruby>水揚げ<rt>みずあげ</rt></ruby>金額は2025年の243億円を<ruby>超え<rt>こえ</rt></ruby>る見通しだ。1月から10月末の<ruby>水揚げ<rt>みずあげ</rt></ruby>量は、鳥取県の<ruby>境港<rt>さかいみなと</rt></ruby>が14万429トンで最も多く、<ruby>銚子<rt>ちょうし</rt></ruby>は7万2694トンだった。サバは2025年より回復したものの、マイワシの減少を<ruby>補え<rt>おぎなえ</rt></ruby>なかった。\n魚の群れは海流や水温で移動するため、漁港の順位は年ごとに変わる。量が減っても金額が増える場合があり、水産業を見るには魚種ごとの変化も調べる必要がある。",
-      "title": "銚子漁港の水揚げ量が過去最低の見通し",
-      "titleRuby": "<ruby>銚子<rt>ちょうし</rt></ruby>漁港の<ruby>水揚げ<rt>みずあげ</rt></ruby>量が過去最低の見通し",
-      "url": "https://mainichi.jp/articles/20261225/k00/00m/310/443000c",
-      "words": [
-        {
-          "t": "水揚げ量",
-          "r": "みずあげりょう",
-          "m": "港に運び込まれた魚の量"
-        },
-        {
-          "t": "不漁",
-          "r": "ふりょう",
-          "m": "魚があまり取れないこと"
-        },
-        {
-          "t": "漁港",
-          "r": "ぎょこう",
-          "m": "漁船が出入りする港"
-        }
-      ]
-    },
-    {
-      "corner": "world",
-      "title": "Purple Sea Urchins Are Coming Back in Ireland",
-      "titleRuby": "Purple Sea Urchins Are Coming Back in Ireland",
-      "lead": "Purple sea urchins are slowly coming back to a bay in Ireland after almost disappearing.",
-      "summary": "Purple sea urchins are slowly coming back to a bay in Ireland after almost disappearing. The place is Lough Hyne in County Cork. It became Ireland's first marine nature reserve in 1981. Long ago, about 250,000 purple urchins lived there, but in recent years only about 100 were left.\nToo much plant food in the water helped green algae grow, and young urchins could not settle and survive. Over the last five years, the water has become cleaner and the algae has decreased. In January, scientists heard that urchins were grazing on big rocks on the north shore.\nIn November, university students and local volunteers searched the shore for two days. They swam with snorkels and used viewing boxes to look under water. They counted 200 purple sea urchins. It is the strongest sign in decades that the urchins are recovering, and the team asks people to report any more they see.",
-      "words": [
-        {
-          "t": "sea urchin",
-          "r": "",
-          "m": "a small sea animal covered in spines"
-        },
-        {
-          "t": "algae",
-          "r": "",
-          "m": "simple green living things that grow in water"
-        },
-        {
-          "t": "volunteer",
-          "r": "",
-          "m": "a person who helps without being paid"
-        }
-      ],
-      "date": "2026-12-29T00:01:13.000Z",
-      "source": "Gov.ie",
-      "url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/press-releases/purple-sea-urchin-shows-signs-of-recovery-in-lough-hyne/",
-      "image": ""
-    },
-    {
-      "corner": "baseball",
-      "title": "兄弟で一つの打席を37日かけて完成させた",
-      "titleRuby": "兄弟で一つの打席を37日かけて完成させた",
-      "lead": "アメリカのマイナーリーグで、兄弟が37日かけて一つの打席を完成させる珍しい記録が生まれました。",
-      "summary": "アメリカのマイナーリーグで、兄弟が37日かけて一つの打席を完成させる<ruby>珍しい<rt>めずらしい</rt></ruby>記録が生まれました。ドジャースの三<ruby>塁<rt>るい</rt></ruby>コーチ、ディノ・イベルさんの息子、ブレイディ選手とトレイ選手の兄弟です。父のディノさんは<ruby>大谷翔平選手<rt>おおたにしょうへいせんしゅ</rt></ruby>と同じチームで働いています。\n7月19日、兄のブレイディ選手が打席に立ち、2ボールになったところで雨と<ruby>雷<rt>かみなり</rt></ruby>のため試合が止まりました。試合が再開されたのは8月25日でしたが、そのとき兄は上のクラスへ上がっていました。代わりに打席に立ったのは、夏のドラフトでプロ入りしたばかりの弟トレイ選手でした。弟は四球を選んで<ruby>塁<rt>るい</rt></ruby>に出ました。\n試合の記録の日付は7月19日のままなので、弟はプロ初出場の約1か月前に、対戦したことのない投手から四球をもらったことになります。アメリカの記者が選んだ2026年の信じられない野球の出来事の一つに挙げられました。",
-      "words": [
-        {
-          "t": "打席",
-          "r": "だせき",
-          "m": "バッターが打つ番のこと"
-        },
-        {
-          "t": "四球",
-          "r": "しきゅう",
-          "m": "ボールが4つで一塁へ進めること。フォアボール"
-        }
-      ],
-      "date": "2026-12-29T00:00:00.000Z",
-      "source": "ETtoday運動雲",
-      "url": "https://sports.ettoday.net/news/3296229",
-      "image": "https://cdn2.ettoday.net/images/9078/e9078014.jpg"
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-28T23:12:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-01341270-playboyz-000-1-view.jpg?exp=10800",
-      "lead": "政府は2027年度の税制改正大綱で、2028年5月から電気自動車（EV）の自動車重量税に、最大で年9400円を上乗せする方針を決めた。",
-      "source": "Yahoo!ニュース",
-      "summary": "政府は2027年度の<ruby>税制改正大綱<rt>ぜいせいかいせいたいこう</rt></ruby>で、2028年5月から電気自動車（EV）の自動車重量税に、最大で年9400円を上乗せする<ruby>方針<rt>ほうしん</rt></ruby>を決めた。車検のたびに<ruby>納める<rt>おさめる</rt></ruby>税金だ。\nEVは<ruby>普及<rt>ふきゅう</rt></ruby>を進めるため、減税や<ruby>補助金<rt>ほじょきん</rt></ruby>で<ruby>優遇<rt>ゆうぐう</rt></ruby>されてきた。しかし電池を積む分、ガソリン車より重いのに重量税が<ruby>免除<rt>めんじょ</rt></ruby>される期間があり、ガソリン税も<ruby>払わない<rt>はらわない</rt></ruby>ため、<ruby>不公平<rt>ふこうへい</rt></ruby>だという声があった。反対に、同じ重さのハイブリッド車より<ruby>負担<rt>ふたん</rt></ruby>が大きくなるのはおかしいという意見もある。<ruby>税制改正大綱<rt>ぜいせいかいせいたいこう</rt></ruby>は、税金の決まりをどう変えるかを示す政府の<ruby>方針<rt>ほうしん</rt></ruby>で、<ruby>法律<rt>ほうりつ</rt></ruby>の<ruby>改正<rt>かいせい</rt></ruby>を経て<ruby>実施<rt>じっし</rt></ruby>される。EVを買った人からは、買った後に<ruby>負担<rt>ふたん</rt></ruby>が増えることへの不満も出ている。\n重量税は1971年に、道路整備の<ruby>費用<rt>ひよう</rt></ruby>を重い車ほど多く<ruby>負担<rt>ふたん</rt></ruby>する考えで始まった。<ruby>環境<rt>かんきょう</rt></ruby>にやさしい車を増やすことと、道路を使う<ruby>負担<rt>ふたん</rt></ruby>を公平に分けることを、どう両立させるかが課題になっている。",
-      "title": "電気自動車の重量税に上乗せ、公平さが議論に",
-      "titleRuby": "電気自動車の重量税に上乗せ、公平さが<ruby>議論<rt>ぎろん</rt></ruby>に",
-      "url": "https://news.yahoo.co.jp/articles/1661e2e4e44a2da086bfbb90d6634334550d4f2b",
-      "words": [
-        {
-          "t": "重量税",
-          "r": "じゅうりょうぜい",
-          "m": "車の重さに応じて払う税金"
-        },
-        {
-          "t": "補助金",
-          "r": "ほじょきん",
-          "m": "国などが助けるために出すお金"
-        },
-        {
-          "t": "公平",
-          "r": "こうへい",
-          "m": "偏りがなく平等なこと"
-        }
-      ]
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-28T23:00:00.000Z",
-      "image": "https://imgopt.asahi.com/ogp/AS20261226003160_comm.jpg",
-      "lead": "川崎重工業は、犬型ロボット「Home LEO（ホーム・レオ）」の開発を進めている。",
-      "source": "朝日新聞",
-      "summary": "川崎重工業は、犬型ロボット「Home LEO（ホーム・レオ）」の開発を進めている。4本足で歩き、<ruby>階段<rt>かいだん</rt></ruby>の上り下りもでき、神戸市の<ruby>介護<rt>かいご</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>で入居者と会話する試験が行われた。\nホーム・レオは会話を楽しむペットではなく、<ruby>高齢<rt>こうれい</rt></ruby>者の生活を<ruby>支援<rt>しえん</rt></ruby>する<ruby>役割<rt>やくわり</rt></ruby>を目指す。AIを使って健康状態の変化や火の消し<ruby>忘れ<rt>わすれ</rt></ruby>に気づき、家族や<ruby>介護<rt>かいご</rt></ruby>の人へ<ruby>連絡<rt>れんらく</rt></ruby>することも考えられている。産業用ロボットを半世紀以上作ってきた会社が、工場の生産性とは<ruby>違う<rt>ちがう</rt></ruby>、人への<ruby>配慮<rt>はいりょ</rt></ruby>を学んでいる。神戸市の<ruby>施設<rt>しせつ</rt></ruby>では、90代の入居者に「何か得意なものはある？」と話しかけ、答えに合わせて返事をする様子が見られた。話すときは上体を起こし、<ruby>座った<rt>すわった</rt></ruby>人の<ruby>目線<rt>めせん</rt></ruby>に顔を近づける。\n2028年度の<ruby>販売<rt>はんばい</rt></ruby>を目指しているが、価格はまだ決まっていない。一人<ruby>暮らし<rt>ぐらし</rt></ruby>の<ruby>高齢<rt>こうれい</rt></ruby>者が増える中、ロボットが人の仕事を助けられるか、実際の<ruby>介護<rt>かいご</rt></ruby>現場での結果が問われる。",
-      "title": "犬型ロボットが高齢者の暮らしを見守る",
-      "titleRuby": "犬型ロボットが<ruby>高齢<rt>こうれい</rt></ruby>者の<ruby>暮らし<rt>ぐらし</rt></ruby>を見守る",
-      "url": "http://www.asahi.com/articles/ASVDV4GNGVDVULFA02PM.html?ref=rss",
-      "words": [
-        {
-          "t": "介護",
-          "r": "かいご",
-          "m": "日常生活を助けること"
-        },
-        {
-          "t": "産業",
-          "r": "さんぎょう",
-          "m": "物を作るなどの仕事"
-        },
-        {
-          "t": "配慮",
-          "r": "はいりょ",
-          "m": "相手を思いやること"
-        }
-      ]
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-28T22:30:00.000Z",
-      "image": "https://image.kingsoft.jp/starthome/mainichi/2026-12-28/b0fcb645aeb99115f41c19830f4717f8.jpg",
-      "lead": "沖縄県の石垣島と西表島の間にある日本最大のサンゴ礁「石西礁湖」で、海底の砂にリンが多い場所ほどサンゴの種類や数が少ないことが分かった。",
-      "source": "毎日新聞",
-      "summary": "沖縄県の<ruby>石垣島<rt>いしがきじま</rt></ruby>と<ruby>西表島<rt>いりおもてじま</rt></ruby>の間にある日本最大の<ruby>サンゴ礁<rt>さんごしょう</rt></ruby>「石西<ruby>礁湖<rt>しょうこ</rt></ruby>」で、海底の<ruby>砂<rt>すな</rt></ruby>にリンが多い場所ほどサンゴの種類や数が少ないことが分かった。北里大学などの研究チームが発表した。\nリンは肥料や<ruby>家畜<rt>かちく</rt></ruby>のふんに<ruby>含まれる<rt>ふくまれる</rt></ruby><ruby>栄養分<rt>えいようぶん</rt></ruby>で、主に陸から海へ<ruby>流れ込む<rt>ながれこむ</rt></ruby>。チームは2021年から2025年に31地点の周辺で<ruby>砂<rt>すな</rt></ruby>を集め、297種類、約5万<ruby>群体<rt>ぐんたい</rt></ruby>のサンゴと比べた。<ruby>砂<rt>すな</rt></ruby>1グラム当たりのリンが0.1マイクログラム高いほど、サンゴの種類は約6種類減り、<ruby>群体<rt>ぐんたい</rt></ruby>数は約23%少なかった。<ruby>目標値<rt>もくひょうち</rt></ruby>は0.19マイクログラムとされた。石西<ruby>礁湖<rt>しょうこ</rt></ruby>では、サンゴが海底の半分以上を<ruby>覆う<rt>おおう</rt></ruby><ruby>海域<rt>かいいき</rt></ruby>が1980年に比べて2<ruby>割<rt>わり</rt></ruby>以下に減った。竹富島の周辺ではリンが<ruby>注意値<rt>ちゅういち</rt></ruby>の約90倍に達した場所もあった。\n海水温の<ruby>上昇<rt>じょうしょう</rt></ruby>を<ruby>地域<rt>ちいき</rt></ruby>だけで止めるのは<ruby>難しい<rt>むずかしい</rt></ruby>が、<ruby>堆肥<rt>たいひ</rt></ruby>の管理や<ruby>排水<rt>はいすい</rt></ruby><ruby>処理<rt>しょり</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>すれば、陸から入るリンを減らせる。サンゴを守るには、海だけでなく陸の<ruby>暮らし<rt>ぐらし</rt></ruby>も見直す必要がある。",
-      "title": "サンゴを守る鍵は海底の砂にたまるリン",
-      "titleRuby": "サンゴを守る<ruby>鍵<rt>かぎ</rt></ruby>は海底の<ruby>砂<rt>すな</rt></ruby>にたまるリン",
-      "url": "https://mainichi.jp/articles/20261228/k00/00m/040/256000c",
-      "words": [
-        {
-          "t": "サンゴ礁",
-          "r": "さんごしょう",
-          "m": "サンゴが集まってできた地形"
-        },
-        {
-          "t": "栄養分",
-          "r": "えいようぶん",
-          "m": "生き物が育つのに必要な成分"
-        },
-        {
-          "t": "排水",
-          "r": "はいすい",
-          "m": "使い終わって流す水"
-        }
-      ]
-    },
-    {
-      "corner": "world",
-      "title": "A New Armored Dinosaur From Utah",
-      "titleRuby": "A New Armored Dinosaur From Utah",
-      "lead": "Scientists have found a new kind of armored dinosaur that lived in Utah about 142 million years ago.",
-      "summary": "Scientists have found a new kind of armored dinosaur that lived in Utah about 142 million years ago. Its name is Crosspelta deblieuxi. It was an ankylosaur, a plant-eating dinosaur with a body covered in hard, bony plates.\nThe fossils come from at least three animals, one adult and two young ones. They were found in eastern Utah, in rocks called the Cedar Mountain Formation. The dinosaur had wide, almost square plates along its back. Each plate had a small spine pointing up near its back edge.\nCrosspelta is the oldest clear ankylosaur from the Cretaceous period in North America. It mixes features of an older relative and a younger one, so it helps scientists see how these armored dinosaurs changed over time. Later kinds grew wider bodies, which may have kept them from being flipped over by hungry hunters. For Crosspelta, its wide body and strong back plates were like a shield it carried everywhere.",
-      "words": [
-        {
-          "t": "armored",
-          "r": "",
-          "m": "covered with a hard shell for protection"
-        },
-        {
-          "t": "fossil",
-          "r": "",
-          "m": "the hard remains of a living thing from long ago"
-        },
-        {
-          "t": "plate",
-          "r": "",
-          "m": "a flat, hard piece of bone on an animal's body"
-        }
-      ],
-      "date": "2026-12-28T22:14:33.000Z",
-      "source": "Sci.News",
-      "url": "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html",
-      "image": "https://cdn.sci.news/images/2026/12/image_15296f-Crosspelta-deblieuxi.jpg"
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-28T22:00:00.000Z",
-      "image": "https://imgopt.asahi.com/ogp/AS20261226002215_comm.jpg",
-      "lead": "自治体が発注する工事や委託事業で、働く人に適正な報酬を払うよう求める「公契約条例」を持つ自治体が、少なくとも102になった。",
-      "source": "朝日新聞",
-      "summary": "自治体が発注する工事や<ruby>委託<rt>いたく</rt></ruby>事業で、働く人に適正な<ruby>報酬<rt>ほうしゅう</rt></ruby>を<ruby>払う<rt>はらう</rt></ruby>よう求める「公<ruby>契約<rt>けいやく</rt></ruby><ruby>条例<rt>じょうれい</rt></ruby>」を持つ自治体が、少なくとも102になった。公共事業の安さだけでなく、<ruby>賃金<rt>ちんぎん</rt></ruby>の下限を守る仕組みが広がっている。\n東京都<ruby>多摩市<rt>たまし</rt></ruby>では、公共工事と、<ruby>清掃<rt>せいそう</rt></ruby>や給食などの<ruby>委託<rt>いたく</rt></ruby>事業について、労務<ruby>報酬<rt>ほうしゅう</rt></ruby>の下限額を決めている。金額は<ruby>有識者<rt>ゆうしきしゃ</rt></ruby>、労働者代表、事業者代表の5人の<ruby>審議<rt>しんぎ</rt></ruby>会で話し合い、<ruby>審議<rt>しんぎ</rt></ruby>は公開される。労働者だけでなく個人事業主も対象になる。<ruby>多摩市<rt>たまし</rt></ruby>の<ruby>条例<rt>じょうれい</rt></ruby>は2012年に始まり、<ruby>法律<rt>ほうりつ</rt></ruby>を守るよう求めるだけの「<ruby>理念型<rt>りねんがた</rt></ruby>」より効果があるとされる。金額を決める<ruby>審議<rt>しんぎ</rt></ruby>は公開され、<ruby>誰<rt>だれ</rt></ruby>でも内容を確かめられる。\n下限額を決めても、実際に<ruby>払われ<rt>はらわれ</rt></ruby>ているか確かめるには書類の<ruby>確認<rt>かくにん</rt></ruby>が欠かせない。税金を使う事業で、安い<ruby>契約<rt>けいやく</rt></ruby>が働く人の<ruby>賃金<rt>ちんぎん</rt></ruby>を下げていないかを見ることが大切だ。",
-      "title": "公契約条例が100自治体を超えた",
-      "titleRuby": "公<ruby>契約<rt>けいやく</rt></ruby><ruby>条例<rt>じょうれい</rt></ruby>が100自治体を<ruby>超えた<rt>こえた</rt></ruby>",
-      "url": "http://www.asahi.com/articles/ASVDV2SLKVDVULFA005M.html?ref=rss",
-      "words": [
-        {
-          "t": "条例",
-          "r": "じょうれい",
-          "m": "自治体が作る決まり"
-        },
-        {
-          "t": "報酬",
-          "r": "ほうしゅう",
-          "m": "仕事へのお礼として払うお金"
-        },
-        {
-          "t": "審議会",
-          "r": "しんぎかい",
-          "m": "話し合って決める会議"
-        }
-      ]
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-28T22:00:00.000Z",
-      "image": "https://imgopt.asahi.com/ogp/AS20261228003711_comm.jpg",
-      "lead": "三重県四日市市の地下駐車場が2025年9月の大雨で水没し、274台の車が浸水した問題で、水の流入を防ぐ防水扉の故障を国土交通省の複数の部署が早くから知っていたことが分かった。",
-      "source": "朝日新聞",
-      "summary": "三重県四日市市の地下<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>が2025年9月の大雨で<ruby>水没<rt>すいぼつ</rt></ruby>し、274台の車が<ruby>浸水<rt>しんすい</rt></ruby>した問題で、水の流入を防ぐ<ruby>防水扉<rt>ぼうすいとびら</rt></ruby>の<ruby>故障<rt>こしょう</rt></ruby>を国土交通省の複数の<ruby>部署<rt>ぶしょ</rt></ruby>が早くから知っていたことが分かった。\n<ruby>防水扉<rt>ぼうすいとびら</rt></ruby>は電動式で車の出入り口にあった。2021年11月の月報では、人命に<ruby>影響<rt>えいきょう</rt></ruby>する<ruby>設備<rt>せつび</rt></ruby>不良として「<ruby>緊急性<rt>きんきゅうせい</rt></ruby>の高い」<ruby>故障<rt>こしょう</rt></ruby>と報告されていた。しかし<ruby>修繕<rt>しゅうぜん</rt></ruby>は3年半余り行われなかった。国土交通省は<ruby>謝罪<rt>しゃざい</rt></ruby>し、車の所有者に<ruby>被害<rt>ひがい</rt></ruby>額の3分の1を<ruby>支払う<rt>しはらう</rt></ruby><ruby>方針<rt>ほうしん</rt></ruby>を示した。<ruby>故障<rt>こしょう</rt></ruby>は<ruby>情報公開請求<rt>じょうほうこうかいせいきゅう</rt></ruby>で<ruby>開示<rt>かいじ</rt></ruby>された内部資料から明らかになった。<ruby>修繕<rt>しゅうぜん</rt></ruby>の<ruby>役割分担<rt>やくわりぶんたん</rt></ruby>をめぐる<ruby>協議<rt>きょうぎ</rt></ruby>が進まないまま、大雨の日を<ruby>迎え<rt>むかえ</rt></ruby>たことが問題になっている。\n地下<ruby>施設<rt>しせつ</rt></ruby>は大雨のとき水が集まりやすく、<ruby>扉<rt>とびら</rt></ruby>一つの<ruby>故障<rt>こしょう</rt></ruby>が大きな<ruby>被害<rt>ひがい</rt></ruby>につながる。<ruby>危険<rt>きけん</rt></ruby>を知らせる報告を受けたら、<ruby>誰<rt>だれ</rt></ruby>がいつ直すかを決めて記録し、<ruby>放置<rt>ほうち</rt></ruby>しない仕組みが必要だ。",
-      "title": "防水扉の故障を3年半直さず、駐車場が水没",
-      "titleRuby": "<ruby>防水扉<rt>ぼうすいとびら</rt></ruby>の<ruby>故障<rt>こしょう</rt></ruby>を3年半直さず、<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>が<ruby>水没<rt>すいぼつ</rt></ruby>",
-      "url": "http://www.asahi.com/articles/ASVDX2S6TVDXONFB001M.html?ref=rss",
-      "words": [
-        {
-          "t": "浸水",
-          "r": "しんすい",
-          "m": "水が入り込むこと"
-        },
-        {
-          "t": "修繕",
-          "r": "しゅうぜん",
-          "m": "壊れた所を直すこと"
-        },
-        {
-          "t": "緊急性",
-          "r": "きんきゅうせい",
-          "m": "急いで対応する必要の大きさ"
-        }
-      ]
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-28T22:00:00.000Z",
-      "image": "https://imgopt.asahi.com/ogp/AS20261224001712_comm.jpg",
-      "lead": "東京ビッグサイトで12月29日から大みそかまで、日本最大の同人誌即売会「コミックマーケット」が開かれる。",
-      "source": "朝日新聞",
-      "summary": "東京ビッグサイトで12月29日から大みそかまで、日本最大の<ruby>同人誌<rt>どうじんし</rt></ruby><ruby>即売会<rt>そくばいかい</rt></ruby>「コミックマーケット」が開かれる。3日間の<ruby>開催<rt>かいさい</rt></ruby>は<ruby>コロナ禍<rt>ころなか</rt></ruby>後初めてで、約45万人の<ruby>来場<rt>らいじょう</rt></ruby>が<ruby>予想<rt>よそう</rt></ruby>されている。\n約3万のサークルが参加し、マンガやアニメの二次<ruby>創作<rt>そうさく</rt></ruby>だけでなく、オリジナルのマンガ、イラスト、小説、<ruby>評論<rt>ひょうろん</rt></ruby>も<ruby>扱われる<rt>あつかわれる</rt></ruby>。活動を支える<ruby>同人誌<rt>どうじんし</rt></ruby><ruby>印刷所<rt>いんさつしょ</rt></ruby>は、10部ほどの少部数から<ruby>製本<rt>せいほん</rt></ruby>を受け、会場へ<ruby>搬入<rt>はんにゅう</rt></ruby>もする。1975年に始まったコミケは、日本を代表するサブカルチャーの<ruby>祭典<rt>さいてん</rt></ruby>に育った。会場には前日から、<ruby>同人誌<rt>どうじんし</rt></ruby>やグッズの入った<ruby>段ボール<rt>だんぼーる</rt></ruby>箱が次々と<ruby>運び込まれた<rt>はこびこまれた</rt></ruby>。<ruby>印刷所<rt>いんさつしょ</rt></ruby>の社長には、自分も同人活動をしていた経験から作り手の思いに応えたいと話す人もいる。\n<ruby>商業<rt>しょうぎょう</rt></ruby>出版では<ruby>扱いにくい<rt>あつかいにくい</rt></ruby>小さな<ruby>趣味<rt>しゅみ</rt></ruby>の本も、<ruby>印刷所<rt>いんさつしょ</rt></ruby>があれば形にできる。作る人と読む人が直接会う場は、インターネットの時代にも残る文化の力を見せている。",
-      "title": "コミックマーケットを支える同人誌の印刷所",
-      "titleRuby": "コミックマーケットを支える<ruby>同人誌<rt>どうじんし</rt></ruby>の<ruby>印刷所<rt>いんさつしょ</rt></ruby>",
-      "url": "http://www.asahi.com/articles/ASVDR2QFRVDROXIE021M.html?ref=rss",
-      "words": [
-        {
-          "t": "即売会",
-          "r": "そくばいかい",
-          "m": "その場で売る会"
-        },
-        {
-          "t": "製本",
-          "r": "せいほん",
-          "m": "本の形に仕上げること"
-        },
-        {
-          "t": "搬入",
-          "r": "はんにゅう",
-          "m": "運び入れること"
-        }
-      ]
-    },
-    {
-      "corner": "baseball",
-      "title": "慶応の主将は中学オール5、声で引っぱる",
-      "titleRuby": "<ruby>慶応<rt>けいおう</rt></ruby>の<ruby>主将<rt>しゅしょう</rt></ruby>は中学オール5、声で引っぱる",
-      "lead": "慶応高校野球部の主将、橋本周磨選手は、中学校の成績がオール5だった選手です。",
-      "summary": "<ruby>慶応<rt>けいおう</rt></ruby>高校野球部の<ruby>主将<rt>しゅしょう</rt></ruby>、<ruby>橋本周磨選手<rt>はしもとしゅうませんしゅ</rt></ruby>は、中学校の成績がオール5だった選手です。「勉強と野球を両立できる学校に行きたい」と考えて<ruby>慶応<rt>けいおう</rt></ruby>を選びました。小学校から高校までずっと<ruby>主将<rt>しゅしょう</rt></ruby>を務めてきた、大きな声が<ruby>魅力<rt>みりょく</rt></ruby>のキャプテンです。\n<ruby>慶応<rt>けいおう</rt></ruby>は秋の関東大会で4強に入り、来春のセンバツ出場がほぼ確実になりました。秋は1点差の試合を4試合続けて勝ちました。神奈川大会の決勝では、強い<ruby>横浜<rt>よこはま</rt></ruby>高校に5対4で勝ちました。苦しい場面でも橋本選手は前向きな声を出し続け、チームを<ruby>励まし<rt>はげまし</rt></ruby>ました。<ruby>森林貴彦監督<rt>もりばやしたかひこかんとく</rt></ruby>は、2023年夏に<ruby>甲子園<rt>こうしえん</rt></ruby>で日本一になったときの<ruby>主将<rt>しゅしょう</rt></ruby>と似た空気があると言います。\nチームの言葉は「<ruby>刻志無双<rt>こくしむそう</rt></ruby>」です。日本一という志を心に<ruby>刻み<rt>きざみ</rt></ruby>、神奈川で強い<ruby>横浜<rt>よこはま</rt></ruby>高校に負けない勢いを作りたいという意味が<ruby>込め<rt>こめ</rt></ruby>られています。冬は<ruby>打撃<rt>だげき</rt></ruby>の力を上げる練習に力を入れ、春の<ruby>甲子園<rt>こうしえん</rt></ruby>を目指します。",
-      "words": [
-        {
-          "t": "主将",
-          "r": "しゅしょう",
-          "m": "チームのキャプテン"
-        },
-        {
-          "t": "両立",
-          "r": "りょうりつ",
-          "m": "二つのことをどちらも成り立たせること"
-        },
-        {
-          "t": "志",
-          "r": "こころざし",
-          "m": "目指そうと決めた目標への強い気持ち"
-        }
-      ],
-      "date": "2026-12-28T22:00:00.000Z",
-      "source": "スポーツ報知",
-      "url": "https://article.auone.jp/ec0bb80d-5416-4bc3-a8cb-14e6567abdcc",
-      "image": "https://portal.auone.jp/media/thumbnails/2026/12/28/20261228-OHT1T51276_w300.webp"
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-28T21:00:00.000Z",
-      "image": "https://imgopt.asahi.com/ogp/AS20261214004501_comm.jpg",
-      "lead": "1990年代、北朝鮮に核兵器の開発をやめさせる代わりに、日米韓などが協力して原子力発電所を造る計画があった。",
-      "source": "朝日新聞",
-      "summary": "1990年代、<ruby>北朝鮮<rt>きたちょうせん</rt></ruby>に<ruby>核兵器<rt>かくへいき</rt></ruby>の開発をやめさせる代わりに、<ruby>日米韓<rt>にちべいかん</rt></ruby>などが協力して<ruby>原子力発電所<rt>げんしりょくはつでんしょ</rt></ruby>を造る計画があった。2026年12月23日に公開された外交文書で、日本の<ruby>費用<rt>ひよう</rt></ruby><ruby>負担<rt>ふたん</rt></ruby>をめぐる<ruby>交渉<rt>こうしょう</rt></ruby>が明らかになった。\n1995年1月の日米<ruby>首脳<rt>しゅのう</rt></ruby><ruby>会談<rt>かいだん</rt></ruby>で、アメリカのクリントン<ruby>大統領<rt>だいとうりょう</rt></ruby>は村山富市首相に、日本が<ruby>費用<rt>ひよう</rt></ruby>の25%から30%を<ruby>負担<rt>ふたん</rt></ruby>できるよう求めた。村山首相は事業全体の<ruby>費用<rt>ひよう</rt></ruby>が分からないため具体的な数字は約束できないと答えつつ、日本自身の問題として<ruby>積極的<rt>せっきょくてき</rt></ruby>に対応すると伝えた。計画では、<ruby>核兵器<rt>かくへいき</rt></ruby>に利用しにくい「<ruby>軽水炉<rt>けいすいろ</rt></ruby>」と<ruby>呼ばれる<rt>よばれる</rt></ruby>タイプの原発を<ruby>提供<rt>ていきょう</rt></ruby>することになっていた。アメリカの<ruby>議会<rt>ぎかい</rt></ruby>では<ruby>北朝鮮<rt>きたちょうせん</rt></ruby>への<ruby>支援<rt>しえん</rt></ruby>への<ruby>反発<rt>はんぱつ</rt></ruby>が強く、クリントン<ruby>大統領<rt>だいとうりょう</rt></ruby>は日本の<ruby>姿勢<rt>しせい</rt></ruby>を示すよう求めていた。\n外交文書は、一定の年数がたつと公開され、政府が当時何を考えたかを後から確かめられる。国際<ruby>交渉<rt>こうしょう</rt></ruby>では、相手国の<ruby>議会<rt>ぎかい</rt></ruby>や<ruby>世論<rt>せろん</rt></ruby>の動きも、<ruby>首脳<rt>しゅのう</rt></ruby>の発言に<ruby>影響<rt>えいきょう</rt></ruby>することが分かる。",
-      "title": "外交文書が示した北朝鮮の原発費用をめぐる交渉",
-      "titleRuby": "外交文書が示した<ruby>北朝鮮<rt>きたちょうせん</rt></ruby>の原発<ruby>費用<rt>ひよう</rt></ruby>をめぐる<ruby>交渉<rt>こうしょう</rt></ruby>",
-      "url": "http://www.asahi.com/articles/ASVDG3SMKVDGUTFK02DM.html?ref=rss",
-      "words": [
-        {
-          "t": "外交文書",
-          "r": "がいこうぶんしょ",
-          "m": "国同士の交渉の記録"
-        },
-        {
-          "t": "交渉",
-          "r": "こうしょう",
-          "m": "話し合って決めること"
-        },
-        {
-          "t": "首脳",
-          "r": "しゅのう",
-          "m": "国や組織の代表者"
-        }
-      ]
-    },
-    {
-      "title": "佳子さま32歳に、共生社会を願う活動",
-      "titleRuby": "<ruby>佳子<rt>かこ</rt></ruby>さま32<ruby>歳<rt>さい</rt></ruby>に、<ruby>共生社会<rt>きょうせいしゃかい</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>う<ruby>活動<rt>かつどう</rt></ruby>",
-      "date": "2026-12-28T20:15:00.000Z",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99144",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99144/20261229de99144_E0000322054_1_l.jpg",
-      "lead": "秋篠宮ご夫妻の次女の佳子さまは29日、32歳の誕生日を迎えられた。",
-      "summary": "<ruby>秋篠宮<rt>あきしののみや</rt></ruby>ご<ruby>夫妻<rt>ふさい</rt></ruby>の<ruby>次女<rt>じじょ</rt></ruby>の<ruby>佳子<rt>かこ</rt></ruby>さまは29<ruby>日<rt>にち</rt></ruby>、32<ruby>歳<rt>さい</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えられた。<ruby>宮内庁<rt>くないちょう</rt></ruby>によると、<ruby>佳子<rt>かこ</rt></ruby>さまは「<ruby>誰<rt>だれ</rt></ruby>もが<ruby>安心<rt>あんしん</rt></ruby>して<ruby>暮<rt>く</rt></ruby>らせる<ruby>社会<rt>しゃかい</rt></ruby>」「<ruby>誰<rt>だれ</rt></ruby>もが<ruby>幅広<rt>はばひろ</rt></ruby>い<ruby>選択肢<rt>せんたくし</rt></ruby>を<ruby>持<rt>も</rt></ruby>てる<ruby>社会<rt>しゃかい</rt></ruby>」を<ruby>願<rt>ねが</rt></ruby>って<ruby>活動<rt>かつどう</rt></ruby>している。\n<ruby>佳子<rt>かこ</rt></ruby>さまは<ruby>全日本<rt>ぜんにほん</rt></ruby>ろうあ<ruby>連盟<rt>れんめい</rt></ruby>で<ruby>週<rt>しゅう</rt></ruby>2<ruby>日<rt>にち</rt></ruby><ruby>働<rt>はたら</rt></ruby>き、<ruby>障害<rt>しょうがい</rt></ruby>のある<ruby>人<rt>ひと</rt></ruby>との<ruby>交流<rt>こうりゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けている。2026<ruby>年<rt>ねん</rt></ruby>は<ruby>横浜<rt>よこはま</rt></ruby>の<ruby>特別支援学校<rt>とくべつしえんがっこう</rt></ruby>で<ruby>点字<rt>てんじ</rt></ruby>を<ruby>学<rt>まな</rt></ruby>ぶ<ruby>授業<rt>じゅぎょう</rt></ruby>を<ruby>見学<rt>けんがく</rt></ruby>し、<ruby>鳥取<rt>とっとり</rt></ruby>では<ruby>手話<rt>しゅわ</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>を<ruby>手<rt>て</rt></ruby>で<ruby>触<rt>ふ</rt></ruby>れて<ruby>読<rt>よ</rt></ruby>み<ruby>取<rt>と</rt></ruby>る「<ruby>触手話<rt>しょくしゅわ</rt></ruby>」で<ruby>交流<rt>こうりゅう</rt></ruby>した。<ruby>外国<rt>がいこく</rt></ruby>にルーツを<ruby>持<rt>も</rt></ruby>つ<ruby>子<rt>こ</rt></ruby>どもが<ruby>通<rt>かよ</rt></ruby>う<ruby>浜松<rt>はままつ</rt></ruby>の<ruby>学校<rt>がっこう</rt></ruby>も<ruby>訪問<rt>ほうもん</rt></ruby>した。\n<ruby>皇室<rt>こうしつ</rt></ruby>の<ruby>方々<rt>かたがた</rt></ruby>の<ruby>公的活動<rt>こうてきかつどう</rt></ruby>は、<ruby>社会<rt>しゃかい</rt></ruby>で<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みに<ruby>光<rt>ひかり</rt></ruby>を<ruby>当<rt>あ</rt></ruby>てる<ruby>役割<rt>やくわり</rt></ruby>も<ruby>果<rt>は</rt></ruby>たす。<ruby>手話<rt>しゅわ</rt></ruby>や<ruby>点字<rt>てんじ</rt></ruby>など、<ruby>違<rt>ちが</rt></ruby>う<ruby>伝<rt>つた</rt></ruby>え<ruby>方<rt>かた</rt></ruby>を<ruby>知<rt>し</rt></ruby>ることが、<ruby>共<rt>とも</rt></ruby>に<ruby>暮<rt>く</rt></ruby>らす<ruby>社会<rt>しゃかい</rt></ruby>への<ruby>第一歩<rt>だいいっぽ</rt></ruby>になる。",
-      "words": [
-        {
-          "t": "共生社会",
-          "r": "きょうせいしゃかい",
-          "m": "違いを認め合い、共に暮らす社会"
-        },
-        {
-          "t": "宮内庁",
-          "r": "くないちょう",
-          "m": "皇室の仕事を支える役所"
-        },
-        {
-          "t": "点字",
-          "r": "てんじ",
-          "m": "点の組み合わせで表す文字"
-        }
-      ],
-      "corner": "general"
-    },
-    {
-      "corner": "world",
-      "title": "A Tiny New Shrew in Colorado's Mountains",
-      "titleRuby": "A Tiny New Shrew in Colorado's Mountains",
-      "lead": "A tiny shrew in the mountains of Colorado is a brand-new species, the first new land mammal found in the United States since 1938.",
-      "summary": "A tiny shrew in the mountains of Colorado is a brand-new species, the first new land mammal found in the United States since 1938. It is only about three inches long. Its name, Miipuvuchi, comes from a Ute word meaning tiny.\nScientist Christy McCain first noticed the little animal in 2012 in the San Juan Mountains. Its skull looked different from every other shrew she knew. Her team used CT scans to study the paper-thin skulls without breaking them, and checked the animals' genes. After about ten years, they were sure it was a new species.\nThese shrews eat insects almost all the time and do not sleep through winter. Owls, hawks and foxes hunt them for food. Only a few have ever been found, and they live in one narrow band of mountains. As the climate warms, they may have to move higher, so scientists hope the shrew will get protection.",
-      "words": [
-        {
-          "t": "species",
-          "r": "",
-          "m": "one kind of living thing"
-        },
-        {
-          "t": "mammal",
-          "r": "",
-          "m": "an animal that feeds its babies with milk"
-        },
-        {
-          "t": "skull",
-          "r": "",
-          "m": "the bones of the head"
-        }
-      ],
-      "date": "2026-12-28T19:15:00.000Z",
-      "source": "KSUT Public Radio",
-      "url": "https://www.ksut.org/environment-climate/2026-12-28/colorado-has-a-brand-new-shrew-meet-the-miipʉvʉchi-which-calls-the-san-juan-mountains-home",
-      "image": "https://npr.brightspotcdn.com/dims4/default/9e1ba42/2147483647/strip/true/crop/911x478+0+65/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2F88%2F3bee4a9c49128c810514ba7cd756%2Fnew-shrew.png"
-    },
-    {
-      "corner": "world",
-      "title": "Webb Telescope Finds a Clue in a Jewel Bug Nebula",
-      "titleRuby": "Webb Telescope Finds a Clue in a Jewel Bug Nebula",
-      "lead": "NASA's James Webb Space Telescope has found a clue about tiny carbon molecules around an old star.",
-      "summary": "NASA's James Webb Space Telescope has found a clue about tiny carbon molecules around an old star. The place is NGC 7027, also called the Jewel Bug Nebula. A nebula is a cloud of gas and dust. This one was thrown off by a star near the end of its life.\nThe molecules are called CN-PAHs. They are made of carbon rings, a bit like the black soot on grilled food. Before now, scientists had found them only in cold, dark clouds in space, using radio waves. This time, Webb may have spotted their fingerprint in infrared light, a kind of light our eyes cannot see.\nTo be sure, scientists first made the molecules' fingerprint in a laboratory in the Netherlands and worked it out with computers. Then they matched it with Webb's data. The result is not certain yet, but it suggests these carbon molecules can also live in warm places around dying stars.",
-      "words": [
-        {
-          "t": "nebula",
-          "r": "",
-          "m": "a cloud of gas and dust in space"
-        },
-        {
-          "t": "molecule",
-          "r": "",
-          "m": "a tiny group of atoms joined together"
-        },
-        {
-          "t": "infrared",
-          "r": "",
-          "m": "light that our eyes cannot see, felt as heat"
-        }
-      ],
-      "date": "2026-12-28T18:00:06.000Z",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800a/2026/first-infrared-detecti.jpg"
-    },
-    {
-      "corner": "general",
-      "date": "2026-12-28T09:01:16.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/supeschanneru/02699891/title-1787474167961.jpeg?exp=10800",
-      "lead": "NASAの研究チームは、月の南極にある日陰や地形のくぼみでは、人間とともに運ばれた地球の微生物が一定期間生き残る可能性があると発表した。",
-      "source": "Yahoo!ニュース",
-      "summary": "NASAの研究チームは、月の南極にある<ruby>日陰<rt>ひかげ</rt></ruby>や地形のくぼみでは、人間とともに運ばれた地球の<ruby>微生物<rt>びせいぶつ</rt></ruby>が一定期間生き残る可能性があると発表した。月は<ruby>真空<rt>しんくう</rt></ruby>で<ruby>紫外線<rt>しがいせん</rt></ruby>が強く、<ruby>微生物<rt>びせいぶつ</rt></ruby>には<ruby>過酷<rt>かこく</rt></ruby>な場所だ。\n月の<ruby>自転軸<rt>じてんじく</rt></ruby>の<ruby>傾き<rt>かたむき</rt></ruby>は小さいため、<ruby>極地<rt>きょくち</rt></ruby>では太陽が<ruby>地平線<rt>ちへいせん</rt></ruby>近くを動き、小さな<ruby>高低差<rt>こうていさ</rt></ruby>でも長い<ruby>影<rt>かげ</rt></ruby>ができる。チームは月<ruby>探査機<rt>たんさき</rt></ruby>の高度や温度のデータと<ruby>放射線<rt>ほうしゃせん</rt></ruby>のモデルを組み合わせて<ruby>分析<rt>ぶんせき</rt></ruby>した。カビの一種クロコウジカビは<ruby>紫外線<rt>しがいせん</rt></ruby>に強く、<ruby>宇宙<rt>うちゅう</rt></ruby>ステーションの外でも生き残った実験がある。<ruby>影<rt>かげ</rt></ruby>はクレーターの底だけでなく、<ruby>宇宙<rt>うちゅう</rt></ruby>飛行士の<ruby>足跡<rt>あしあと</rt></ruby>ほどの小さな<ruby>範囲<rt>はんい</rt></ruby>にもできる。ここでいう<ruby>生存<rt>せいぞん</rt></ruby>は少なくとも1日生きていることで、月面で活発に増えることを示したわけではない。\n月には液体の水や大気がそろっていないため、<ruby>微生物<rt>びせいぶつ</rt></ruby>が増えるのではなく<ruby>休眠<rt>きゅうみん</rt></ruby>状態になると考えられる。有人<ruby>探査<rt>たんさ</rt></ruby>が進む前に、月にもともとあった物質と地球から<ruby>持ち込んだ<rt>もちこんだ</rt></ruby>ものを区別できるよう調べる必要がある。",
-      "title": "月の南極の影に地球の微生物が残る可能性",
-      "titleRuby": "月の南極の<ruby>影<rt>かげ</rt></ruby>に地球の<ruby>微生物<rt>びせいぶつ</rt></ruby>が残る可能性",
-      "url": "https://news.yahoo.co.jp/expert/articles/a1e4e9ba6a0019dd43d420c7966e976402f9322f",
-      "words": [
-        {
-          "t": "微生物",
-          "r": "びせいぶつ",
-          "m": "目に見えないほど小さい生き物"
-        },
-        {
-          "t": "紫外線",
-          "r": "しがいせん",
-          "m": "太陽の光に含まれる見えない光"
-        },
-        {
-          "t": "休眠",
-          "r": "きゅうみん",
-          "m": "活動を止めて眠ること"
-        }
-      ]
-    },
-    {
-      "corner": "world",
-      "title": "A Rare Crocodile Appears in a Thai Forest",
-      "titleRuby": "A Rare Crocodile Appears in a Thai Forest",
-      "lead": "A rare freshwater crocodile was spotted in a river in Thailand on December 25.",
-      "summary": "A rare freshwater crocodile was spotted in a river in Thailand on December 25. The animal was swimming in the Phetchaburi River in Kaeng Krachan National Park. The park is a World Heritage site, a place protected because its nature is special for the whole world.\nA team of 12 people found the crocodile during a four-day survey of the river. Park rangers, fish scientists and wildlife workers took part. The crocodile had no tag or mark, so the team could not tell if it was one of two crocodiles released into the river earlier. To keep it calm, they did not catch it. Instead, they set up camera traps near the bank.\nFreshwater crocodiles are very rare in the wild. Seeing one is a good sign that the river is healthy. The cameras will now watch quietly and help scientists learn where the crocodile goes and how to protect it.",
-      "words": [
-        {
-          "t": "freshwater",
-          "r": "",
-          "m": "water that is not salty, like in rivers and lakes"
-        },
-        {
-          "t": "survey",
-          "r": "",
-          "m": "a careful search to collect information"
-        },
-        {
-          "t": "camera trap",
-          "r": "",
-          "m": "a camera that takes photos when an animal walks past"
-        }
-      ],
-      "date": "2026-12-27T18:34:23.000Z",
-      "source": "Pattaya Mail",
-      "url": "https://www.pattayamail.com/thailandnews/rare-freshwater-crocodile-sighting-signals-healthy-ecosystem-at-thailands-kaeng-krachan-world-heritage-site-576269",
-      "image": "https://www.pattayamail.com/wp-content/uploads/2026/12/t-09-Rare-freshwater-crocodile-sighting-signals-healthy-ecosystem-at-Thailands-Kaeng-Krachan-World-Heritage-site-copy.jpg"
-    },
-    {
-      "corner": "insect",
-      "title": "カブトムシの町「ムシムシランド」が銀賞",
-      "titleRuby": "カブトムシの町「ムシムシランド」が<ruby>銀賞<rt>ぎんしょう</rt></ruby>",
-      "lead": "福島県田村市の昆虫施設「ムシムシランド」を運営する田村市常葉振興公社が、第12回ふくしま産業賞の銀賞を受けました。",
-      "summary": "福島県田村市の<ruby>昆虫<rt>こんちゅう</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>「ムシムシランド」を運営する田村市常葉<ruby>振興<rt>しんこう</rt></ruby>公社が、第12回ふくしま<ruby>産業賞<rt>さんぎょうしょう</rt></ruby>の<ruby>銀賞<rt>ぎんしょう</rt></ruby>を受けました。カブトムシドームのあるこの<ruby>施設<rt>しせつ</rt></ruby>を中心に、<ruby>昆虫<rt>こんちゅう</rt></ruby>を生かして観光客を集め、里山を守る活動が評価されました。\n田村では昔から葉タバコ作りが<ruby>盛ん<rt>さかん</rt></ruby>で、肥料に使う<ruby>腐葉土<rt>ふようど</rt></ruby>の中にカブトムシの<ruby>幼虫<rt>ようちゅう</rt></ruby>がたくさん育ちました。その知識を生かしたのがこの<ruby>施設<rt>しせつ</rt></ruby>です。東日本大<ruby>震災<rt>しんさい</rt></ruby>と原発事故で一時休館しましたが、「全国クワガタサミット」などの<ruby>企画<rt>きかく</rt></ruby>で来場者が<ruby>戻り<rt>もどり</rt></ruby>、ヘラクレスオオカブトの<ruby>繁殖<rt>はんしょく</rt></ruby>にも成功しました。キノコ<ruby>栽培<rt>さいばい</rt></ruby>で使い終わった<ruby>菌床<rt>きんしょう</rt></ruby>をカブトムシの<ruby>餌<rt>えさ</rt></ruby>にし、ふんを有機肥料にする<ruby>循環<rt>じゅんかん</rt></ruby>の仕組みも作っています。\n団体は大阪・関西万博にも参加し、<ruby>昆虫<rt>こんちゅう</rt></ruby>を通じた復興の様子を伝えました。<ruby>担当<rt>たんとう</rt></ruby>者は、子どものころに<ruby>昆虫<rt>こんちゅう</rt></ruby>に<ruby>触れて<rt>ふれて</rt></ruby>わくわくした気持ちを大切にし、「<ruby>昆虫<rt>こんちゅう</rt></ruby>の<ruby>聖地<rt>せいち</rt></ruby>」を目指すと話しています。",
-      "words": [
-        {
-          "t": "腐葉土",
-          "r": "ふようど",
-          "m": "落ち葉などが腐ってできた土"
-        },
-        {
-          "t": "繁殖",
-          "r": "はんしょく",
-          "m": "生き物が増えること"
-        },
-        {
-          "t": "循環",
-          "r": "じゅんかん",
-          "m": "ものが回ってまた使われること"
-        }
-      ],
-      "date": "2026-12-24T02:00:00.000Z",
-      "source": "福島民報",
-      "url": "https://www.minpo.jp/articles/-/306648",
-      "image": "https://minpo.ismcdn.jp/mwimgs/8/d/1200w/img_8d3584e609b609efa977e682cace9b8b65962.jpg"
-    },
-    {
-      "corner": "insect",
-      "title": "はちみつの食べ比べ、伊丹の昆虫館に300人",
-      "titleRuby": "はちみつの食べ比べ、<ruby>伊丹<rt>いたみ</rt></ruby>の<ruby>昆虫館<rt>こんちゅうかん</rt></ruby>に300人",
-      "lead": "兵庫県伊丹市の昆虫館で12月6日、京都産業大学のみつばち同好会と生命科学部の学生が体験会を開きました。",
-      "summary": "兵庫県<ruby>伊丹<rt>いたみ</rt></ruby>市の<ruby>昆虫館<rt>こんちゅうかん</rt></ruby>で12月6日、京都産業大学のみつばち同好会と生命科学部の学生が体験会を開きました。はちみつの食べ比べと、はちみつを使った<ruby>石鹸<rt>せっけん</rt></ruby>づくりの2つのプログラムに、約300人が参加しました。\nはちみつの味は、ミツバチが<ruby>蜜<rt>みつ</rt></ruby>を集めた花の種類によって変わります。参加者はその風味や<ruby>甘み<rt>あまみ</rt></ruby>の<ruby>違い<rt>ちがい</rt></ruby>を味わい、ミツバチの働きと人の<ruby>暮らし<rt>くらし</rt></ruby>のつながりを学びました。学生たちは大学のキャンパスでミツバチを飼って得た知識を生かし、子どもや保護者に分かりやすく説明しました。自分だけの<ruby>石鹸<rt>せっけん</rt></ruby>を作って笑顔になる子や、味の<ruby>違い<rt>ちがい</rt></ruby>に<ruby>驚く<rt>おどろく</rt></ruby>人の<ruby>姿<rt>すがた</rt></ruby>が見られたそうです。\n<ruby>昆虫館<rt>こんちゅうかん</rt></ruby>では2027年1月18日まで<ruby>企画展<rt>きかくてん</rt></ruby>「ぶんぶんミツバチ」も開かれています。<ruby>2万匹<rt>にまんびき</rt></ruby>を<ruby>超える<rt>こえる</rt></ruby>セイヨウミツバチの群れの<ruby>展示<rt>てんじ</rt></ruby>や、はちみつができる仕組み、野菜や果物の受粉を助ける<ruby>役割<rt>やくわり</rt></ruby>などを<ruby>紹介<rt>しょうかい</rt></ruby>しています。",
-      "words": [
-        {
-          "t": "蜜源植物",
-          "r": "みつげんしょくぶつ",
-          "m": "ミツバチが蜜を集める花の植物"
-        },
-        {
-          "t": "風味",
-          "r": "ふうみ",
-          "m": "食べ物の味と香り"
-        },
-        {
-          "t": "受粉",
-          "r": "じゅふん",
-          "m": "花粉がめしべにつくこと"
-        }
-      ],
-      "date": "2026-12-08T08:00:00.000Z",
-      "source": "京都産業大学",
-      "url": "https://www.kyoto-su.ac.jp/news/news-003910.html",
-      "image": "https://www.kyoto-su.ac.jp/mt_uploads/400a_20261208_news1.jpg"
-    },
-    {
-      "corner": "insect",
-      "title": "温室のチョウと光るツリー、白山の昆虫館",
-      "titleRuby": "<ruby>温室<rt>おんしつ</rt></ruby>のチョウと光るツリー、<ruby>白山<rt>はくさん</rt></ruby>の<ruby>昆虫館<rt>こんちゅうかん</rt></ruby>",
-      "lead": "石川県白山市の県ふれあい昆虫館で、南国のチョウが舞う温室に、高さ約4メートルの光るツリーが飾られています。",
-      "summary": "石川県<ruby>白山<rt>はくさん</rt></ruby>市の県ふれあい<ruby>昆虫館<rt>こんちゅうかん</rt></ruby>で、南国のチョウが<ruby>舞う<rt>まう</rt></ruby><ruby>温室<rt>おんしつ</rt></ruby>に、高さ約4メートルの光るツリーが<ruby>飾られています<rt>かざられています</rt></ruby>。季節<ruby>展示<rt>てんじ</rt></ruby>「チョウのきらきらツリー」で、冬の温室を<ruby>訪れる<rt>おとずれる</rt></ruby>人を楽しませています。\nツリーは円すい形の<ruby>枠<rt>わく</rt></ruby>に、約1000個の電球がついたコード20本と、白い球の<ruby>飾り<rt>かざり</rt></ruby>がついたひも16本を<ruby>放射状<rt>ほうしゃじょう</rt></ruby>に<ruby>飾った<rt>かざった</rt></ruby>ものです。周りにはチョウの形をした<ruby>電飾<rt>でんしょく</rt></ruby>も8個光っています。温室「チョウの園」は一年を通して25度前後に保たれ、約10種類、<ruby>1000匹<rt>せんびき</rt></ruby>のチョウが飛び交います。冬は日差しが少なくチョウの動きもゆっくりになりますが、<ruby>電飾<rt>でんしょく</rt></ruby>の近くにとまって羽を休める<ruby>姿<rt>すがた</rt></ruby>も見られるそうです。\n<ruby>展示<rt>てんじ</rt></ruby>は2027年2月23日まで続きます。学芸員は、チョウたちとイルミネーションを合わせて楽しんでほしいと話しています。寒い冬でも、温室の中では南国のチョウの<ruby>姿<rt>すがた</rt></ruby>を観察できます。",
-      "words": [
-        {
-          "t": "温室",
-          "r": "おんしつ",
-          "m": "暖かく保ったガラス張りの部屋"
-        },
-        {
-          "t": "放射状",
-          "r": "ほうしゃじょう",
-          "m": "中心から外へ広がる形"
-        },
-        {
-          "t": "学芸員",
-          "r": "がくげいいん",
-          "m": "博物館で展示や研究をする人"
-        }
-      ],
-      "date": "2026-12-08T08:00:00.000Z",
-      "source": "朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVD73Q6ZVD7PJLB00HM.html",
-      "image": "https://imgopt.asahi.com/ogp/AS20261207003929_comm.jpg"
-    },
-    {
-      "corner": "insect",
-      "title": "本物の100倍、光るコガネムシの巨大模型",
-      "titleRuby": "本物の100倍、光るコガネムシの<ruby>巨大模型<rt>きょだいもけい</rt></ruby>",
-      "lead": "群馬県桐生市の県立ぐんま昆虫の森に、コガネムシの仲間オオセンチコガネの巨大な模型が展示されています。",
-      "summary": "群馬県<ruby>桐生<rt>きりゅう</rt></ruby>市の県立ぐんま<ruby>昆虫<rt>こんちゅう</rt></ruby>の森に、コガネムシの仲間オオセンチコガネの<ruby>巨大<rt>きょだい</rt></ruby>な<ruby>模型<rt>もけい</rt></ruby>が<ruby>展示<rt>てんじ</rt></ruby>されています。羽を広げた<ruby>姿<rt>すがた</rt></ruby>で全長1.8メートル、横<ruby>幅<rt>はば</rt></ruby>は4メートルもあり、見る人を<ruby>圧倒<rt>あっとう</rt></ruby>します。\nこの<ruby>模型<rt>もけい</rt></ruby>は、東京の国立科学博物館の<ruby>企画展<rt>きかくてん</rt></ruby>のために作られた、本物の100倍の<ruby>拡大<rt>かくだい</rt></ruby><ruby>模型<rt>もけい</rt></ruby>です。<ruby>展示<rt>てんじ</rt></ruby>のあと<ruby>昆虫<rt>こんちゅう</rt></ruby>の森に<ruby>無償<rt>むしょう</rt></ruby>で<ruby>譲られ<rt>ゆずられ</rt></ruby>、<ruby>昆虫<rt>こんちゅう</rt></ruby>観察館の別館に設置されました。本物のオオセンチコガネは体長14〜22ミリほどで、動物のふんを食べる「ふん虫」の仲間です。体は金属のような<ruby>光沢<rt>こうたく</rt></ruby>を持ち、住む<ruby>地域<rt>ちいき</rt></ruby>によって<ruby>赤紫<rt>あかむらさき</rt></ruby>色や青色など、色のバリエーションが豊かです。<ruby>施設<rt>しせつ</rt></ruby>の<ruby>担当<rt>たんとう</rt></ruby>者は、色<ruby>鮮やか<rt>あざやか</rt></ruby>で写真<ruby>映え<rt>ばえ</rt></ruby>もすると話しています。\n小さな虫の体のつくりは、実物では見えにくい部分も多いものです。100倍の<ruby>模型<rt>もけい</rt></ruby>なら、羽や<ruby>脚<rt>あし</rt></ruby>の形まで近くで確かめられます。見学には入館料が必要です。",
-      "words": [
-        {
-          "t": "模型",
-          "r": "もけい",
-          "m": "実物に似せて作ったもの"
-        },
-        {
-          "t": "光沢",
-          "r": "こうたく",
-          "m": "つやのある光り方"
-        },
-        {
-          "t": "無償",
-          "r": "むしょう",
-          "m": "お金を受け取らないこと"
-        }
-      ],
-      "date": "2026-12-02T08:00:00.000Z",
-      "source": "上毛新聞",
-      "url": "https://www.jomo-news.co.jp/articles/-/1078040",
-      "image": "https://jomo.ismcdn.jp/mwimgs/b/c/675h/img_bcca1f6ec5c30751ee3a7036e918ec641941224.jpg"
-    },
-    {
-      "corner": "insect",
-      "title": "アジアのチョウを追った研究者の標本展",
-      "titleRuby": "アジアのチョウを追った研究者の<ruby>標本展<rt>ひょうほんてん</rt></ruby>",
-      "lead": "東京・文京区の教育センターで、アジア各地のチョウを長年調べた研究者、原田基弘さんの標本を紹介する展示「蝶を追い求めて」が開かれています。",
-      "summary": "東京・文京区の教育センターで、アジア各地のチョウを長年調べた研究者、<ruby>原田基弘<rt>はらだもとひろ</rt></ruby>さんの標本を<ruby>紹介<rt>しょうかい</rt></ruby>する<ruby>展示<rt>てんじ</rt></ruby>「<ruby>蝶<rt>ちょう</rt></ruby>を追い求めて」が開かれています。2026年11月14日から2027年3月27日まで、入場無料です。\n原田さんは、ヒマラヤやアジアの熱帯<ruby>地域<rt>ちいき</rt></ruby>などで調査を続け、チョウの<ruby>卵<rt>たまご</rt></ruby>・<ruby>幼虫<rt>ようちゅう</rt></ruby>・さなぎの時期に力を入れて調べました。現地で<ruby>幼虫<rt>ようちゅう</rt></ruby>の食べる草を見つけ、観察と飼育を通じて、多くの種の生活史を明らかにしました。日本とブータンの共同調査隊の隊長として、<ruby>幻<rt>まぼろし</rt></ruby>の大<ruby>蝶<rt>ちょう</rt></ruby>と<ruby>呼ばれた<rt>よばれた</rt></ruby>ブータンシボリアゲハの再発見にも関わりました。集めた標本は東京大学総合研究博物館に<ruby>寄贈<rt>きぞう</rt></ruby>され、今回の<ruby>展示<rt>てんじ</rt></ruby>の中心になっています。\n<ruby>昆虫<rt>こんちゅう</rt></ruby>標本は、採集した場所や時代、研究の成果を伝える科学資料です。種の分布や進化の歴史を解明する手がかりにもなります。会期中には<ruby>昆虫<rt>こんちゅう</rt></ruby>学者による講演会も開かれ、2027年1月23日には原田さん自身の講演が予定されています。",
-      "words": [
-        {
-          "t": "標本",
-          "r": "ひょうほん",
-          "m": "研究のために保存した生き物の実物"
-        },
-        {
-          "t": "生活史",
-          "r": "せいかつし",
-          "m": "卵から成虫までの育ち方"
-        },
-        {
-          "t": "分布",
-          "r": "ぶんぷ",
-          "m": "生き物が住んでいる範囲"
-        }
-      ],
-      "date": "2026-11-14T00:00:00.000Z",
-      "source": "東京大学総合研究博物館",
-      "url": "https://www.um.u-tokyo.ac.jp/exhibition/202611cho.html",
-      "image": "https://www.um.u-tokyo.ac.jp/exhibition/images/top_202611cho.jpg"
+     "t": "放射線",
+     "r": "ほうしゃせん",
+     "m": "物質から出る目に見えないエネルギー"
     }
-  ],
-  "quiz": [
+   ],
+   "date": "2026-12-29T17:59:51+09:00",
+   "source": "sorae",
+   "url": "https://sorae.info/space/20261229-nasa-moonfall.html",
+   "image": ""
+  },
+  {
+   "corner": "general",
+   "title": "防衛のための所得税、1月から始まる",
+   "titleRuby": "<ruby>防衛<rt>ぼうえい</rt></ruby>のための<ruby>所得税<rt>しょとくぜい</rt></ruby>、1月から始まる",
+   "lead": "国を守るための費用にあてる新しい所得税が、2027年1月1日から始まります。",
+   "summary": "国を守るための<ruby>費用<rt>ひよう</rt></ruby>にあてる新しい<ruby>所得税<rt>しょとくぜい</rt></ruby>が、2027年1月1日から始まります。税金の額に1パーセントを<ruby>上乗せ<rt>うわのせ</rt></ruby>する仕組みです。ただし、<ruby>東日本大震災<rt>ひがしにほんだいしんさい</rt></ruby>の<ruby>復興<rt>ふっこう</rt></ruby>にあてる税金が同じ分だけ下がるため、<ruby>払う<rt>はらう</rt></ruby>金額は当分の間変わりません。\n<ruby>所得税<rt>しょとくぜい</rt></ruby>は、働いて得た<ruby>収入<rt>しゅうにゅう</rt></ruby>などにかかる税金です。新しい税金は、家族の人数や社会保険料などを考えて差し引いた後の税額をもとに<ruby>計算<rt>けいさん</rt></ruby>されます。政府は2027年度に約3270億円の<ruby>税収<rt>ぜいしゅう</rt></ruby>を<ruby>見込んで<rt>みこんで</rt></ruby>います。<ruby>復興<rt>ふっこう</rt></ruby>のための税金は、集める期間が<ruby>延ばされる<rt>のばされる</rt></ruby>ことになったので、長い目で見ると<ruby>納める<rt>おさめる</rt></ruby>人の<ruby>負担<rt>ふたん</rt></ruby>は増える見通しです。集める期限はまだ決まっていません。会社員の場合は給料から、個人で商売をする人の場合は<ruby>確定申告<rt>かくていしんこく</rt></ruby>で<ruby>納める<rt>おさめる</rt></ruby>ことになります。\n税金は、道路や学校、<ruby>防災<rt>ぼうさい</rt></ruby>など、みんなの<ruby>暮らし<rt>くらし</rt></ruby>を支えるお金です。何にいくら使うのかを国会で話し合い、国民が確かめることが大切になります。",
+   "words": [
     {
-      "answer": 1,
-      "choices": [
-        "<ruby>登場人物<rt>とうじょうじんぶつ</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>する",
-        "<ruby>話<rt>はなし</rt></ruby>の<ruby>流<rt>なが</rt></ruby>れを<ruby>変<rt>か</rt></ruby>えて、<ruby>意外<rt>いがい</rt></ruby>な<ruby>展開<rt>てんかい</rt></ruby>にする",
-        "<ruby>話<rt>はなし</rt></ruby>を<ruby>終<rt>お</rt></ruby>わらせる",
-        "<ruby>題名<rt>だいめい</rt></ruby>を<ruby>決<rt>き</rt></ruby>める"
-      ],
-      "explain": "「起」で<ruby>始<rt>はじ</rt></ruby>まり、「<ruby>承<rt>しょう</rt></ruby>」で<ruby>進<rt>すす</rt></ruby>み、「転」で<ruby>意外<rt>いがい</rt></ruby>な<ruby>展開<rt>てんかい</rt></ruby>になって、「結」で<ruby>終<rt>お</rt></ruby>わります。4コマ<ruby>漫画<rt>まんが</rt></ruby>では3コマ<ruby>目<rt>め</rt></ruby>の「転」が<ruby>笑<rt>わら</rt></ruby>いや<ruby>驚<rt>おどろ</rt></ruby>きを<ruby>生<rt>う</rt></ruby>みます。",
-      "q": "4コマ<ruby>漫画<rt>まんが</rt></ruby>の「<ruby>起承転結<rt>きしょうてんけつ</rt></ruby>」で、「転」の<ruby>役割<rt>やくわり</rt></ruby>はどれですか。"
+     "t": "所得税",
+     "r": "しょとくぜい",
+     "m": "働いて得た収入などにかかる税金"
     },
     {
-      "answer": 0,
-      "choices": [
-        "<ruby>絵<rt>え</rt></ruby>の<ruby>動<rt>うご</rt></ruby>きや<ruby>表情<rt>ひょうじょう</rt></ruby>で<ruby>意味<rt>いみ</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かるから",
-        "すべての<ruby>国<rt>くに</rt></ruby>で<ruby>同<rt>おな</rt></ruby>じ<ruby>言葉<rt>ことば</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うから",
-        "<ruby>文字<rt>もじ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いから",
-        "<ruby>色<rt>いろ</rt></ruby>が<ruby>鮮<rt>あざ</rt></ruby>やかだから"
-      ],
-      "explain": "<ruby>漫画<rt>まんが</rt></ruby>は<ruby>絵<rt>え</rt></ruby>で<ruby>表<rt>あらわ</rt></ruby>すため、<ruby>言葉<rt>ことば</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>っても<ruby>面白<rt>おもしろ</rt></ruby>さが<ruby>伝<rt>つた</rt></ruby>わります。",
-      "q": "44の<ruby>国<rt>くに</rt></ruby>と<ruby>地域<rt>ちいき</rt></ruby>から<ruby>集<rt>あつ</rt></ruby>まった4コマ<ruby>漫画<rt>まんが</rt></ruby>が、<ruby>言葉<rt>ことば</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>う<ruby>国<rt>くに</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にも<ruby>伝<rt>つた</rt></ruby>わりやすいのはなぜですか。"
+     "t": "復興",
+     "r": "ふっこう",
+     "m": "災害の後、町や暮らしを元に戻すこと"
     },
     {
-      "answer": 1,
-      "choices": [
-        "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>食品<rt>しょくひん</rt></ruby>が<ruby>売<rt>う</rt></ruby>れないから",
-        "4月に<ruby>消費税<rt>しょうひぜい</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がる<ruby>予定<rt>よてい</rt></ruby>で、その<ruby>前<rt>まえ</rt></ruby>に<ruby>本体価格<rt>ほんたいかかく</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げておくため",
-        "<ruby>原材料<rt>げんざいりょう</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなったから",
-        "<ruby>国<rt>くに</rt></ruby>が<ruby>値上<rt>ねあ</rt></ruby>げを<ruby>命<rt>めい</rt></ruby>じたから"
-      ],
-      "explain": "2027年4月から<ruby>飲食料品<rt>いんしょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>が8%から1%に<ruby>下<rt>さ</rt></ruby>がる<ruby>予定<rt>よてい</rt></ruby>のため、<ruby>値上<rt>ねあ</rt></ruby>げを<ruby>前倒<rt>まえだお</rt></ruby>ししている<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
-      "q": "<ruby>食品<rt>しょくひん</rt></ruby>メーカーが<ruby>値上<rt>ねあ</rt></ruby>げを2027年1月から3月に<ruby>前倒<rt>まえだお</rt></ruby>ししている<ruby>理由<rt>りゆう</rt></ruby>として<ruby>考<rt>かんが</rt></ruby>えられるのはどれですか。"
-    },
-    {
-      "answer": 2,
-      "choices": [
-        "1<ruby>円<rt>えん</rt></ruby>",
-        "5<ruby>円<rt>えん</rt></ruby>",
-        "10<ruby>円<rt>えん</rt></ruby>",
-        "18<ruby>円<rt>えん</rt></ruby>"
-      ],
-      "explain": "1000<ruby>円<rt>えん</rt></ruby>の1%は10<ruby>円<rt>えん</rt></ruby>です。<ruby>税率<rt>ぜいりつ</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がっても<ruby>本体価格<rt>ほんたいかかく</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がれば、<ruby>払<rt>はら</rt></ruby>う<ruby>金額<rt>きんがく</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったほど<ruby>下<rt>さ</rt></ruby>がりません。",
-      "q": "<ruby>本体価格<rt>ほんたいかかく</rt></ruby>1000<ruby>円<rt>えん</rt></ruby>の<ruby>食品<rt>しょくひん</rt></ruby>にかかる<ruby>消費税<rt>しょうひぜい</rt></ruby>は、<ruby>税率<rt>ぜいりつ</rt></ruby>8%では80<ruby>円<rt>えん</rt></ruby>です。<ruby>税率<rt>ぜいりつ</rt></ruby>1%になると<ruby>何円<rt>なんえん</rt></ruby>ですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "<ruby>外国<rt>がいこく</rt></ruby>の<ruby>生産<rt>せいさん</rt></ruby>や<ruby>輸送<rt>ゆそう</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>されるから",
-        "<ruby>日本<rt>にほん</rt></ruby>で<ruby>作<rt>つく</rt></ruby>るより<ruby>必<rt>かなら</rt></ruby>ず<ruby>安<rt>やす</rt></ruby>いから",
-        "<ruby>店<rt>みせ</rt></ruby>が<ruby>勝手<rt>かって</rt></ruby>に<ruby>決<rt>き</rt></ruby>めるから",
-        "<ruby>税金<rt>ぜいきん</rt></ruby>がかからないから"
-      ],
-      "explain": "<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>る<ruby>食品<rt>しょくひん</rt></ruby>は、<ruby>海外<rt>かいがい</rt></ruby>の<ruby>生産<rt>せいさん</rt></ruby>の<ruby>仕方<rt>しかた</rt></ruby>や<ruby>輸送<rt>ゆそう</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>で<ruby>価格<rt>かかく</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
-      "q": "<ruby>羊肉<rt>ようにく</rt></ruby>のように、99%<ruby>以上<rt>いじょう</rt></ruby>を<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>る<ruby>食品<rt>しょくひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>動<rt>うご</rt></ruby>きやすいのはなぜですか。"
-    },
-    {
-      "answer": 2,
-      "choices": [
-        "<ruby>約<rt>やく</rt></ruby>2<ruby>倍<rt>ばい</rt></ruby>",
-        "<ruby>約<rt>やく</rt></ruby>3<ruby>倍<rt>ばい</rt></ruby>",
-        "<ruby>約<rt>やく</rt></ruby>5<ruby>倍<rt>ばい</rt></ruby>",
-        "<ruby>約<rt>やく</rt></ruby>10<ruby>倍<rt>ばい</rt></ruby>"
-      ],
-      "explain": "271×5=1355で、1369に<ruby>近<rt>ちか</rt></ruby>いので<ruby>約<rt>やく</rt></ruby>5<ruby>倍<rt>ばい</rt></ruby>です。",
-      "q": "<ruby>羊肉<rt>ようにく</rt></ruby>の<ruby>輸入価格<rt>ゆにゅうかかく</rt></ruby>は2000年に1キロ271<ruby>円<rt>えん</rt></ruby>、2025年に1369<ruby>円<rt>えん</rt></ruby>でした。およそ<ruby>何倍<rt>なんばい</rt></ruby>になりましたか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>太平洋<rt>たいへいよう</rt></ruby>から<ruby>暖<rt>あたた</rt></ruby>かい<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>くから",
-        "<ruby>大陸<rt>たいりく</rt></ruby>からの<ruby>冷<rt>つめ</rt></ruby>たい<ruby>季節風<rt>きせつふう</rt></ruby>が<ruby>日本海<rt>にほんかい</rt></ruby>で<ruby>水蒸気<rt>すいじょうき</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>み、<ruby>山<rt>やま</rt></ruby>にぶつかって<ruby>雪雲<rt>ゆきぐも</rt></ruby>になるから",
-        "<ruby>海<rt>うみ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>が<ruby>凍<rt>こお</rt></ruby>るから",
-        "<ruby>台風<rt>たいふう</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づくから"
-      ],
-      "explain": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>北西<rt>ほくせい</rt></ruby>の<ruby>季節風<rt>きせつふう</rt></ruby>が<ruby>日本海<rt>にほんかい</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>で<ruby>水蒸気<rt>すいじょうき</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>み、<ruby>山脈<rt>さんみゃく</rt></ruby>にぶつかって<ruby>雪<rt>ゆき</rt></ruby>を<ruby>降<rt>ふ</rt></ruby>らせます。",
-      "q": "<ruby>冬型<rt>ふゆがた</rt></ruby>の<ruby>気圧配置<rt>きあつはいち</rt></ruby>になると、<ruby>日本海側<rt>にほんかいがわ</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなるのはなぜですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "<ruby>雪<rt>ゆき</rt></ruby>や<ruby>氷<rt>こおり</rt></ruby>で<ruby>滑<rt>すべ</rt></ruby>って<ruby>転<rt>ころ</rt></ruby>ぶ<ruby>事故<rt>じこ</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐため",
-        "<ruby>雪<rt>ゆき</rt></ruby>を<ruby>早<rt>はや</rt></ruby>く<ruby>溶<rt>と</rt></ruby>かすため",
-        "<ruby>道<rt>みち</rt></ruby>を<ruby>飾<rt>かざ</rt></ruby>るため",
-        "<ruby>車<rt>くるま</rt></ruby>を<ruby>止<rt>と</rt></ruby>めるため"
-      ],
-      "explain": "わらこもは<ruby>滑<rt>すべ</rt></ruby>り<ruby>止<rt>ど</rt></ruby>めになります。<ruby>高齢<rt>こうれい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>ほど<ruby>転<rt>ころ</rt></ruby>ぶと<ruby>大<rt>おお</rt></ruby>きなけがにつながりやすいので、<ruby>毎日の歩行<rt>まいにちのほこう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る<ruby>備<rt>そな</rt></ruby>えになります。",
-      "q": "<ruby>仮設団地<rt>かせつだんち</rt></ruby>の<ruby>通路<rt>つうろ</rt></ruby>に「わらこも」を<ruby>敷<rt>し</rt></ruby>くのは<ruby>何<rt>なん</rt></ruby>のためですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>魚<rt>さかな</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>がすべて<ruby>同<rt>おな</rt></ruby>じになったから",
-        "<ruby>値段<rt>ねだん</rt></ruby>の<ruby>高<rt>たか</rt></ruby>いマグロ<ruby>類<rt>るい</rt></ruby>が<ruby>好調<rt>こうちょう</rt></ruby>だったから",
-        "<ruby>港<rt>みなと</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたから",
-        "マイワシが<ruby>大漁<rt>たいりょう</rt></ruby>だったから"
-      ],
-      "explain": "<ruby>量<rt>りょう</rt></ruby>だけでなく、どの<ruby>魚<rt>さかな</rt></ruby>が<ruby>取<rt>と</rt></ruby>れたかで<ruby>金額<rt>きんがく</rt></ruby>は<ruby>変<rt>か</rt></ruby>わります。マイワシは<ruby>不漁<rt>ふりょう</rt></ruby>でもマグロ<ruby>類<rt>るい</rt></ruby>が<ruby>好調<rt>こうちょう</rt></ruby>でした。",
-      "q": "<ruby>銚子漁港<rt>ちょうしぎょこう</rt></ruby>では<ruby>水揚<rt>みずあ</rt></ruby>げ<ruby>量<rt>りょう</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>減<rt>へ</rt></ruby>ったのに、<ruby>水揚<rt>みずあ</rt></ruby>げ<ruby>金額<rt>きんがく</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>える<ruby>見通<rt>みとお</rt></ruby>しです。その<ruby>理由<rt>りゆう</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 2,
-      "choices": [
-        "<ruby>約<rt>やく</rt></ruby>2<ruby>分<rt>ぶん</rt></ruby>の1",
-        "<ruby>約<rt>やく</rt></ruby>5<ruby>分<rt>ぶん</rt></ruby>の1",
-        "<ruby>約<rt>やく</rt></ruby>10<ruby>分<rt>ぶん</rt></ruby>の1",
-        "<ruby>約<rt>やく</rt></ruby>100<ruby>分<rt>ぶん</rt></ruby>の1"
-      ],
-      "explain": "19÷2は<ruby>約<rt>やく</rt></ruby>10なので、およそ10<ruby>分<rt>ぶん</rt></ruby>の1に<ruby>減<rt>へ</rt></ruby>ったことになります。",
-      "q": "マイワシの<ruby>水揚<rt>みずあ</rt></ruby>げは<ruby>約<rt>やく</rt></ruby>19<ruby>万<rt>まん</rt></ruby>トンから<ruby>約<rt>やく</rt></ruby>2<ruby>万<rt>まん</rt></ruby>トンに<ruby>減<rt>へ</rt></ruby>りました。およそ<ruby>何分<rt>なんぶん</rt></ruby>の1になりましたか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "<ruby>重<rt>おも</rt></ruby>い<ruby>車<rt>くるま</rt></ruby>ほど<ruby>道路整備<rt>どうろせいび</rt></ruby>の<ruby>費用<rt>ひよう</rt></ruby>を<ruby>多<rt>おお</rt></ruby>く<ruby>負担<rt>ふたん</rt></ruby>する",
-        "<ruby>新<rt>あたら</rt></ruby>しい<ruby>車<rt>くるま</rt></ruby>ほど<ruby>多<rt>おお</rt></ruby>く<ruby>払<rt>はら</rt></ruby>う",
-        "<ruby>色<rt>いろ</rt></ruby>によって<ruby>金額<rt>きんがく</rt></ruby>が<ruby>変<rt>か</rt></ruby>わる",
-        "<ruby>外国<rt>がいこく</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>だけが<ruby>払<rt>はら</rt></ruby>う"
-      ],
-      "explain": "<ruby>重量税<rt>じゅうりょうぜい</rt></ruby>は1971<ruby>年<rt>ねん</rt></ruby>に、<ruby>道路整備<rt>どうろせいび</rt></ruby>の<ruby>費用<rt>ひよう</rt></ruby>を<ruby>重<rt>おも</rt></ruby>い<ruby>車<rt>くるま</rt></ruby>ほど<ruby>多<rt>おお</rt></ruby>く<ruby>負担<rt>ふたん</rt></ruby>する<ruby>考<rt>かんが</rt></ruby>えで<ruby>始<rt>はじ</rt></ruby>まりました。",
-      "q": "<ruby>自動車重量税<rt>じどうしゃじゅうりょうぜい</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まった<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 2,
-      "choices": [
-        "<ruby>番犬<rt>ばんけん</rt></ruby>として<ruby>家<rt>いえ</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
-        "<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>製品<rt>せいひん</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てる",
-        "<ruby>高齢者<rt>こうれいしゃ</rt></ruby>の<ruby>暮<rt>く</rt></ruby>らしを<ruby>見守<rt>みまも</rt></ruby>り、<ruby>変化<rt>へんか</rt></ruby>に<ruby>気<rt>き</rt></ruby>づいて<ruby>連絡<rt>れんらく</rt></ruby>する",
-        "<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>配達<rt>はいたつ</rt></ruby>する"
-      ],
-      "explain": "ホーム・レオはペットではなく、<ruby>健康状態<rt>けんこうじょうたい</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>や<ruby>火<rt>ひ</rt></ruby>の<ruby>消<rt>け</rt></ruby>し<ruby>忘<rt>わす</rt></ruby>れに<ruby>気<rt>き</rt></ruby>づき、<ruby>家族<rt>かぞく</rt></ruby>や<ruby>介護<rt>かいご</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>へ<ruby>連絡<rt>れんらく</rt></ruby>することを<ruby>目指<rt>めざ</rt></ruby>しています。",
-      "q": "<ruby>犬型<rt>いぬがた</rt></ruby>ロボット「ホーム・レオ」が<ruby>目指<rt>めざ</rt></ruby>す<ruby>役割<rt>やくわり</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "サンゴは<ruby>陸<rt>りく</rt></ruby>で<ruby>育<rt>そだ</rt></ruby>つから",
-        "<ruby>肥料<rt>ひりょう</rt></ruby>などに<ruby>含<rt>ふく</rt></ruby>まれるリンが<ruby>陸<rt>りく</rt></ruby>から<ruby>海<rt>うみ</rt></ruby>へ<ruby>流<rt>なが</rt></ruby>れ<ruby>込<rt>こ</rt></ruby>むから",
-        "<ruby>海<rt>うみ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>が<ruby>陸<rt>りく</rt></ruby>へ<ruby>流<rt>なが</rt></ruby>れるから",
-        "サンゴが<ruby>陸<rt>りく</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>を<ruby>食<rt>た</rt></ruby>べるから"
-      ],
-      "explain": "リンは<ruby>肥料<rt>ひりょう</rt></ruby>や<ruby>家畜<rt>かちく</rt></ruby>のふんに<ruby>含<rt>ふく</rt></ruby>まれ、<ruby>陸<rt>りく</rt></ruby>から<ruby>海<rt>うみ</rt></ruby>へ<ruby>流<rt>なが</rt></ruby>れ<ruby>込<rt>こ</rt></ruby>みます。<ruby>堆肥<rt>たいひ</rt></ruby>の<ruby>管理<rt>かんり</rt></ruby>や<ruby>排水処理<rt>はいすいしょり</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>すればリンを<ruby>減<rt>へ</rt></ruby>らせます。",
-      "q": "サンゴを<ruby>守<rt>まも</rt></ruby>るために、<ruby>海<rt>うみ</rt></ruby>だけでなく<ruby>陸<rt>りく</rt></ruby>の<ruby>対策<rt>たいさく</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>なのはなぜですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "<ruby>条例<rt>じょうれい</rt></ruby>は<ruby>自治体<rt>じちたい</rt></ruby>が<ruby>作<rt>つく</rt></ruby>る<ruby>決<rt>き</rt></ruby>まりで、<ruby>法律<rt>ほうりつ</rt></ruby>は<ruby>国会<rt>こっかい</rt></ruby>が<ruby>作<rt>つく</rt></ruby>る",
-        "<ruby>条例<rt>じょうれい</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>作<rt>つく</rt></ruby>る",
-        "<ruby>法律<rt>ほうりつ</rt></ruby>は<ruby>市役所<rt>しやくしょ</rt></ruby>が<ruby>作<rt>つく</rt></ruby>る",
-        "どちらも<ruby>同<rt>おな</rt></ruby>じものである"
-      ],
-      "explain": "<ruby>公契約条例<rt>こうけいやくじょうれい</rt></ruby>は<ruby>自治体<rt>じちたい</rt></ruby>ごとの<ruby>決<rt>き</rt></ruby>まりです。<ruby>法律<rt>ほうりつ</rt></ruby>は<ruby>国会<rt>こっかい</rt></ruby>で<ruby>作<rt>つく</rt></ruby>られ、<ruby>全国<rt>ぜんこく</rt></ruby>に<ruby>適用<rt>てきよう</rt></ruby>されます。",
-      "q": "「<ruby>条例<rt>じょうれい</rt></ruby>」と「<ruby>法律<rt>ほうりつ</rt></ruby>」の<ruby>違<rt>ちが</rt></ruby>いとして<ruby>正<rt>ただ</rt></ruby>しいのはどれですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>地下駐車場<rt>ちかちゅうしゃじょう</rt></ruby>は<ruby>作<rt>つく</rt></ruby>らないほうがよい",
-        "<ruby>危険<rt>きけん</rt></ruby>な<ruby>報告<rt>ほうこく</rt></ruby>を<ruby>受<rt>う</rt></ruby>けたら、<ruby>誰<rt>だれ</rt></ruby>がいつ<ruby>直<rt>なお</rt></ruby>すかを<ruby>決<rt>き</rt></ruby>めて<ruby>放置<rt>ほうち</rt></ruby>しない",
-        "<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は<ruby>車<rt>くるま</rt></ruby>に<ruby>乗<rt>の</rt></ruby>らない",
-        "<ruby>扉<rt>とびら</rt></ruby>は<ruby>電動式<rt>でんどうしき</rt></ruby>にしない"
-      ],
-      "explain": "<ruby>故障<rt>こしょう</rt></ruby>は3<ruby>年半<rt>ねんはん</rt></ruby><ruby>余<rt>あま</rt></ruby>り<ruby>直<rt>なお</rt></ruby>されませんでした。<ruby>役割分担<rt>やくわりぶんたん</rt></ruby>を<ruby>決<rt>き</rt></ruby>めて<ruby>記録<rt>きろく</rt></ruby>し、<ruby>放置<rt>ほうち</rt></ruby>しない<ruby>仕組<rt>しく</rt></ruby>みが<ruby>必要<rt>ひつよう</rt></ruby>です。",
-      "q": "<ruby>防水扉<rt>ぼうすいとびら</rt></ruby>の<ruby>故障<rt>こしょう</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きな<ruby>被害<rt>ひがい</rt></ruby>につながった<ruby>問題<rt>もんだい</rt></ruby>から<ruby>学<rt>まな</rt></ruby>べることはどれですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>大<rt>おお</rt></ruby>きな<ruby>会社<rt>かいしゃ</rt></ruby>だけが<ruby>本<rt>ほん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>せるから",
-        "<ruby>小<rt>ちい</rt></ruby>さな<ruby>趣味<rt>しゅみ</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>も<ruby>形<rt>かたち</rt></ruby>にできるから",
-        "<ruby>本<rt>ほん</rt></ruby>が<ruby>必<rt>かなら</rt></ruby>ず<ruby>売<rt>う</rt></ruby>れるから",
-        "<ruby>紙<rt>かみ</rt></ruby>を<ruby>節約<rt>せつやく</rt></ruby>できるから"
-      ],
-      "explain": "<ruby>商業出版<rt>しょうぎょうしゅっぱん</rt></ruby>では<ruby>扱<rt>あつか</rt></ruby>いにくい<ruby>小<rt>ちい</rt></ruby>さな<ruby>趣味<rt>しゅみ</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>も、<ruby>印刷所<rt>いんさつしょ</rt></ruby>があれば<ruby>形<rt>かたち</rt></ruby>にできます。",
-      "q": "<ruby>同人誌<rt>どうじんし</rt></ruby>の<ruby>印刷所<rt>いんさつしょ</rt></ruby>が10<ruby>部<rt>ぶ</rt></ruby>ほどの<ruby>少部数<rt>しょうぶすう</rt></ruby>から<ruby>製本<rt>せいほん</rt></ruby>を<ruby>受<rt>う</rt></ruby>けることが<ruby>大切<rt>たいせつ</rt></ruby>なのはなぜですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "<ruby>政府<rt>せいふ</rt></ruby>が<ruby>当時<rt>とうじ</rt></ruby><ruby>何<rt>なに</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えたかを<ruby>後<rt>あと</rt></ruby>から<ruby>確<rt>たし</rt></ruby>かめられる",
-        "<ruby>古<rt>ふる</rt></ruby>い<ruby>紙<rt>かみ</rt></ruby>を<ruby>捨<rt>す</rt></ruby>てるため",
-        "<ruby>外国<rt>がいこく</rt></ruby>に<ruby>秘密<rt>ひみつ</rt></ruby>を<ruby>知<rt>し</rt></ruby>らせるため",
-        "<ruby>選挙<rt>せんきょ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>変<rt>か</rt></ruby>えるため"
-      ],
-      "explain": "1990<ruby>年代<rt>ねんだい</rt></ruby>の<ruby>交渉<rt>こうしょう</rt></ruby>が<ruby>公開<rt>こうかい</rt></ruby>された<ruby>文書<rt>ぶんしょ</rt></ruby>で<ruby>分<rt>わ</rt></ruby>かりました。<ruby>歴史<rt>れきし</rt></ruby>を<ruby>後<rt>あと</rt></ruby>から<ruby>検証<rt>けんしょう</rt></ruby>できます。",
-      "q": "<ruby>外交文書<rt>がいこうぶんしょ</rt></ruby>が<ruby>一定<rt>いってい</rt></ruby>の<ruby>年数<rt>ねんすう</rt></ruby>の<ruby>後<rt>あと</rt></ruby>に<ruby>公開<rt>こうかい</rt></ruby>されることの<ruby>意味<rt>いみ</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>影<rt>かげ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>は<ruby>暖<rt>あたた</rt></ruby>かいから",
-        "<ruby>強<rt>つよ</rt></ruby>い<ruby>紫外線<rt>しがいせん</rt></ruby>を<ruby>避<rt>さ</rt></ruby>けられるから",
-        "<ruby>水<rt>みず</rt></ruby>が<ruby>豊富<rt>ほうふ</rt></ruby>にあるから",
-        "<ruby>空気<rt>くうき</rt></ruby>があるから"
-      ],
-      "explain": "<ruby>月<rt>つき</rt></ruby>は<ruby>真空<rt>しんくう</rt></ruby>で<ruby>紫外線<rt>しがいせん</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>です。<ruby>影<rt>かげ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では<ruby>紫外線<rt>しがいせん</rt></ruby>を<ruby>避<rt>さ</rt></ruby>けられます。",
-      "q": "<ruby>月<rt>つき</rt></ruby>の<ruby>南極<rt>なんきょく</rt></ruby>の<ruby>影<rt>かげ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>微生物<rt>びせいぶつ</rt></ruby>が<ruby>生<rt>い</rt></ruby>き<ruby>残<rt>のこ</rt></ruby>りやすい<ruby>理由<rt>りゆう</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "<ruby>月<rt>つき</rt></ruby>には<ruby>液体<rt>えきたい</rt></ruby>の<ruby>水<rt>みず</rt></ruby>や<ruby>大気<rt>たいき</rt></ruby>がそろっていないから",
-        "<ruby>月<rt>つき</rt></ruby>の<ruby>重力<rt>じゅうりょく</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>すぎるから",
-        "<ruby>微生物<rt>びせいぶつ</rt></ruby>が<ruby>眠<rt>ねむ</rt></ruby>いから",
-        "<ruby>太陽<rt>たいよう</rt></ruby>が<ruby>見<rt>み</rt></ruby>えないから"
-      ],
-      "explain": "<ruby>液体<rt>えきたい</rt></ruby>の<ruby>水<rt>みず</rt></ruby>や<ruby>大気<rt>たいき</rt></ruby>がないため、<ruby>微生物<rt>びせいぶつ</rt></ruby>は<ruby>活動<rt>かつどう</rt></ruby>を<ruby>止<rt>と</rt></ruby>めた<ruby>休眠<rt>きゅうみん</rt></ruby><ruby>状態<rt>じょうたい</rt></ruby>になると<ruby>考<rt>かんが</rt></ruby>えられます。",
-      "q": "<ruby>月<rt>つき</rt></ruby>で<ruby>微生物<rt>びせいぶつ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるのではなく<ruby>休眠<rt>きゅうみん</rt></ruby>すると<ruby>考<rt>かんが</rt></ruby>えられるのはなぜですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>同<rt>おな</rt></ruby>じ<ruby>考<rt>かんが</rt></ruby>えの<ruby>人<rt>ひと</rt></ruby>だけが<ruby>集<rt>あつ</rt></ruby>まる<ruby>社会<rt>しゃかい</rt></ruby>",
-        "<ruby>障害<rt>しょうがい</rt></ruby>の<ruby>有無<rt>うむ</rt></ruby>や<ruby>背景<rt>はいけい</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>っても、<ruby>誰<rt>だれ</rt></ruby>もが<ruby>安心<rt>あんしん</rt></ruby>して<ruby>暮<rt>く</rt></ruby>らせる<ruby>社会<rt>しゃかい</rt></ruby>",
-        "<ruby>外国<rt>がいこく</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>住<rt>す</rt></ruby>めない<ruby>社会<rt>しゃかい</rt></ruby>",
-        "<ruby>競争<rt>きょうそう</rt></ruby>だけが<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>社会<rt>しゃかい</rt></ruby>"
-      ],
-      "explain": "<ruby>佳子<rt>かこ</rt></ruby>さまは、<ruby>誰<rt>だれ</rt></ruby>もが<ruby>安心<rt>あんしん</rt></ruby>して<ruby>暮<rt>く</rt></ruby>らせ、<ruby>幅広<rt>はばひろ</rt></ruby>い<ruby>選択肢<rt>せんたくし</rt></ruby>を<ruby>持<rt>も</rt></ruby>てる<ruby>社会<rt>しゃかい</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>っています。",
-      "q": "<ruby>佳子<rt>かこ</rt></ruby>さまが<ruby>願<rt>ねが</rt></ruby>う「<ruby>共生社会<rt>きょうせいしゃかい</rt></ruby>」に<ruby>近<rt>ちか</rt></ruby>いのはどれですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "きしょうてんけつ",
-        "おこしょうてんけつ",
-        "きしょうてんけち",
-        "きじょうてんけつ"
-      ],
-      "explain": "「<ruby>起承転結<rt>きしょうてんけつ</rt></ruby>」と<ruby>読<rt>よ</rt></ruby>みます。<ruby>話<rt>はなし</rt></ruby>の<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>て<ruby>方<rt>かた</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>す<ruby>言葉<rt>ことば</rt></ruby>です。",
-      "q": "「<span class=\"noread\">起承転結</span>」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 2,
-      "choices": [
-        "まえとうし",
-        "ぜんだおし",
-        "まえだおし",
-        "まえたおし"
-      ],
-      "explain": "「<ruby>前倒<rt>まえだお</rt></ruby>し」と<ruby>読<rt>よ</rt></ruby>みます。<ruby>予定<rt>よてい</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>行<rt>おこな</rt></ruby>うことです。",
-      "q": "「<span class=\"noread\">前倒し</span>」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "しんぎかい",
-        "しんきかい",
-        "じんぎかい",
-        "しんぎえ"
-      ],
-      "explain": "「<ruby>審議会<rt>しんぎかい</rt></ruby>」と<ruby>読<rt>よ</rt></ruby>みます。<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>って<ruby>決<rt>き</rt></ruby>める<ruby>会議<rt>かいぎ</rt></ruby>のことです。",
-      "q": "「<span class=\"noread\">審議会</span>」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "はんにゅう",
-        "ばんにゅう",
-        "はんいり",
-        "ぱんにゅう"
-      ],
-      "explain": "「<ruby>搬入<rt>はんにゅう</rt></ruby>」と<ruby>読<rt>よ</rt></ruby>みます。<ruby>運<rt>はこ</rt></ruby>び<ruby>入<rt>い</rt></ruby>れることです。",
-      "q": "「<span class=\"noread\">搬入</span>」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "きゅうみん",
-        "きゅうめん",
-        "やすみん",
-        "きゅうびん"
-      ],
-      "explain": "「<ruby>休眠<rt>きゅうみん</rt></ruby>」と<ruby>読<rt>よ</rt></ruby>みます。<ruby>活動<rt>かつどう</rt></ruby>を<ruby>止<rt>と</rt></ruby>めて<ruby>眠<rt>ねむ</rt></ruby>ることです。",
-      "q": "「<span class=\"noread\">休眠</span>」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>会場<rt>かいじょう</rt></ruby>が<ruby>満員<rt>まんいん</rt></ruby>になること",
-        "<ruby>全員<rt>ぜんいん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>がそろうこと",
-        "<ruby>一人<rt>ひとり</rt></ruby>だけ<ruby>反対<rt>はんたい</rt></ruby>すること",
-        "<ruby>時間<rt>じかん</rt></ruby>が<ruby>長<rt>なが</rt></ruby>くかかること"
-      ],
-      "explain": "4コマ<ruby>漫画<rt>まんが</rt></ruby>の<ruby>大賞<rt>たいしょう</rt></ruby>は<ruby>審査員<rt>しんさいん</rt></ruby>4<ruby>人<rt>にん</rt></ruby>の<ruby>満場一致<rt>まんじょういっち</rt></ruby>で<ruby>選<rt>えら</rt></ruby>ばれました。",
-      "q": "「<ruby>満場一致<rt>まんじょういっち</rt></ruby>」の<ruby>意味<rt>いみ</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>売<rt>う</rt></ruby>りたいと<ruby>思<rt>おも</rt></ruby>う<ruby>量<rt>りょう</rt></ruby>",
-        "<ruby>買<rt>か</rt></ruby>いたいと<ruby>思<rt>おも</rt></ruby>う<ruby>量<rt>りょう</rt></ruby>",
-        "<ruby>作<rt>つく</rt></ruby>る<ruby>速<rt>はや</rt></ruby>さ",
-        "<ruby>運<rt>はこ</rt></ruby>ぶ<ruby>距離<rt>きょり</rt></ruby>"
-      ],
-      "explain": "<ruby>羊肉<rt>ようにく</rt></ruby>は<ruby>世界<rt>せかい</rt></ruby>の<ruby>需要<rt>じゅよう</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きいと<ruby>指摘<rt>してき</rt></ruby>されています。",
-      "q": "「<ruby>需要<rt>じゅよう</rt></ruby>」の<ruby>意味<rt>いみ</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 0,
-      "choices": [
-        "<ruby>災害<rt>さいがい</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>より<ruby>良<rt>よ</rt></ruby>く<ruby>立<rt>た</rt></ruby>て<ruby>直<rt>なお</rt></ruby>すこと",
-        "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>すこと",
-        "<ruby>雪<rt>ゆき</rt></ruby>を<ruby>溶<rt>と</rt></ruby>かすこと",
-        "<ruby>祭<rt>まつ</rt></ruby>りを<ruby>開<rt>ひら</rt></ruby>くこと"
-      ],
-      "explain": "<ruby>輪島<rt>わじま</rt></ruby>の<ruby>仮設団地<rt>かせつだんち</rt></ruby>では、<ruby>復興<rt>ふっこう</rt></ruby>には<ruby>家<rt>いえ</rt></ruby>だけでなく<ruby>冬<rt>ふゆ</rt></ruby>を<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>過<rt>す</rt></ruby>ごす<ruby>支<rt>ささ</rt></ruby>えも<ruby>必要<rt>ひつよう</rt></ruby>だと<ruby>伝<rt>つた</rt></ruby>えられています。",
-      "q": "「<ruby>復興<rt>ふっこう</rt></ruby>」の<ruby>意味<rt>いみ</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>一人<rt>ひとり</rt></ruby>だけが<ruby>得<rt>とく</rt></ruby>をすること",
-        "<ruby>偏<rt>かたよ</rt></ruby>りがなく<ruby>平等<rt>びょうどう</rt></ruby>なこと",
-        "<ruby>早<rt>はや</rt></ruby>く<ruby>決<rt>き</rt></ruby>めること",
-        "<ruby>声<rt>こえ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きいこと"
-      ],
-      "explain": "<ruby>電気自動車<rt>でんきじどうしゃ</rt></ruby>の<ruby>重量税<rt>じゅうりょうぜい</rt></ruby>では、<ruby>道路<rt>どうろ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>負担<rt>ふたん</rt></ruby>を<ruby>公平<rt>こうへい</rt></ruby>に<ruby>分<rt>わ</rt></ruby>けることが<ruby>議論<rt>ぎろん</rt></ruby>になっています。",
-      "q": "「<ruby>公平<rt>こうへい</rt></ruby>」の<ruby>意味<rt>いみ</rt></ruby>はどれですか。"
-    },
-    {
-      "answer": 1,
-      "choices": [
-        "<ruby>飲<rt>の</rt></ruby>み<ruby>水<rt>みず</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>ぶこと",
-        "<ruby>使<rt>つか</rt></ruby>い<ruby>終<rt>お</rt></ruby>わって<ruby>流<rt>なが</rt></ruby>す<ruby>水<rt>みず</rt></ruby>",
-        "<ruby>雨<rt>あめ</rt></ruby>をためること",
-        "<ruby>海<rt>うみ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>を<ruby>温<rt>あたた</rt></ruby>めること"
-      ],
-      "explain": "<ruby>排水処理<rt>はいすいしょり</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>すれば、<ruby>陸<rt>りく</rt></ruby>から<ruby>海<rt>うみ</rt></ruby>へ<ruby>入<rt>はい</rt></ruby>るリンを<ruby>減<rt>へ</rt></ruby>らせてサンゴを<ruby>守<rt>まも</rt></ruby>れます。",
-      "q": "「<ruby>排水<rt>はいすい</rt></ruby>」の<ruby>意味<rt>いみ</rt></ruby>はどれですか。"
+     "t": "税収",
+     "r": "ぜいしゅう",
+     "m": "税金として集まるお金"
     }
-  ]
+   ],
+   "date": "2026-12-29T17:38:57+09:00",
+   "source": "共同通信",
+   "url": "https://news.yahoo.co.jp/articles/de4e1ed7ba9d6e95d0924566b34afff3de02c72b",
+   "image": ""
+  },
+  {
+   "corner": "general",
+   "title": "鳥羽水族館にジュゴンの神社が登場",
+   "titleRuby": "<ruby>鳥羽水族館<rt>とばすいぞくかん</rt></ruby>にジュゴンの神社が登場",
+   "lead": "三重県の鳥羽水族館に28日、年末年始限定の「儒艮神社」が登場しました。",
+   "summary": "三重県の<ruby>鳥羽水族館<rt>とばすいぞくかん</rt></ruby>に28日、年末年始<ruby>限定<rt>げんてい</rt></ruby>の「<ruby>儒艮神社<rt>じゅごんじんじゃ</rt></ruby>」が登場しました。国内で<ruby>唯一<rt>ゆいいつ</rt></ruby>ジュゴンを<ruby>飼育<rt>しいく</rt></ruby>する水族館で、来年1月5日まで<ruby>参拝<rt>さんぱい</rt></ruby>できます。\nジュゴンは<ruby>海草<rt>かいそう</rt></ruby>を食べる海の<ruby>哺乳類<rt>ほにゅうるい</rt></ruby>で、人魚のモデルとも言われます。<ruby>鳥羽水族館<rt>とばすいぞくかん</rt></ruby>のジュゴン「セレナ」は来年、入館40周年を<ruby>迎えます<rt>むかえます</rt></ruby>。<ruby>飼育<rt>しいく</rt></ruby>を始めて50周年にも当たるため、2027年はジュゴンイヤーと<ruby>位置づけ<rt>いちづけ</rt></ruby>られています。神社の中央には、<ruby>普段<rt>ふだん</rt></ruby>は<ruby>展示<rt>てんじ</rt></ruby>しない本物のジュゴンの<ruby>牙<rt>きば</rt></ruby>が<ruby>ご神体<rt>ごしんたい</rt></ruby>として置かれました。<ruby>雄<rt>おす</rt></ruby>の<ruby>牙<rt>きば</rt></ruby>は口から少しはみ出しますが、<ruby>雌<rt>めす</rt></ruby>は<ruby>歯茎<rt>はぐき</rt></ruby>の中に<ruby>埋まって<rt>うまって</rt></ruby>いるため、セレナでは見られません。<ruby>来場者<rt>らいじょうしゃ</rt></ruby>は、<ruby>大好物<rt>だいこうぶつ</rt></ruby>のアマモをまとうジュゴンを<ruby>描いた<rt>えがいた</rt></ruby><ruby>絵馬<rt>えま</rt></ruby>に<ruby>願い事<rt>ねがいごと</rt></ruby>を書いて<ruby>奉納<rt>ほうのう</rt></ruby>できます。<ruby>御朱印<rt>ごしゅいん</rt></ruby>ならぬ「<ruby>御儒印<rt>ごじゅいん</rt></ruby>」も<ruby>販売<rt>はんばい</rt></ruby>されています。\n世界でジュゴンを<ruby>飼育<rt>しいく</rt></ruby><ruby>展示<rt>てんじ</rt></ruby>する水族館は3館だけです。<ruby>珍しい<rt>めずらしい</rt></ruby>生きものを<ruby>間近<rt>まぢか</rt></ruby>で見ることが、守る大切さを考える入口になります。",
+   "words": [
+    {
+     "t": "飼育",
+     "r": "しいく",
+     "m": "動物を世話して育てること"
+    },
+    {
+     "t": "哺乳類",
+     "r": "ほにゅうるい",
+     "m": "子に乳を与えて育てる動物の仲間"
+    },
+    {
+     "t": "奉納",
+     "r": "ほうのう",
+     "m": "神社などに物を納めること"
+    }
+   ],
+   "date": "2026-12-29T16:32:13+09:00",
+   "source": "毎日新聞",
+   "url": "https://mainichi.jp/articles/20261229/k00/00m/310/107000c",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/29/a3-minc20261229k0000m310107000c_w800.webp"
+  },
+  {
+   "corner": "general",
+   "title": "日韓の首脳、1月8日に福井の温泉地で会談へ",
+   "titleRuby": "<ruby>日韓<rt>にっかん</rt></ruby>の<ruby>首脳<rt>しゅのう</rt></ruby>、1月8日に福井の<ruby>温泉<rt>おんせん</rt></ruby>地で<ruby>会談<rt>かいだん</rt></ruby>へ",
+   "lead": "韓国の李在明大統領と日本の高市早苗首相が、来年1月8日に福井県あわら市の温泉地で会談することが決まりました。",
+   "summary": "<ruby>韓国の<rt>かんこくの</rt></ruby><ruby>李在明<rt>イ・ジェミョン</rt></ruby><ruby>大統領<rt>だいとうりょう</rt></ruby>と日本の<ruby>高市早苗<rt>たかいちさなえ</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>が、来年1月8日に<ruby>福井県<rt>ふくいけん</rt></ruby>あわら市の<ruby>温泉<rt>おんせん</rt></ruby>地で<ruby>会談<rt>かいだん</rt></ruby>することが決まりました。<ruby>李大統領<rt>イだいとうりょう</rt></ruby>は1<ruby>泊<rt>はく</rt></ruby>2日の日程で日本を<ruby>訪れ<rt>おとずれ</rt></ruby>、<ruby>会談<rt>かいだん</rt></ruby>の後に夕食も共にします。\nあわら市の<ruby>芦原温泉<rt>あわらおんせん</rt></ruby>は、1883年に<ruby>温泉<rt>おんせん</rt></ruby>が見つかってから140年以上の歴史がある場所です。高市<ruby>首相<rt>しゅしょう</rt></ruby>は今年5月に<ruby>韓国<rt>かんこく</rt></ruby>で<ruby>会談<rt>かいだん</rt></ruby>した後、次は日本の美しい場所に招きたいと話していました。<ruby>翌日<rt>よくじつ</rt></ruby>の9日には、<ruby>福井県<rt>ふくいけん</rt></ruby>勝山市の<ruby>恐竜博物館<rt>きょうりゅうはくぶつかん</rt></ruby>を<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>訪れ<rt>おとずれ</rt></ruby>る案も<ruby>調整<rt>ちょうせい</rt></ruby>されています。この博物館は、<ruby>恐竜<rt>きょうりゅう</rt></ruby>の<ruby>骨<rt>ほね</rt></ruby>の<ruby>標本<rt>ひょうほん</rt></ruby>を51点<ruby>展示<rt>てんじ</rt></ruby>し、世界でも有数の<ruby>恐竜博物館<rt>きょうりゅうはくぶつかん</rt></ruby>の一つとされています。2人は昨年10月に初めて会ってから、奈良や<ruby>韓国の<rt>かんこくの</rt></ruby>安東など、<ruby>お互い<rt>おたがい</rt></ruby>の<ruby>故郷<rt>こきょう</rt></ruby>を<ruby>訪ね合って<rt>たずねあって</rt></ruby>きました。\n日本と<ruby>韓国<rt>かんこく</rt></ruby>は、<ruby>貿易<rt>ぼうえき</rt></ruby>や<ruby>安全保障<rt>あんぜんほしょう</rt></ruby>で協力する<ruby>隣国<rt>りんごく</rt></ruby>です。<ruby>首脳<rt>しゅのう</rt></ruby>同士が顔を合わせて話すことで、関係を<ruby>安定<rt>あんてい</rt></ruby>させるねらいがあります。",
+   "words": [
+    {
+     "t": "首脳",
+     "r": "しゅのう",
+     "m": "国の代表である指導者"
+    },
+    {
+     "t": "会談",
+     "r": "かいだん",
+     "m": "話し合いのために会うこと"
+    },
+    {
+     "t": "標本",
+     "r": "ひょうほん",
+     "m": "研究や展示のために保存したもの"
+    }
+   ],
+   "date": "2026-12-29T16:30:33+09:00",
+   "source": "中央日報日本語版",
+   "url": "https://news.yahoo.co.jp/articles/2b04e2e3aa1eedf65154a08ab2528fcb743b9f72",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000056-cnippou-000-1-view.jpg?exp=10800"
+  },
+  {
+   "corner": "baseball",
+   "title": "大谷選手がメキシコへ？ 12月28日の冗談だった",
+   "titleRuby": "<ruby>大谷<rt>おおたに</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>がメキシコへ？ 12月28日の<ruby>冗談<rt>じょうだん</rt></ruby>だった",
+   "lead": "メキシコの野球チーム、チャロス・デ・ハリスコが、大谷翔平選手がチームに来るような画像をインターネットに載せ、世界中で注目されました。",
+   "summary": "メキシコの野球チーム、チャロス・デ・ハリスコが、<ruby>大谷翔平<rt>おおたにしょうへい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>がチームに来るような<ruby>画像<rt>がぞう</rt></ruby>をインターネットに<ruby>載せ<rt>のせ</rt></ruby>、<ruby>世界<rt>せかい</rt></ruby>中で<ruby>注目<rt>ちゅうもく</rt></ruby>されました。しかし、これは本当の<ruby>契約<rt>けいやく</rt></ruby>ではありませんでした。\n<ruby>大谷<rt>おおたに</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>画像<rt>がぞう</rt></ruby>には青と白のユニホーム<ruby>姿<rt>すがた</rt></ruby>や<ruby>日の丸<rt>ひのまる</rt></ruby>、「PITCHER」という文字があり、本当に<ruby>歓迎<rt>かんげい</rt></ruby>しているように見えました。<ruby>画像<rt>がぞう</rt></ruby>は全部で4<ruby>枚<rt>まい</rt></ruby>あり、<ruby>大谷<rt>おおたに</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>の次に、ヤンキースのジャッジ<ruby>選手<rt>せんしゅ</rt></ruby>や、ブルワーズの<ruby>投手<rt>とうしゅ</rt></ruby>の<ruby>姿<rt>すがた</rt></ruby>も出てきました。最後の4<ruby>枚<rt>まい</rt></ruby>目には、<ruby>冗談<rt>じょうだん</rt></ruby>に引っかかった人へ向ける<ruby>決まり文句<rt>きまりもんく</rt></ruby>が書かれていて、<ruby>種明かし<rt>たねあかし</rt></ruby>になっていました。12月28日はメキシコなどで、エイプリルフールのような<ruby>冗談<rt>じょうだん</rt></ruby>の日だからです。\nアメリカの新聞も、<ruby>大谷<rt>おおたに</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>がこのチームと<ruby>契約<rt>けいやく</rt></ruby>した事実はないと伝えました。ただ、メジャーリーグのロックアウトが続き、来季の<ruby>開幕<rt>かいまく</rt></ruby>が<ruby>遅れ<rt>おくれ</rt></ruby>る場合には、メキシコのリーグが<ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>受け入れ<rt>うけいれ</rt></ruby>る<ruby>可能性<rt>かのうせい</rt></ruby>はあります。今回の<ruby>画像<rt>がぞう</rt></ruby>は、その本当の話とは別の<ruby>冗談<rt>じょうだん</rt></ruby>でした。",
+   "words": [
+    {
+     "t": "冗談",
+     "r": "じょうだん",
+     "m": "人を笑わせるために言う、うその話や遊び"
+    },
+    {
+     "t": "契約",
+     "r": "けいやく",
+     "m": "選手とチームが約束を結ぶこと"
+    },
+    {
+     "t": "種明かし",
+     "r": "たねあかし",
+     "m": "しかけや秘密の理由を明かすこと"
+    }
+   ],
+   "date": "2026-12-29T16:11:13+09:00",
+   "source": "Full-Count",
+   "url": "https://full-count.jp/2026/12/29/post2065238/",
+   "image": "https://full-count.jp/wp-content/uploads/2026/11/13081847/20261113_ohtani_kro.jpg"
+  },
+  {
+   "corner": "general",
+   "title": "韓国で最高裁長官の弾劾審判が始まる",
+   "titleRuby": "<ruby>韓国<rt>かんこく</rt></ruby>で<ruby>最高裁<rt>さいこうさい</rt></ruby><ruby>長官<rt>ちょうかん</rt></ruby>の<ruby>弾劾審判<rt>だんがいしんぱん</rt></ruby>が始まる",
+   "lead": "韓国で、最高裁判所の長官を辞めさせるかどうかを決める弾劾審判が始まりました。",
+   "summary": "<ruby>韓国<rt>かんこく</rt></ruby>で、<ruby>最高裁判所<rt>さいこうさいばんしょ</rt></ruby>の<ruby>長官<rt>ちょうかん</rt></ruby>を辞めさせるかどうかを決める<ruby>弾劾審判<rt>だんがいしんぱん</rt></ruby>が始まりました。<ruby>憲法裁判所<rt>けんぽうさいばんしょ</rt></ruby>は29日、<ruby>審理<rt>しんり</rt></ruby>の進め方を話し合う最初の<ruby>手続き<rt>てつづき</rt></ruby>を行いました。\n<ruby>弾劾<rt>だんがい</rt></ruby>は、国の大切な<ruby>役職<rt>やくしょく</rt></ruby>にある人が<ruby>憲法<rt>けんぽう</rt></ruby>や<ruby>法律<rt>ほうりつ</rt></ruby>に反したとき、<ruby>議会<rt>ぎかい</rt></ruby>が<ruby>訴えて<rt>うったえて</rt></ruby><ruby>裁判<rt>さいばん</rt></ruby>所が<ruby>判断<rt>はんだん</rt></ruby>する仕組みです。今回は<ruby>与党<rt>よとう</rt></ruby>が、<ruby>長官<rt>ちょうかん</rt></ruby>が<ruby>大統領<rt>だいとうりょう</rt></ruby>選挙の前に<ruby>候補者<rt>こうほしゃ</rt></ruby>に関する<ruby>判決<rt>はんけつ</rt></ruby>を出したことなど6つの<ruby>理由<rt>りゆう</rt></ruby>を挙げています。これに対し<ruby>長官<rt>ちょうかん</rt></ruby>の側は、<ruby>裁判<rt>さいばん</rt></ruby>の<ruby>独立<rt>どくりつ</rt></ruby>を<ruby>否定<rt>ひてい</rt></ruby>するもので、<ruby>訴える<rt>うったえる</rt></ruby><ruby>権利<rt>けんり</rt></ruby>の<ruby>乱用<rt>らんよう</rt></ruby>だと<ruby>反論<rt>はんろん</rt></ruby>し、<ruby>審理<rt>しんり</rt></ruby>に入る前に<ruby>退ける<rt>しりぞける</rt></ruby>よう求めています。<ruby>与党<rt>よとう</rt></ruby>側は、<ruby>最高裁<rt>さいこうさい</rt></ruby>の判事ら30人以上を<ruby>証人<rt>しょうにん</rt></ruby>として<ruby>申請<rt>しんせい</rt></ruby>しています。\n政治と<ruby>裁判<rt>さいばん</rt></ruby>は、<ruby>お互い<rt>おたがい</rt></ruby>に<ruby>干渉<rt>かんしょう</rt></ruby>し合わないことが<ruby>三権分立<rt>さんけんぶんりつ</rt></ruby>の基本です。<ruby>憲法裁判所<rt>けんぽうさいばんしょ</rt></ruby>がどのような<ruby>判断<rt>はんだん</rt></ruby>を示すかが注目されます。<ruby>審判<rt>しんぱん</rt></ruby>の結果によっては、<ruby>長官<rt>ちょうかん</rt></ruby>がその職を<ruby>離れる<rt>はなれる</rt></ruby>ことになります。<ruby>証人<rt>しょうにん</rt></ruby>の<ruby>申請<rt>しんせい</rt></ruby>も<ruby>含め<rt>ふくめ</rt></ruby>、<ruby>審理は<rt>しんりは</rt></ruby>時間をかけて進められます。",
+   "words": [
+    {
+     "t": "弾劾",
+     "r": "だんがい",
+     "m": "大切な役職の人を辞めさせるための手続き"
+    },
+    {
+     "t": "憲法裁判所",
+     "r": "けんぽうさいばんしょ",
+     "m": "憲法に合っているかを判断する裁判所"
+    },
+    {
+     "t": "三権分立",
+     "r": "さんけんぶんりつ",
+     "m": "立法・行政・司法を分けて権力の集中を防ぐ仕組み"
+    }
+   ],
+   "date": "2026-12-29T15:48:00+09:00",
+   "source": "時事通信",
+   "url": "https://www.jiji.com/jc/article?k=2026122900533&g=int",
+   "image": "https://www.jiji.com/img/jijicom_og_image.png"
+  },
+  {
+   "corner": "general",
+   "title": "日経平均株価、6万円台を回復する",
+   "titleRuby": "<ruby>日経平均株価<rt>にっけいへいきんかぶか</rt></ruby>、6万円台を回復する",
+   "lead": "29日の東京株式市場で、日経平均株価は前の日より808円高い6万755円で取引を終えました。",
+   "summary": "29日の東京<ruby>株<rt>かぶ</rt></ruby>式市場で、<ruby>日経平均株価<rt>にっけいへいきんかぶか</rt></ruby>は前の日より808円高い6万755円で取引を終えました。3日ぶりの<ruby>値上がり<rt>ねあがり</rt></ruby>で、6万円台に<ruby>戻りました<rt>もどりました</rt></ruby>。\n<ruby>日経平均株価<rt>にっけいへいきんかぶか</rt></ruby>は、日本を<ruby>代表<rt>だいひょう</rt></ruby>する225の会社の<ruby>株価<rt>かぶか</rt></ruby>をもとに<ruby>計算<rt>けいさん</rt></ruby>される<ruby>指数<rt>しすう</rt></ruby>です。この日は、<ruby>人工知能<rt>じんこうちのう</rt></ruby>や<ruby>半導体<rt>はんどうたい</rt></ruby>に関わる会社の<ruby>株<rt>かぶ</rt></ruby>を中心に、<ruby>幅広い<rt>はばひろい</rt></ruby><ruby>銘柄<rt>めいがら</rt></ruby>が買われました。<ruby>半導体<rt>はんどうたい</rt></ruby>を作る<ruby>機械<rt>きかい</rt></ruby>の会社や、<ruby>検査装置<rt>けんさそうち</rt></ruby>の会社が<ruby>値上がり<rt>ねあがり</rt></ruby>し、東証プライム市場の<ruby>銘柄<rt>めいがら</rt></ruby>の約7<ruby>割<rt>わり</rt></ruby>が上がりました。アメリカのキューバ<ruby>攻撃<rt>こうげき</rt></ruby>による<ruby>影響<rt>えいきょう</rt></ruby>は<ruby>限られて<rt>かぎられて</rt></ruby>いたと見られています。もう一つの<ruby>指数<rt>しすう</rt></ruby>であるTOPIXも1パーセントほど上がりました。\n<ruby>株価<rt>かぶか</rt></ruby>は、会社の<ruby>将来<rt>しょうらい</rt></ruby>への<ruby>期待<rt>きたい</rt></ruby>や世界の出来事で動きます。年末最後の取引である<ruby>大納会<rt>だいのうかい</rt></ruby>は30日に行われます。今年の<ruby>株価<rt>かぶか</rt></ruby>は、<ruby>人工知能<rt>じんこうちのう</rt></ruby>への<ruby>期待<rt>きたい</rt></ruby>を<ruby>背景<rt>はいけい</rt></ruby>に高い<ruby>水準<rt>すいじゅん</rt></ruby>で<ruby>推移<rt>すいい</rt></ruby>してきました。円の<ruby>値動き<rt>ねうごき</rt></ruby>も、<ruby>輸出<rt>ゆしゅつ</rt></ruby>する会社の利益に<ruby>影響<rt>えいきょう</rt></ruby>します。",
+   "words": [
+    {
+     "t": "株価",
+     "r": "かぶか",
+     "m": "会社の株の値段"
+    },
+    {
+     "t": "指数",
+     "r": "しすう",
+     "m": "全体の動きを表すための数字"
+    },
+    {
+     "t": "銘柄",
+     "r": "めいがら",
+     "m": "取引される株の種類"
+    }
+   ],
+   "date": "2026-12-29T15:47:00+09:00",
+   "source": "読売新聞",
+   "url": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00202/",
+   "image": "https://www.yomiuri.co.jp/media/2026/12/20261229-GYT1I00203-1.jpg?type=ogp"
+  },
+  {
+   "corner": "baseball",
+   "title": "巨人ジュニア、1試合8本塁打で12年ぶりの優勝",
+   "titleRuby": "<ruby>巨人<rt>きょじん</rt></ruby>ジュニア、1<ruby>試合<rt>しあい</rt></ruby>8<ruby>本塁打<rt>ほんるいだ</rt></ruby>で12年ぶりの<ruby>優勝<rt>ゆうしょう</rt></ruby>",
+   "lead": "小学生の選抜チームが戦うNPBジュニアトーナメントの決勝が29日、東京の神宮球場であり、巨人ジュニアがロッテジュニアに16対6で勝って、12年ぶり4回目の優勝を決めました。",
+   "summary": "<ruby>小<rt>しょう</rt></ruby>学生の<ruby>選抜<rt>せんばつ</rt></ruby>チームが戦うNPBジュニアトーナメントの<ruby>決勝<rt>けっしょう</rt></ruby>が29日、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>神宮球場<rt>じんぐうきゅうじょう</rt></ruby>であり、<ruby>巨人<rt>きょじん</rt></ruby>ジュニアがロッテジュニアに16対6で勝って、12年ぶり4回目の<ruby>優勝<rt>ゆうしょう</rt></ruby>を決めました。\n<ruby>巨人<rt>きょじん</rt></ruby>ジュニアは、1<ruby>試合<rt>しあい</rt></ruby>で8本の<ruby>本塁打<rt>ほんるいだ</rt></ruby>を打つ<ruby>大会<rt>たいかい</rt></ruby><ruby>記録<rt>きろく</rt></ruby>を作りました。先に1点を取られましたが、2回に<ruby>同点<rt>どうてん</rt></ruby>打や3点<ruby>本塁打<rt>ほんるいだ</rt></ruby>などで6点を取って<ruby>逆転<rt>ぎゃくてん</rt></ruby>し、その後も<ruby>打線<rt>だせん</rt></ruby>が止まりませんでした。ロッテジュニアも4回に4点を返して追い上げましたが、<ruby>巨人<rt>きょじん</rt></ruby>ジュニアの勢いには<ruby>届き<rt>とどき</rt></ruby>ませんでした。\n<ruby>最優秀選手<rt>さいゆうしゅうせんしゅ</rt></ruby>に<ruby>選ばれた<rt>えらばれた</rt></ruby><ruby>大野凌駕<rt>おおのりょうが</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>決勝<rt>けっしょう</rt></ruby>で2本、<ruby>大会<rt>たいかい</rt></ruby>を通して4本の<ruby>本塁打<rt>ほんるいだ</rt></ruby>を打ち、<ruby>準決勝<rt>じゅんけっしょう</rt></ruby>では<ruby>投手<rt>とうしゅ</rt></ruby>としても<ruby>活躍<rt>かつやく</rt></ruby>しました。<ruby>大<rt>だい</rt></ruby>野<ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>大谷翔平<rt>おおたにしょうへい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>のような<ruby>二刀流<rt>にとうりゅう</rt></ruby>でメジャーリーグで<ruby>活躍<rt>かつやく</rt></ruby>したいと話しています。<ruby>小<rt>しょう</rt></ruby>学生の<ruby>大会<rt>たいかい</rt></ruby>で生まれた<ruby>夢<rt>ゆめ</rt></ruby>が、<ruby>将来<rt>しょうらい</rt></ruby>のプロ野球につながるかもしれません。",
+   "words": [
+    {
+     "t": "選抜",
+     "r": "せんばつ",
+     "m": "選ばれた選手で作るチームのこと"
+    },
+    {
+     "t": "本塁打",
+     "r": "ほんるいだ",
+     "m": "ホームランのこと。打った選手が本塁まで回れる打球"
+    },
+    {
+     "t": "二刀流",
+     "r": "にとうりゅう",
+     "m": "投手と打者の両方で活躍すること"
+    }
+   ],
+   "date": "2026-12-29T15:06:53+09:00",
+   "source": "Full-Count",
+   "url": "https://full-count.jp/2026/12/29/post2065164/",
+   "image": "https://full-count.jp/wp-content/uploads/2026/12/29150919/20261229_giantsjr2_kyu.jpg"
+  },
+  {
+   "corner": "general",
+   "title": "駅のホームドア、設置を急ぐ鉄道会社",
+   "titleRuby": "駅のホームドア、<ruby>設置<rt>せっち</rt></ruby>を急ぐ鉄道会社",
+   "lead": "鉄道会社が、駅のホームと線路を仕切るホームドアの設置を急いでいます。",
+   "summary": "鉄道会社が、駅のホームと線路を<ruby>仕切る<rt>しきる</rt></ruby>ホームドアの<ruby>設置<rt>せっち</rt></ruby>を急いでいます。<ruby>国土交通省<rt>こくどこうつうしょう</rt></ruby>は、2030年度までに<ruby>設置<rt>せっち</rt></ruby>する数を2025年度の1.3倍の4000番線に増やす<ruby>目標<rt>もくひょう</rt></ruby>を<ruby>掲げて<rt>かかげて</rt></ruby>います。\nホームドアは、乗客が線路に落ちる<ruby>事故<rt>じこ</rt></ruby>を防ぐための<ruby>設備<rt>せつび</rt></ruby>です。<ruby>阪急電鉄<rt>はんきゅうでんてつ</rt></ruby>は2035年度までに全87駅への<ruby>設置<rt>せっち</rt></ruby>を目指し、今の16駅から10年ほどで70駅以上に新しく付けます。一方で、<ruby>費用<rt>ひよう</rt></ruby>の高さが<ruby>課題です<rt>かだいです</rt></ruby>。1駅で数億円から十数億円かかり、<ruby>維持<rt>いじ</rt></ruby>にも毎年お金が必要です。国は<ruby>費用<rt>ひよう</rt></ruby>の3分の1を<ruby>補助<rt>ほじょ</rt></ruby>しています。また、工事は電車が走っていない夜の短い時間に行う必要があり、<ruby>車両<rt>しゃりょう</rt></ruby>ごとにドアの位置が<ruby>違う<rt>ちがう</rt></ruby>ことも<ruby>難しさ<rt>むずかしさ</rt></ruby>の一つです。\n<ruby>専門家は<rt>せんもんかは</rt></ruby>、ホームドアは目が不自由な人など、だれもが安心して移動するための基本の<ruby>設備<rt>せつび</rt></ruby>だと<ruby>指摘<rt>してき</rt></ruby>します。<ruby>費用<rt>ひよう</rt></ruby>を社会全体でどう<ruby>負担<rt>ふたん</rt></ruby>するかも<ruby>議論<rt>ぎろん</rt></ruby>になっています。",
+   "words": [
+    {
+     "t": "設備",
+     "r": "せつび",
+     "m": "目的のために備え付けたもの"
+    },
+    {
+     "t": "補助",
+     "r": "ほじょ",
+     "m": "足りない分を助けること"
+    },
+    {
+     "t": "維持",
+     "r": "いじ",
+     "m": "状態を保ち続けること"
+    }
+   ],
+   "date": "2026-12-29T15:00:00+09:00",
+   "source": "読売新聞",
+   "url": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00173/",
+   "image": "https://www.yomiuri.co.jp/media/2026/12/20261229-GYT1I00178-1.jpg?type=ogp"
+  },
+  {
+   "corner": "baseball",
+   "title": "オリックス・ジュニアに女子3人、実力で選ばれた",
+   "titleRuby": "オリックス・ジュニアに女子3人、<ruby>実力<rt>じつりょく</rt></ruby>で<ruby>選ばれた<rt>えらばれた</rt></ruby>",
+   "lead": "NPBジュニアトーナメントに出たオリックス・ジュニアには、小学6年生の女子選手が3人いました。",
+   "summary": "NPBジュニアトーナメントに出たオリックス・ジュニアには、<ruby>小<rt>しょう</rt></ruby>学6年生の女子<ruby>選手<rt>せんしゅ</rt></ruby>が3人いました。16人の<ruby>選手<rt>せんしゅ</rt></ruby>のうち3人が女子で、これは今<ruby>大会<rt>たいかい</rt></ruby>で一番多い人数でした。\n<ruby>池田梨胡奈<rt>いけだりくな</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>、<ruby>田邉結菜<rt>たなべゆいな</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>、<ruby>山本結萌<rt>やまもとゆめ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、セレクションを経て<ruby>実力<rt>じつりょく</rt></ruby>で選ばれました。日本ハムジュニアとの<ruby>試合<rt>しあい</rt></ruby>では、<ruby>田邉<rt>たなべ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>右翼<rt>うよく</rt></ruby>、<ruby>山本<rt>やまもと</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>遊撃<rt>ゆうげき</rt></ruby>を守り、ピンチの<ruby>場面<rt>ばめん</rt></ruby>で<ruby>池田<rt>いけだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>投手<rt>とうしゅ</rt></ruby>として<ruby>登板<rt>とうばん</rt></ruby>しました。グラウンドに立つ9人のうち3人が女子<ruby>選手<rt>せんしゅ</rt></ruby>で、<ruby>池田<rt>いけだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>緩急<rt>かんきゅう</rt></ruby>を<ruby>巧み<rt>たくみ</rt></ruby>に使ってピンチを<ruby>抑え<rt>おさえ</rt></ruby>ました。\n女子の<ruby>硬式<rt>こうしき</rt></ruby>野球をする人は、2015年の1519人から2025年には3561人へと、2倍以上に<ruby>増え<rt>ふえ</rt></ruby>ています。一方で、中学生の女子だけの<ruby>硬式<rt>こうしき</rt></ruby>チームはまだ少なく、野球を<ruby>続ける<rt>つづける</rt></ruby><ruby>環境<rt>かんきょう</rt></ruby>には<ruby>課題<rt>かだい</rt></ruby>も残ります。<ruby>山本<rt>やまもと</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>夢<rt>ゆめ</rt></ruby>は<ruby>阪神<rt>はんしん</rt></ruby>タイガースWomenの<ruby>選手<rt>せんしゅ</rt></ruby>になることで、3人の<ruby>活躍<rt>かつやく</rt></ruby>は次の世代の<ruby>目標<rt>もくひょう</rt></ruby>にもなります。",
+   "words": [
+    {
+     "t": "実力",
+     "r": "じつりょく",
+     "m": "実際に持っている力や技術"
+    },
+    {
+     "t": "緩急",
+     "r": "かんきゅう",
+     "m": "球の速さに差をつけること"
+    },
+    {
+     "t": "硬式",
+     "r": "こうしき",
+     "m": "硬いボールを使う野球のこと"
+    }
+   ],
+   "date": "2026-12-29T14:05:24+09:00",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/expert/articles/15ad7ab3f979e5ca8fc18857f41554de96aa7ab9",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ueharashinichi/02797109/title-1798518267129.jpeg?exp=10800"
+  },
+  {
+   "corner": "baseball",
+   "title": "広陵高校の先輩プロ12人、子ども150人に野球教室",
+   "titleRuby": "<ruby>広陵高校<rt>こうりょうこうこう</rt></ruby>の<ruby>先輩<rt>せんぱい</rt></ruby>プロ12人、子ども150人に野球教室",
+   "lead": "広島の広陵高校を卒業したプロ野球選手12人が29日、母校のグラウンドで野球教室を開き、地元の約30チームから集まった約150人の子どもを教えました。",
+   "summary": "<ruby>広島<rt>ひろしま</rt></ruby>の<ruby>広陵高校<rt>こうりょうこうこう</rt></ruby>を卒業したプロ野球<ruby>選手<rt>せんしゅ</rt></ruby>12人が29日、<ruby>母校<rt>ぼこう</rt></ruby>のグラウンドで野球教室を開き、地元の約30チームから集まった約150人の子どもを教えました。\n一番<ruby>人気<rt>にんき</rt></ruby>だったのは<ruby>楽天<rt>らくてん</rt></ruby>の<ruby>宗山塁<rt>むねやまるい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>です。<ruby>宗山<rt>むねやま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は11月のアジアの<ruby>大会<rt>たいかい</rt></ruby>で<ruby>打率<rt>だりつ</rt></ruby><ruby>5割<rt>ごわり</rt></ruby>2分6<ruby>厘<rt>りん</rt></ruby>、4<ruby>本塁打<rt>ほんるいだ</rt></ruby>、11<ruby>打点<rt>だてん</rt></ruby>と<ruby>活躍<rt>かつやく</rt></ruby>し、<ruby>最優秀選手<rt>さいゆうしゅうせんしゅ</rt></ruby>に選ばれました。教室では<ruby>小<rt>しょう</rt></ruby>学生の<ruby>投手<rt>とうしゅ</rt></ruby>とプロの打者が1打席だけ<ruby>対決<rt>たいけつ</rt></ruby>し、<ruby>宗山<rt>むねやま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>右翼<rt>うよく</rt></ruby>へ<ruby>大<rt>だい</rt></ruby>きな<ruby>飛球<rt>ひきゅう</rt></ruby>を打って、子どもたちを喜ばせました。参加した<ruby>選手<rt>せんしゅ</rt></ruby>には、<ruby>巨人<rt>きょじん</rt></ruby>の<ruby>小林誠司<rt>こばやしせいじ</rt></ruby><ruby>捕手<rt>ほしゅ</rt></ruby>や<ruby>広島<rt>ひろしま</rt></ruby>の<ruby>太田光<rt>おおたひかる</rt></ruby><ruby>捕手<rt>ほしゅ</rt></ruby>、<ruby>中村奨成<rt>なかむらしょうせい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>などもいて、子どもたちは近くでプロの動きを見ることができました。\nこの教室は、2014年に<ruby>広島<rt>ひろしま</rt></ruby>市で起きた<ruby>豪雨<rt>ごうう</rt></ruby>と<ruby>土砂<rt>どしゃ</rt></ruby>の<ruby>災害<rt>さいがい</rt></ruby>のあと、<ruby>復興<rt>ふっこう</rt></ruby>を<ruby>応援<rt>おうえん</rt></ruby>するために始まり、今年は2年ぶりの<ruby>開催<rt>かいさい</rt></ruby>でした。<ruby>宗山<rt>むねやま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>広陵高校<rt>こうりょうこうこう</rt></ruby>で過ごした3年間がなければ今の野球人生はなかったと話し、また<ruby>母校<rt>ぼこう</rt></ruby>に<ruby>戻りたい<rt>もどりたい</rt></ruby>と語りました。",
+   "words": [
+    {
+     "t": "母校",
+     "r": "ぼこう",
+     "m": "自分が卒業した学校"
+    },
+    {
+     "t": "打率",
+     "r": "だりつ",
+     "m": "打数の中で安打が出た割合"
+    },
+    {
+     "t": "復興",
+     "r": "ふっこう",
+     "m": "災害のあと、町や暮らしを元に戻すこと"
+    }
+   ],
+   "date": "2026-12-29T13:45:00+09:00",
+   "source": "スポーツ報知",
+   "url": "https://hochi.news/articles/20261229-OHT1T51051.html",
+   "image": "https://hochi.news/images/2026/12/29/20261229-OHT1I51169-C.jpg"
+  },
+  {
+   "corner": "general",
+   "title": "先端半導体の不正な輸出、シンガポールで起訴",
+   "titleRuby": "<ruby>先端<rt>せんたん</rt></ruby><ruby>半導体<rt>はんどうたい</rt></ruby>の<ruby>不正<rt>ふせい</rt></ruby>な<ruby>輸出<rt>ゆしゅつ</rt></ruby>、シンガポールで<ruby>起訴<rt>きそ</rt></ruby>",
+   "lead": "アメリカの会社エヌビディアの先端半導体が不正に輸出された問題で、シンガポールの当局は28日、現地の会社メガスピードを起訴しました。",
+   "summary": "アメリカの会社エヌビディアの<ruby>先端<rt>せんたん</rt></ruby><ruby>半導体<rt>はんどうたい</rt></ruby>が<ruby>不正<rt>ふせい</rt></ruby>に<ruby>輸出<rt>ゆしゅつ</rt></ruby>された問題で、シンガポールの<ruby>当局<rt>とうきょく</rt></ruby>は28日、現地の会社メガスピードを<ruby>起訴<rt>きそ</rt></ruby>しました。約260億円分の<ruby>半導体<rt>はんどうたい</rt></ruby>を積んだサーバー576台を、<ruby>違法<rt>いほう</rt></ruby>に<ruby>譲り渡した<rt>ゆずりわたした</rt></ruby><ruby>疑い<rt>うたがい</rt></ruby>があります。\n<ruby>半導体<rt>はんどうたい</rt></ruby>は、コンピューターや<ruby>人工知能<rt>じんこうちのう</rt></ruby>の<ruby>計算<rt>けいさん</rt></ruby>に<ruby>欠かせない<rt>かかせない</rt></ruby>部品です。特に性能の高いものは、<ruby>軍事<rt>ぐんじ</rt></ruby>にも使えるおそれがあるため、国によって<ruby>輸出<rt>ゆしゅつ</rt></ruby>のルールが決められています。アメリカの<ruby>当局<rt>とうきょく</rt></ruby>は、この会社が<ruby>半導体<rt>はんどうたい</rt></ruby>を中国へ<ruby>不正<rt>ふせい</rt></ruby>に<ruby>輸出<rt>ゆしゅつ</rt></ruby>した<ruby>疑い<rt>うたがい</rt></ruby>があると見て調べています。シンガポールでこの問題をめぐって<ruby>起訴<rt>きそ</rt></ruby>された会社は7社目で、<ruby>裁判<rt>さいばん</rt></ruby>の<ruby>審理は<rt>しんりは</rt></ruby>来年2月22日に始まる予定です。\n技術が進むほど、その使い方のルールを国どうしで守ることが大切になります。<ruby>裁判<rt>さいばん</rt></ruby>では、<ruby>輸出<rt>ゆしゅつ</rt></ruby>の<ruby>経路<rt>けいろ</rt></ruby>が明らかになるかどうかが<ruby>焦点<rt>しょうてん</rt></ruby>です。<ruby>半導体<rt>はんどうたい</rt></ruby>をめぐる国の間の<ruby>競争<rt>きょうそう</rt></ruby>は、<ruby>貿易<rt>ぼうえき</rt></ruby>のルールにも<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与えています<rt>あたえています</rt></ruby>。",
+   "words": [
+    {
+     "t": "半導体",
+     "r": "はんどうたい",
+     "m": "電気の流れを調節できる材料で作る部品"
+    },
+    {
+     "t": "起訴",
+     "r": "きそ",
+     "m": "裁判にかけるよう検察が訴えること"
+    },
+    {
+     "t": "輸出",
+     "r": "ゆしゅつ",
+     "m": "物を外国へ売ること"
+    }
+   ],
+   "date": "2026-12-29T13:40:00+09:00",
+   "source": "読売新聞",
+   "url": "https://www.yomiuri.co.jp/world/20261229-GYT1T00110/",
+   "image": "https://www.yomiuri.co.jp/media/2026/12/20261229-GYT1I00196-1.jpg?type=ogp"
+  },
+  {
+   "corner": "general",
+   "title": "釧路港の水揚げ、1950年以降で最も少なく",
+   "titleRuby": "<ruby>釧路港<rt>くしろこう</rt></ruby>の<ruby>水揚げ<rt>みずあげ</rt></ruby>、1950年<ruby>以降<rt>いこう</rt></ruby>で最も少なく",
+   "lead": "北海道の釧路港で今年水揚げされた魚の量は約2万5570トンで、統計が残る1950年以降で最も少なかったことが分かりました。",
+   "summary": "北海道の<ruby>釧路港<rt>くしろこう</rt></ruby>で今年<ruby>水揚げ<rt>みずあげ</rt></ruby>された魚の量は約2万5570トンで、<ruby>統計<rt>とうけい</rt></ruby>が残る1950年<ruby>以降<rt>いこう</rt></ruby>で最も少なかったことが分かりました。初めて3万トンを下回り、全国の<ruby>順位<rt>じゅんい</rt></ruby>も昨年の2位から14位に下がる<ruby>見込み<rt>みこみ</rt></ruby>です。\n大きな<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>主力<rt>しゅりょく</rt></ruby>のマイワシがまったく取れなかったことです。昨年は10万トン以上ありました。サンマも昨年より78パーセント減って435トンでした。魚の<ruby>値段<rt>ねだん</rt></ruby>が上がったため、<ruby>水揚げ<rt>みずあげ</rt></ruby>の金額は約54億円で、量ほどは減りませんでした。<ruby>釧路港<rt>くしろこう</rt></ruby>は1987年に133万トンを<ruby>記録<rt>きろく</rt></ruby>し、13年続けて日本一だった時期もあります。マイワシは数十年の<ruby>周期<rt>しゅうき</rt></ruby>で増えたり減ったりしますが、<ruby>海水温<rt>かいすいおん</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>で<ruby>餌<rt>えさ</rt></ruby>が<ruby>不足<rt>ふそく</rt></ruby>していることも<ruby>影響<rt>えいきょう</rt></ruby>していると見られています。\n市は、サーモンの<ruby>養殖<rt>ようしょく</rt></ruby>など、育てる<ruby>漁業<rt>ぎょぎょう</rt></ruby>にも力を入れたいとしています。海の<ruby>環境<rt>かんきょう</rt></ruby>の変化が、<ruby>漁業<rt>ぎょぎょう</rt></ruby>の形を変えようとしています。",
+   "words": [
+    {
+     "t": "水揚げ",
+     "r": "みずあげ",
+     "m": "取れた魚を港に上げること"
+    },
+    {
+     "t": "統計",
+     "r": "とうけい",
+     "m": "集めた数字を整理したもの"
+    },
+    {
+     "t": "養殖",
+     "r": "ようしょく",
+     "m": "魚や貝を育てて増やすこと"
+    }
+   ],
+   "date": "2026-12-29T13:00:00+09:00",
+   "source": "読売新聞",
+   "url": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00148/",
+   "image": "https://www.yomiuri.co.jp/media/2026/12/20261229-GYT1I00150-1.jpg?type=ogp"
+  },
+  {
+   "corner": "general",
+   "title": "宇宙ステーションで冷却ポンプを交換",
+   "titleRuby": "<ruby>宇宙<rt>うちゅう</rt></ruby>ステーションで<ruby>冷却<rt>れいきゃく</rt></ruby>ポンプを<ruby>交換<rt>こうかん</rt></ruby>",
+   "lead": "国際宇宙ステーションで、アメリカとカナダの宇宙飛行士2人が船外活動を行い、故障した冷却用ポンプを予備のものと入れ替えました。",
+   "summary": "<ruby>国際宇宙ステーション<rt>こくさいうちゅうステーション</rt></ruby>で、アメリカとカナダの<ruby>宇宙<rt>うちゅう</rt></ruby>飛行士2人が船外活動を行い、<ruby>故障<rt>こしょう</rt></ruby>した<ruby>冷却<rt>れいきゃく</rt></ruby>用ポンプを<ruby>予備<rt>よび</rt></ruby>のものと<ruby>入れ替えました<rt>いれかえました</rt></ruby>。作業は6時間9分にわたりました。\n<ruby>宇宙<rt>うちゅう</rt></ruby>ステーションの中では、<ruby>機械<rt>きかい</rt></ruby>や人の体から熱が出ます。その熱は水を<ruby>介して<rt>かいして</rt></ruby>船外のアンモニアに<ruby>渡され<rt>わたされ</rt></ruby>、<ruby>放熱器<rt>ほうねつき</rt></ruby>から<ruby>宇宙<rt>うちゅう</rt></ruby>へ<ruby>放出<rt>ほうしゅつ</rt></ruby>されます。アンモニアを<ruby>循環<rt>じゅんかん</rt></ruby>させるポンプは2<ruby>系統<rt>けいとう</rt></ruby>ありますが、そのうち一つが12月21日に止まってしまいました。もう一つは<ruby>正常に<rt>せいじょうに</rt></ruby>動いていますが、<ruby>予備<rt>よび</rt></ruby>の仕組みを保つため<ruby>交換<rt>こうかん</rt></ruby>が行われました。前回は<ruby>配管<rt>はいかん</rt></ruby>4本のうち2本しか<ruby>外せません<rt>はずせません</rt></ruby>でしたが、今回は<ruby>手順<rt>てじゅん</rt></ruby>を<ruby>工夫<rt>くふう</rt></ruby>して残りも外し、ポンプの<ruby>交換<rt>こうかん</rt></ruby>まで進みました。\n<ruby>配管<rt>はいかん</rt></ruby>の<ruby>接続<rt>せつぞく</rt></ruby>は次の船外活動で行われる予定です。<ruby>宇宙<rt>うちゅう</rt></ruby>では、<ruby>故障<rt>こしょう</rt></ruby>に備えて<ruby>二重<rt>にじゅう</rt></ruby>の仕組みを用意することが、安全を守る基本になっています。船外活動は、ステーションの建設や<ruby>修理<rt>しゅうり</rt></ruby>のために<ruby>通算<rt>つうさん</rt></ruby>288回目でした。",
+   "words": [
+    {
+     "t": "冷却",
+     "r": "れいきゃく",
+     "m": "冷やすこと"
+    },
+    {
+     "t": "循環",
+     "r": "じゅんかん",
+     "m": "ぐるぐると回り続けること"
+    },
+    {
+     "t": "配管",
+     "r": "はいかん",
+     "m": "液体や気体を通す管"
+    }
+   ],
+   "date": "2026-12-29T11:17:53+09:00",
+   "source": "sorae",
+   "url": "https://news.yahoo.co.jp/articles/85f27ac1635db33c22c689a57395e28353f447c2",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00010000-sorae_jp-000-1-view.jpg?exp=10800"
+  },
+  {
+   "corner": "general",
+   "title": "国連の安保理、キューバをめぐり緊急会合へ",
+   "titleRuby": "国連の<ruby>安保理<rt>あんぽり</rt></ruby>、キューバをめぐり<ruby>緊急<rt>きんきゅう</rt></ruby>会合へ",
+   "lead": "アメリカがキューバの軍事施設を攻撃したことを受け、国連の安全保障理事会は日本時間の30日午前0時から緊急の会合を開くことになりました。",
+   "summary": "アメリカがキューバの<ruby>軍事施設<rt>ぐんじしせつ</rt></ruby>を<ruby>攻撃<rt>こうげき</rt></ruby>したことを受け、国連の<ruby>安全保障理事会<rt>あんぜんほしょうりじかい</rt></ruby>は日本時間の30日午前0時から<ruby>緊急<rt>きんきゅう</rt></ruby>の会合を開くことになりました。会合を求めたのは、ロシアと中国、それにキューバです。\n<ruby>安全保障理事会<rt>あんぜんほしょうりじかい</rt></ruby>は、世界の平和と安全を守る役目を持つ国連の機関で、15の国が参加します。ロシアと中国はアメリカの<ruby>攻撃<rt>こうげき</rt></ruby>を国際法に反すると<ruby>批判<rt>ひはん</rt></ruby>し、キューバも国連が平和を守る責任を果たすべきだと求めました。一方、アメリカは自国への<ruby>脅威<rt>きょうい</rt></ruby>を<ruby>取り除く<rt>とりのぞく</rt></ruby>ためだったと説明しています。日本の<ruby>茂木<rt>もてき</rt></ruby>外務大臣は、<ruby>双方<rt>そうほう</rt></ruby>がこれ以上<ruby>対立<rt>たいりつ</rt></ruby>を強めず、外交で早く<ruby>緊張<rt>きんちょう</rt></ruby>を和らげることが大切だと述べました。キューバにいる日本人約40人の安全も<ruby>確認<rt>かくにん</rt></ruby>されています。\n会合では各国が考えを述べ、対応を話し合います。アメリカは理事会で<ruby>拒否権<rt>きょひけん</rt></ruby>を持つ<ruby>常任理事国<rt>じょうにんりじこく</rt></ruby>なので、<ruby>決議<rt>けつぎ</rt></ruby>がまとまるかどうかは分かりません。それでも、<ruby>武力<rt>ぶりょく</rt></ruby>の使用に国際法のルールがあることを、世界が<ruby>確かめ合う<rt>たしかめあう</rt></ruby>場になります。",
+   "words": [
+    {
+     "t": "安全保障理事会",
+     "r": "あんぜんほしょうりじかい",
+     "m": "世界の平和と安全を守る役目を持つ国連の機関"
+    },
+    {
+     "t": "国際法",
+     "r": "こくさいほう",
+     "m": "国と国との関係を決めるルール"
+    },
+    {
+     "t": "拒否権",
+     "r": "きょひけん",
+     "m": "決議を止めることができる強い権限"
+    }
+   ],
+   "date": "2026-12-29T10:41:00+09:00",
+   "source": "産経新聞",
+   "url": "https://www.sankei.com/article/20261229-4NLJJHDR5ZMGHI4MLDNZSMTQGY/",
+   "image": "https://www.sankei.com/resizer/v2/JHLGEBG46RKVRMM2CLVNQTTNBE.jpg?auth=1c59c67e64ca6dd7cada738857f123814887d2adf86dee56b5a0dfc93be5fec3&quality=50&smart=true&width=1200&height=675"
+  },
+  {
+   "corner": "general",
+   "title": "コウイカの目玉模様、1匹ごとに性格があった",
+   "titleRuby": "コウイカの<ruby>目玉模様<rt>めだまもよう</rt></ruby>、1<ruby>匹<rt>ひき</rt></ruby>ごとに<ruby>性格<rt>せいかく</rt></ruby>があった",
+   "lead": "コウイカが敵を驚かせるために出す黒い目玉模様には、1匹ごとに決まった出し方の違いがあることが分かりました。",
+   "summary": "コウイカが<ruby>敵<rt>てき</rt></ruby>を<ruby>驚かせる<rt>おどろかせる</rt></ruby>ために出す黒い<ruby>目玉模様<rt>めだまもよう</rt></ruby>には、1<ruby>匹<rt>ひき</rt></ruby>ごとに決まった出し方の<ruby>違い<rt>ちがい</rt></ruby>があることが分かりました。イタリアのピサ大学などの<ruby>研究<rt>けんきゅう</rt></ruby>チームが発表しました。\nチームは<ruby>野生<rt>やせい</rt></ruby>のコウイカ36<ruby>匹<rt>ひき</rt></ruby>を<ruby>水槽<rt>すいそう</rt></ruby>に入れ、<ruby>天敵<rt>てんてき</rt></ruby>のスズキが近づく場面をくり返し<ruby>観察<rt>かんさつ</rt></ruby>しました。すると、スズキがまだ160センチメートル以上<ruby>離れて<rt>はなれて</rt></ruby>いるうちに<ruby>模様<rt>もよう</rt></ruby>を出す<ruby>個体<rt>こたい</rt></ruby>もいれば、数センチメートルまで近づいてから出す<ruby>個体<rt>こたい</rt></ruby>もいました。遠くで出す<ruby>個体<rt>こたい</rt></ruby>はくり返し遠くで出し、近くまで引きつける<ruby>個体<rt>こたい</rt></ruby>はくり返し近くで出す<ruby>傾向<rt>けいこう</rt></ruby>がありました。こうした、同じ<ruby>個体<rt>こたい</rt></ruby>にくり返し表れる<ruby>違い<rt>ちがい</rt></ruby>を、動物の<ruby>研究<rt>けんきゅう</rt></ruby>では<ruby>性格<rt>せいかく</rt></ruby>と<ruby>呼びます<rt>よびます</rt></ruby>。ただし、<ruby>模様<rt>もよう</rt></ruby>の出し方は、<ruby>獲物<rt>えもの</rt></ruby>を<ruby>捕る<rt>とる</rt></ruby>速さや動きの多さとは関係が見られませんでした。\n守り方が1<ruby>匹<rt>ひき</rt></ruby>ごとに<ruby>違う<rt>ちがう</rt></ruby>ことは、<ruby>集団<rt>しゅうだん</rt></ruby>にとって得になる可能性があります。自然の海でも同じ<ruby>違い<rt>ちがい</rt></ruby>が見られるかどうかは、これから確かめる<ruby>課題です<rt>かだいです</rt></ruby>。",
+   "words": [
+    {
+     "t": "個体",
+     "r": "こたい",
+     "m": "一つの生きもの"
+    },
+    {
+     "t": "天敵",
+     "r": "てんてき",
+     "m": "その生きものを食べる相手"
+    },
+    {
+     "t": "傾向",
+     "r": "けいこう",
+     "m": "物事が進む方向や性質"
+    }
+   ],
+   "date": "2026-12-29T07:30:00+09:00",
+   "source": "ナゾロジー",
+   "url": "https://nazology.kusuguru.co.jp/archives/219154",
+   "image": "https://nazology.kusuguru.co.jp/wp-content/uploads/2026/12/nz-2026-12-15-c32-fig-thumb-4fbc3471.jpg"
+  },
+  {
+   "corner": "baseball",
+   "title": "カブスへ行く伊藤大海投手、沖縄で練習できるかも",
+   "titleRuby": "カブスへ行く<ruby>伊藤大海<rt>いとうひろみ</rt></ruby><ruby>投手<rt>とうしゅ</rt></ruby>、<ruby>沖縄<rt>おきなわ</rt></ruby>で<ruby>練習<rt>れんしゅう</rt></ruby>できるかも",
+   "lead": "日本ハムからアメリカのカブスへ移籍することが決まった伊藤大海投手が、2月に沖縄の名護で行われる日本ハムの春季キャンプの施設を、条件付きで使えるかもしれません。",
+   "summary": "日本ハムからアメリカのカブスへ<ruby>移籍<rt>いせき</rt></ruby>することが決まった<ruby>伊藤大海<rt>いとうひろみ</rt></ruby><ruby>投手<rt>とうしゅ</rt></ruby>が、2月に<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>名護<rt>なご</rt></ruby>で行われる日本ハムの<ruby>春季<rt>しゅんき</rt></ruby>キャンプの<ruby>施設<rt>しせつ</rt></ruby>を、<ruby>条件<rt>じょうけん</rt></ruby>付きで使えるかもしれません。\nアメリカのメジャーリーグは今、ロックアウトという状態で、<ruby>選手<rt>せんしゅ</rt></ruby>はアメリカの<ruby>球団<rt>きゅうだん</rt></ruby>の<ruby>施設<rt>しせつ</rt></ruby>を使えません。そのため<ruby>伊藤<rt>いとう</rt></ruby><ruby>投手<rt>とうしゅ</rt></ruby>は、<ruby>北海道<rt>ほっかいどう</rt></ruby>で<ruby>自主トレ<rt>じしゅトレ</rt></ruby>を続けながら、<ruby>沖縄<rt>おきなわ</rt></ruby>へ行くことも考えています。日本ハムは、けがをしても<ruby>球団<rt>きゅうだん</rt></ruby>が<ruby>補償<rt>ほしょう</rt></ruby>できないことを<ruby>伊藤<rt>いとう</rt></ruby><ruby>投手<rt>とうしゅ</rt></ruby>が<ruby>理解<rt>りかい</rt></ruby>するなら、<ruby>施設<rt>しせつ</rt></ruby>の一部を使うことを<ruby>認める<rt>みとめる</rt></ruby><ruby>方針<rt>ほうしん</rt></ruby>です。\n<ruby>伊藤<rt>いとう</rt></ruby><ruby>投手<rt>とうしゅ</rt></ruby>は、最後にきちんとあいさつしたい人たちもいると話しています。2018年には、<ruby>大谷翔平<rt>おおたにしょうへい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>もエンゼルスへ行く前に日本ハムの<ruby>鎌ケ谷<rt>かまがや</rt></ruby>の<ruby>施設<rt>しせつ</rt></ruby>で<ruby>練習<rt>れんしゅう</rt></ruby>して<ruby>渡米<rt>とべい</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>をしました。<ruby>伊藤<rt>いとう</rt></ruby><ruby>投手<rt>とうしゅ</rt></ruby>にとっても、<ruby>沖縄<rt>おきなわ</rt></ruby>での<ruby>練習<rt>れんしゅう</rt></ruby>が新しいチームへの<ruby>大<rt>だい</rt></ruby>切な一歩になりそうです。<ruby>慣れた<rt>なれた</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>で体を作り、<ruby>応援<rt>おうえん</rt></ruby>してくれた人たちにあいさつしてから出発できれば、<ruby>安心<rt>あんしん</rt></ruby>して新しい<ruby>挑戦<rt>ちょうせん</rt></ruby>に向かえます。",
+   "words": [
+    {
+     "t": "移籍",
+     "r": "いせき",
+     "m": "所属するチームを移ること"
+    },
+    {
+     "t": "春季キャンプ",
+     "r": "しゅんきキャンプ",
+     "m": "シーズンが始まる前に行う合宿練習"
+    },
+    {
+     "t": "ロックアウト",
+     "r": "ロックアウト",
+     "m": "球団側が選手との仕事を止めている状態"
+    }
+   ],
+   "date": "2026-12-29T05:00:00+09:00",
+   "source": "日刊スポーツ",
+   "url": "https://www.nikkansports.com/baseball/news/202612280001006.html",
+   "image": "https://www.nikkansports.com/baseball/news/img/202612280001006-w500_0.jpg"
+  },
+  {
+   "corner": "world",
+   "title": "A New Scorpion Found High in the Andes",
+   "lead": "Scientists have found a new kind of scorpion high in the Andes Mountains of Chile.",
+   "summary": "Scientists have found a new kind of scorpion high in the Andes Mountains of Chile. It is small and yellow, and it lives on rocky volcanic slopes about 4,000 meters above the sea. Until now, it had no scientific name. The team has named it Brachistosternus ascotan.\nThe researchers searched at night with ultraviolet lamps in April 2026. They worked near the Ascotan Salt Flat, along the upper Loa River. The scorpions were found in only two places. Adults are only about 3 to 4 centimeters long. The team compared their bodies carefully with close relatives to show that they are a new species.\nHigh mountains can work like islands in the sky. Deep valleys and salt flats keep animals apart, so new species can develop in one small area. This discovery shows that many living things in the high Andes are still unknown. Scientists say more surveys are needed to map and protect this special mountain life.",
+   "words": [
+    {
+     "t": "ultraviolet",
+     "r": "",
+     "m": "a kind of light that people cannot see"
+    },
+    {
+     "t": "volcanic",
+     "r": "",
+     "m": "made by a volcano"
+    },
+    {
+     "t": "species",
+     "r": "",
+     "m": "a kind of living thing"
+    }
+   ],
+   "date": "2026-12-29T01:11:00+00:00",
+   "source": "Earth.com",
+   "url": "https://www.earth.com/animals/scientists-searching-the-high-andes-at-night-with-ultraviolet-lamps-found-a-new-scorpion-species/",
+   "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26192929/5731-scorpions-uv.jpg",
+   "titleRuby": "A New Scorpion Found High in the Andes"
+  },
+  {
+   "corner": "world",
+   "title": "NASA's Giant Rocket Slowly Rolls to the Launch Pad",
+   "lead": "NASA's giant Artemis III rocket has rolled slowly to Launch Pad 39B in Florida.",
+   "summary": "NASA's giant Artemis III rocket has rolled slowly to Launch Pad 39B in Florida. The trip began early on Monday, December 28. A huge crawler carried the rocket about 6.5 kilometers from its assembly building. The journey took about 10 hours, at a top speed of only 1.3 kilometers per hour.\nThis is a shorter form of the rocket, with its main stage and two side boosters. It does not yet carry the Orion spacecraft. The main stage is about 65 meters tall. At the pad, engineers will connect it to ground systems and prepare for a tanking test. In that test, they will practice filling the rocket with very cold fuel and check new connectors.\nArtemis III is planned for 2027. Four astronauts will fly in Orion around Earth and practice meeting new Moon landing spacecraft. The slow trip to the pad is an important step. Careful fuel tests now can help make the crewed flight safer later.",
+   "words": [
+    {
+     "t": "crawler",
+     "r": "",
+     "m": "a very large, slow vehicle that carries rockets"
+    },
+    {
+     "t": "booster",
+     "r": "",
+     "m": "a rocket part that gives extra power"
+    },
+    {
+     "t": "tanking test",
+     "r": "",
+     "m": "a practice test for filling a rocket with fuel"
+    }
+   ],
+   "date": "2026-12-28T17:54:45-05:00",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png",
+   "titleRuby": "NASA's Giant Rocket Slowly Rolls to the Launch Pad"
+  },
+  {
+   "corner": "general",
+   "title": "火星の月へ向かう探査機、光で距離を測る装置を確認",
+   "titleRuby": "火星の月へ向かう<ruby>探査機<rt>たんさき</rt></ruby>、光で<ruby>距離<rt>きょり</rt></ruby>を測る<ruby>装置<rt>そうち</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>",
+   "lead": "日本の探査機「MMX」に積まれたレーザー高度計が、宇宙空間で正常に動くことが確認されました。",
+   "summary": "日本の<ruby>探査機<rt>たんさき</rt></ruby>「MMX」に積まれたレーザー<ruby>高度計<rt>こうどけい</rt></ruby>が、<ruby>宇宙<rt>うちゅう</rt></ruby>空間で<ruby>正常に<rt>せいじょうに</rt></ruby>動くことが<ruby>確認<rt>かくにん</rt></ruby>されました。12月21日に<ruby>機能<rt>きのう</rt></ruby>の<ruby>点検<rt>てんけん</rt></ruby>が行われ、25日に発表されました。\nMMXは10月20日にH3ロケットで打ち上げられ、火星の<ruby>衛星<rt>えいせい</rt></ruby>フォボスとダイモスを調べます。フォボスでは表面の<ruby>試料<rt>しりょう</rt></ruby>を<ruby>採取<rt>さいしゅ</rt></ruby>して地球へ持ち帰る計画です。レーザー<ruby>高度計<rt>こうどけい</rt></ruby>は、光を<ruby>発射<rt>はっしゃ</rt></ruby>して<ruby>戻ってくる<rt>もどってくる</rt></ruby>までの時間を<ruby>正確<rt>せいかく</rt></ruby>に測り、<ruby>距離<rt>きょり</rt></ruby>を求める<ruby>装置<rt>そうち</rt></ruby>です。フォボスの表面はとても暗く、<ruby>戻る<rt>もどる</rt></ruby>光が弱いため、<ruby>受光部<rt>じゅこうぶ</rt></ruby>には300ボルトを<ruby>超える<rt>こえる</rt></ruby>高い<ruby>電圧<rt>でんあつ</rt></ruby>をかけます。そのため、<ruby>探査機<rt>たんさき</rt></ruby>の中に残ったガスが<ruby>抜ける<rt>ぬける</rt></ruby>のを待ってから<ruby>点検<rt>てんけん</rt></ruby>が行われました。<ruby>距離<rt>きょり</rt></ruby>のデータは、<ruby>岩石<rt>がんせき</rt></ruby>やクレーターなどの<ruby>地形<rt>ちけい</rt></ruby>を明らかにし、<ruby>着陸<rt>ちゃくりく</rt></ruby>する場所を選ぶのに役立ちます。\nフォボスがどのようにできたかを知ることは、火星や<ruby>太陽系<rt>たいようけい</rt></ruby>の<ruby>成り立ち<rt>なりたち</rt></ruby>を<ruby>解く<rt>とく</rt></ruby>手がかりになります。次は実際にフォボスへ光を向けて測ることが<ruby>目標<rt>もくひょう</rt></ruby>です。",
+   "words": [
+    {
+     "t": "衛星",
+     "r": "えいせい",
+     "m": "惑星の周りを回る天体"
+    },
+    {
+     "t": "試料",
+     "r": "しりょう",
+     "m": "調べるために集めたもの"
+    },
+    {
+     "t": "クレーター",
+     "r": "くれーたー",
+     "m": "天体の表面にある丸いくぼみ"
+    }
+   ],
+   "date": "2026-12-28T17:43:15+09:00",
+   "source": "sorae",
+   "url": "https://sorae.info/space/20261228-mmx-lidar.html",
+   "image": ""
+  },
+  {
+   "corner": "general",
+   "title": "コメの値段、1年で約4割下がる",
+   "titleRuby": "コメの<ruby>値段<rt>ねだん</rt></ruby>、1年で約4<ruby>割<rt>わり</rt></ruby>下がる",
+   "lead": "スーパーで売られるコメの値段が、2026年の1年間で約4割下がったことが分かりました。",
+   "summary": "スーパーで売られるコメの<ruby>値段<rt>ねだん</rt></ruby>が、2026年の1年間で約4<ruby>割<rt>わり</rt></ruby>下がったことが分かりました。全国約1000<ruby>店舗<rt>てんぽ</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>で、5キロ当たりの価格は<ruby>年初<rt>ねんしょ</rt></ruby>の4416円から、12月には2727円になりました。\n2024年の夏ごろからコメ<ruby>不足<rt>ふそく</rt></ruby>が話題になり、<ruby>値段<rt>ねだん</rt></ruby>は大きく上がりました。しかし、その後はコメが<ruby>余る<rt>あまる</rt></ruby>ようになり、<ruby>値下がり<rt>ねさがり</rt></ruby>が続きました。11月30日から12月6日の週には2704円と、今年最も安くなりました。比べられる2022年<ruby>以降<rt>いこう</rt></ruby>で、最も大きな年間の<ruby>値下がり<rt>ねさがり</rt></ruby>です。<ruby>専門家は<rt>せんもんかは</rt></ruby>、来年も5キロで2500円から3000円の間を動くのではないかと見ています。<ruby>値段<rt>ねだん</rt></ruby>が下がることは買い物をする<ruby>家庭<rt>かてい</rt></ruby>には助けになりますが、<ruby>肥料<rt>ひりょう</rt></ruby>や<ruby>機械<rt>きかい</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が上がっている農家にとっては<ruby>厳しい<rt>きびしい</rt></ruby>面もあります。\n物の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>欲しい<rt>ほしい</rt></ruby>人の多さと、売られる量のバランスで決まります。コメの<ruby>値動き<rt>ねうごき</rt></ruby>は、その仕組みをよく表しています。",
+   "words": [
+    {
+     "t": "平均",
+     "r": "へいきん",
+     "m": "全体をならした値"
+    },
+    {
+     "t": "専門家",
+     "r": "せんもんか",
+     "m": "ある分野を深く研究している人"
+    },
+    {
+     "t": "肥料",
+     "r": "ひりょう",
+     "m": "作物の育ちを助けるために土にまくもの"
+    }
+   ],
+   "date": "2026-12-28T17:41:00+09:00",
+   "source": "共同通信",
+   "url": "https://news.yahoo.co.jp/articles/5811d647f75c73683976590734056eb8d5d7ea98",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000141-kyodonews-000-3-view.jpg?exp=10800"
+  },
+  {
+   "corner": "general",
+   "title": "自民党の総裁選、18歳から投票できるように",
+   "titleRuby": "<ruby>自民党<rt>じみんとう</rt></ruby>の<ruby>総裁選<rt>そうさいせん</rt></ruby>、18<ruby>歳<rt>さい</rt></ruby>から<ruby>投票<rt>とうひょう</rt></ruby>できるように",
+   "lead": "自由民主党は、党の代表である総裁を選ぶ選挙で、投票できる年齢を今の原則20歳以上から18歳以上に下げる方針を固めました。",
+   "summary": "<ruby>自由民主党<rt>じゆうみんしゅとう</rt></ruby>は、<ruby>党の代表<rt>とうのだいひょう</rt></ruby>である<ruby>総裁<rt>そうさい</rt></ruby>を選ぶ選挙で、<ruby>投票<rt>とうひょう</rt></ruby>できる<ruby>年齢<rt>ねんれい</rt></ruby>を今の<ruby>原則<rt>げんそく</rt></ruby>20<ruby>歳<rt>さい</rt></ruby>以上から18<ruby>歳<rt>さい</rt></ruby>以上に下げる<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>固めました<rt>かためました</rt></ruby>。来年の<ruby>総裁選<rt>そうさいせん</rt></ruby>に間に合わせる考えです。\n国の選挙では、10年前に<ruby>投票<rt>とうひょう</rt></ruby>できる<ruby>年齢<rt>ねんれい</rt></ruby>が18<ruby>歳<rt>さい</rt></ruby>に下がりました。<ruby>総裁<rt>そうさい</rt></ruby>は<ruby>内閣総理大臣<rt>ないかくそうりだいじん</rt></ruby>になることが多いため、<ruby>総裁選<rt>そうさいせん</rt></ruby>は日本の政治を大きく<ruby>左右<rt>さゆう</rt></ruby>します。ただ、今の<ruby>規則<rt>きそく</rt></ruby>では<ruby>党員<rt>とういん</rt></ruby>になって2年分の<ruby>党費<rt>とうひ</rt></ruby>を<ruby>払わない<rt>はらわない</rt></ruby>と<ruby>投票<rt>とうひょう</rt></ruby>できないので、18<ruby>歳<rt>さい</rt></ruby>で<ruby>入党<rt>にゅうとう</rt></ruby>しても<ruby>投票<rt>とうひょう</rt></ruby>は20<ruby>歳<rt>さい</rt></ruby>からになってしまいます。そこで、20<ruby>歳<rt>さい</rt></ruby>未満は1年分の<ruby>党費<rt>とうひ</rt></ruby>で<ruby>投票<rt>とうひょう</rt></ruby>できるように<ruby>規則<rt>きそく</rt></ruby>を変えることが求められています。18<ruby>歳<rt>さい</rt></ruby>と19<ruby>歳<rt>さい</rt></ruby>の<ruby>党員<rt>とういん</rt></ruby>は今、約2000人います。\n<ruby>若い<rt>わかい</rt></ruby>世代の声を<ruby>政策<rt>せいさく</rt></ruby>に取り入れるねらいがあります。来年2月の<ruby>党大会<rt>とうたいかい</rt></ruby>までに、<ruby>規則<rt>きそく</rt></ruby>の<ruby>改正<rt>かいせい</rt></ruby>が進められる見通しです。<ruby>青年局<rt>せいねんきょく</rt></ruby>の<ruby>担当者<rt>たんとうしゃ</rt></ruby>は、<ruby>若者<rt>わかもの</rt></ruby>の考えを取り<ruby>込<rt>こ</rt></ruby>むことが目的だと説明しています。",
+   "words": [
+    {
+     "t": "総裁選",
+     "r": "そうさいせん",
+     "m": "政党の代表を選ぶ選挙"
+    },
+    {
+     "t": "党員",
+     "r": "とういん",
+     "m": "政党に入っている人"
+    },
+    {
+     "t": "党費",
+     "r": "とうひ",
+     "m": "党員が政党に払うお金"
+    }
+   ],
+   "date": "2026-12-28T13:30:00+09:00",
+   "source": "読売新聞",
+   "url": "https://www.yomiuri.co.jp/politics/20261228-GYT1T00065/",
+   "image": "https://www.yomiuri.co.jp/media/2026/12/20261228-GYT1I00069-1.jpg?type=ogp"
+  },
+  {
+   "corner": "world",
+   "title": "This Bug Flings Sticky Drops With a Tiny Catapult",
+   "lead": "A spotted lanternfly has a surprising way to throw away sticky liquid waste.",
+   "summary": "A spotted lanternfly has a surprising way to throw away sticky liquid waste. The insect drinks sweet sap from plants. Then it makes a sugary liquid called honeydew. For such a small bug, drops do not simply fall. They stick to its body, so it must flick them away.\nScientists used high-speed cameras and special scans to watch. Young lanternflies squeeze a drop away with a part that works like a door hinge. Adults grow a longer part with a springy base. The growing drop pushes it back. Then it snaps forward and launches the drop like a catapult. It can move about 1,000 times faster than a cheetah speeds up.\nSpotted lanternflies came from Asia and now harm plants in the United States. Learning how they live may help scientists control them. The flicking may also make tiny vibrations. Researchers now want to learn if the bugs use those vibrations to communicate.",
+   "words": [
+    {
+     "t": "sap",
+     "r": "",
+     "m": "the liquid inside a plant"
+    },
+    {
+     "t": "honeydew",
+     "r": "",
+     "m": "a sweet, sticky liquid made by some insects"
+    },
+    {
+     "t": "catapult",
+     "r": "",
+     "m": "a tool that throws something by springing forward"
+    }
+   ],
+   "date": "2026-12-28T11:00:00+00:00",
+   "source": "ScienceAlert",
+   "url": "https://www.sciencealert.com/this-bug-uses-an-anal-catapult-to-flick-its-pee-away-in-an-incredible-feat-of-biology",
+   "image": "https://www.sciencealert.com/images/2026/12/Spotted_lanternfly_displaying_underwing.jpg",
+   "titleRuby": "This Bug Flings Sticky Drops With a Tiny Catapult"
+  },
+  {
+   "corner": "world",
+   "title": "Lake Trout Look for Water at Two Degrees Under the Ice",
+   "lead": "Under winter ice, lake trout in Canada look for water that is about 2 degrees Celsius.",
+   "summary": "Under winter ice, lake trout in Canada look for water that is about 2 degrees Celsius. Scientists studied tagged fish in 11 frozen lakes. In some lakes, that water was just under the ice. In one large, shallow lake, the fish stayed 17 to 26 meters deep. The depth changed, but the temperature stayed almost the same.\nIn winter, the coldest water in a lake floats near the top. Slightly warmer water lies below it. The shape of each lake and the wind decide where the 2-degree layer is. Small, sheltered lakes keep warmer water below. Wide lakes are mixed by wind and become colder. Electronic tags showed where each fish swam every few minutes.\nThis helps scientists predict where lake trout spend winter. It may also show how they will respond if ice cover changes as the climate warms. Cool water may save energy when fish eat less, but water that is too cold can stress them.",
+   "words": [
+    {
+     "t": "sheltered",
+     "r": "",
+     "m": "protected from wind"
+    },
+    {
+     "t": "tagged",
+     "r": "",
+     "m": "given a small device so scientists can follow it"
+    },
+    {
+     "t": "predict",
+     "r": "",
+     "m": "to say what will probably happen"
+    }
+   ],
+   "date": "2026-12-27T11:47:00+00:00",
+   "source": "Earth.com",
+   "url": "https://www.earth.com/animals/lake-trout-under-winter-ice-tend-to-stay-near-36f-water-whether-its-shallow-or-deep/",
+   "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26192710/5357-lake-trout.jpg",
+   "titleRuby": "Lake Trout Look for Water at Two Degrees Under the Ice"
+  },
+  {
+   "corner": "world",
+   "title": "A Snow-White Baby Monkey Needs a Name in Ireland",
+   "lead": "A baby black-and-white colobus monkey has been born at Fota Wildlife Park in Ireland.",
+   "summary": "A baby black-and-white colobus monkey has been born at Fota Wildlife Park in Ireland. The baby was born on November 20 to mother Freya and father Juggs. For now, it has a snowy white coat and a pink face. The park has asked the public to suggest a name.\nAdult colobus monkeys are black and white, with long white fringes of fur. The baby's coat will slowly change color over the coming months. Other monkeys in the group have taken turns holding and caring for the baby. Scientists call this shared care alloparenting. Freya came from a zoo in France, and Juggs came from Belfast Zoo.\nThe name should have a meaningful link to colobus monkeys, their African forest home, or their life in trees. One person who suggests a name can win a year-long park pass. Visitors can see the baby during the holidays and watch its white coat begin to change.",
+   "words": [
+    {
+     "t": "coat",
+     "r": "",
+     "m": "an animal's fur"
+    },
+    {
+     "t": "fringes",
+     "r": "",
+     "m": "long edges of fur or hair"
+    },
+    {
+     "t": "alloparenting",
+     "r": "",
+     "m": "care for a baby by group members who are not its parents"
+    }
+   ],
+   "date": "2026-12-27T07:44:38+00:00",
+   "source": "Fota Wildlife Park",
+   "url": "https://www.fotawildlife.ie/blogs/news/baby-colobus-monkey-welcomed-at-fota-wildlife-park",
+   "image": "http://www.fotawildlife.ie/cdn/shop/articles/Web_colobus_2.jpg?v=1798358350&width=2048",
+   "titleRuby": "A Snow-White Baby Monkey Needs a Name in Ireland"
+  },
+  {
+   "corner": "insect",
+   "title": "セミの羽の小さな柱が細菌を減らす",
+   "titleRuby": "セミの<ruby>羽<rt>はね</rt></ruby>の小さな<ruby>柱<rt>はしら</rt></ruby>が<ruby>細菌<rt>さいきん</rt></ruby>を減らす",
+   "lead": "東京慈恵会医科大学と関西大学のチームは、セミの羽の表面にある、とても小さな柱の形をまねて調べました。",
+   "summary": "東京<ruby>慈恵<rt>じけい</rt></ruby>会医科大学と関西大学のチームは、セミの<ruby>羽<rt>はね</rt></ruby>の<ruby>表面<rt>ひょうめん</rt></ruby>にある、とても小さな<ruby>柱<rt>はしら</rt></ruby>の形をまねて調べました。<ruby>樹脂<rt>じゅし</rt></ruby>の<ruby>表面<rt>ひょうめん</rt></ruby>に<ruby>直径<rt>ちょっけい</rt></ruby>約100ナノメートルの<ruby>柱<rt>はしら</rt></ruby>をたくさん作ると、<ruby>大腸菌<rt>だいちょうきん</rt></ruby>はほとんど生き残れませんでした。高さ100ナノメートルの<ruby>柱<rt>はしら</rt></ruby>では、生き残った<ruby>割合<rt>わりあい</rt></ruby>は約6.4パーセントでした。\n一方で、人の<ruby>血管<rt>けっかん</rt></ruby>の内側にある<ruby>細胞<rt>さいぼう</rt></ruby>も、この<ruby>表面<rt>ひょうめん</rt></ruby>では増えにくくなりました。<ruby>細胞<rt>さいぼう</rt></ruby>の形にも変化が見られたため、<ruby>細菌<rt>さいきん</rt></ruby>だけに効くわけではないことが分かりました。薬を使わず形だけで<ruby>細菌<rt>さいきん</rt></ruby>を減らす技術は、<ruby>医療<rt>いりょう</rt></ruby><ruby>機器<rt>きき</rt></ruby>の<ruby>感染<rt>かんせん</rt></ruby>を防ぐ方法として注目されています。\nセミの<ruby>羽<rt>はね</rt></ruby>の工夫を人の道具に生かすには、<ruby>細菌<rt>さいきん</rt></ruby>を減らしながら人の<ruby>細胞<rt>さいぼう</rt></ruby>には悪い<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えない形を<ruby>探<rt>さが</rt></ruby>す必要があります。<ruby>柱<rt>はしら</rt></ruby>の高さや<ruby>並<rt>なら</rt></ruby>び方を変える研究が進めば、<ruby>宇宙<rt>うちゅう</rt></ruby>のような薬の少ない場所でも役立つ<ruby>材料<rt>ざいりょう</rt></ruby>につながるかもしれません。",
+   "words": [
+    {
+     "t": "細菌",
+     "r": "さいきん",
+     "m": "目に見えないほど小さい生き物。病気の原因になるものもある。"
+    },
+    {
+     "t": "細胞",
+     "r": "さいぼう",
+     "m": "生き物の体を作る、とても小さい単位。"
+    },
+    {
+     "t": "血管",
+     "r": "けっかん",
+     "m": "血液が流れる管。全身に栄養や酸素を運ぶ。"
+    }
+   ],
+   "date": "2026-12-21T14:12:15+09:00",
+   "source": "沖縄タイムス",
+   "url": "https://www.okinawatimes.co.jp/articles/-/1993437",
+   "image": "https://digitalpr.jp/release/media/2670/151432/202612211406006b28b3b888ced.jpg"
+  },
+  {
+   "corner": "insect",
+   "title": "ミツバチに足りない栄養を酵母で作る",
+   "titleRuby": "ミツバチに足りない<ruby>栄養<rt>えいよう</rt></ruby>を<ruby>酵母<rt>こうぼ</rt></ruby>で作る",
+   "lead": "イギリスのオックスフォード大学などの研究チームは、ミツバチに必要な栄養を酵母に作らせることに成功しました。",
+   "summary": "イギリスのオックスフォード大学などの研究チームは、ミツバチに必要な<ruby>栄養<rt>えいよう</rt></ruby>を<ruby>酵母<rt>こうぼ</rt></ruby>に作らせることに成功しました。ミツバチは体の<ruby>膜<rt>まく</rt></ruby>や成長に必要なステロールという成分を、自分では作れません。ふだんは花の<ruby>花粉<rt>かふん</rt></ruby>から取りますが、人工のえさには必要な組み合わせが足りていませんでした。\nチームは<ruby>酵母<rt>こうぼ</rt></ruby>の<ruby>遺伝子<rt>いでんし</rt></ruby>を変え、6種類のステロールをちょうどよい<ruby>割合<rt>わりあい</rt></ruby>で作らせて、えさに混ぜました。外の<ruby>花粉<rt>かふん</rt></ruby>を取れない<ruby>温室<rt>おんしつ</rt></ruby>で3か月育てると、<ruby>幼虫<rt>ようちゅう</rt></ruby>が<ruby>蛹<rt>さなぎ</rt></ruby>まで育つ数は、ふつうのえさの<ruby>巣箱<rt>すばこ</rt></ruby>の最大15倍になりました。関連するえさを使った大きな実験では、冬に<ruby>群<rt>む</rt></ruby>れが失われる<ruby>割合<rt>わりあい</rt></ruby>もほぼ半分になりました。\nミツバチは野菜や果物の<ruby>受粉<rt>じゅふん</rt></ruby>を助け、<ruby>農業<rt>のうぎょう</rt></ruby>を支えています。花が少ない時期でも不足する<ruby>栄養<rt>えいよう</rt></ruby>を<ruby>補<rt>おぎな</rt></ruby>えれば、<ruby>巣箱<rt>すばこ</rt></ruby>を守る新しい方法になります。次は、広い場所で長く使っても安全で効果があるか、さらに確かめることが大切です。",
+   "words": [
+    {
+     "t": "花粉",
+     "r": "かふん",
+     "m": "花のおしべで作られる粉。ミツバチの大切な食べ物になる。"
+    },
+    {
+     "t": "酵母",
+     "r": "こうぼ",
+     "m": "パンやお酒作りにも使われる、目に見えないほど小さい生き物。"
+    },
+    {
+     "t": "受粉",
+     "r": "じゅふん",
+     "m": "花粉がめしべにつくこと。実や種ができるきっかけになる。"
+    }
+   ],
+   "date": "2026-12-21T00:00:00+09:00",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "image": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp"
+  },
+  {
+   "corner": "insect",
+   "title": "インドの森で大あごのアリの新種2つが見つかる",
+   "titleRuby": "インドの森で大あごのアリの新種2つが見つかる",
+   "lead": "インド北東部の森で、大きなあごをすばやく閉じて獲物を捕るアリの新種が2つ見つかりました。",
+   "summary": "インド北東部の森で、大きなあごをすばやく<ruby>閉<rt>と</rt></ruby>じて<ruby>獲物<rt>えもの</rt></ruby>を<ruby>捕<rt>と</rt></ruby>るアリの新種が2つ見つかりました。ミゾラム州で見つかったアリは体長が最大8ミリほどで、赤茶色の体と、あごの内側の小さな歯が<ruby>特徴<rt>とくちょう</rt></ruby>です。シッキム州で見つかったもう1つは、あごの内側に歯がなく、つるつるとしています。\n研究チームは、地面に<ruby>埋<rt>う</rt></ruby>めたわなや手での採集で<ruby>標本<rt>ひょうほん</rt></ruby>を集め、<ruby>顕微鏡<rt>けんびきょう</rt></ruby>で体の細部を比べました。1つは小川のそばの<ruby>湿<rt>しめ</rt></ruby>った<ruby>落葉<rt>おちば</rt></ruby>や、<ruby>腐<rt>くさ</rt></ruby>った<ruby>丸太<rt>まるた</rt></ruby>の中にいました。もう1つは、<ruby>湿<rt>しめ</rt></ruby>った<ruby>斜面<rt>しゃめん</rt></ruby>の石の下で見つかりました。インドで初めて記録された別のアリも、同じ調査で<ruby>確認<rt>かくにん</rt></ruby>されました。\nヒマラヤの東側から東南アジアへつながるこの<ruby>地域<rt>ちいき</rt></ruby>は、生き物の種類が多い場所です。名前の付いていないアリがまだいることは、森の<ruby>標本<rt>ひょうほん</rt></ruby>を<ruby>丁寧<rt>ていねい</rt></ruby>に調べる大切さを示しています。新種の<ruby>暮<rt>く</rt></ruby>らしが分かれば、森を守る計画にも役立ちます。",
+   "words": [
+    {
+     "t": "新種",
+     "r": "しんしゅ",
+     "m": "科学の世界で新しく名前が付けられた生き物の種類。"
+    },
+    {
+     "t": "標本",
+     "r": "ひょうほん",
+     "m": "調べたり比べたりするために保存した生き物やその一部。"
+    },
+    {
+     "t": "顕微鏡",
+     "r": "けんびきょう",
+     "m": "小さいものを大きく見せて観察する道具。"
+    }
+   ],
+   "date": "2026-12-15T00:00:00+09:00",
+   "source": "Research Matters",
+   "url": "https://researchmatters.in/news/two-new-trap-jaw-ant-species-discovered-from-sikkim-and-mizoram",
+   "image": "https://researchmatters.in/tenancy/assets/uploads/2026/12/1797276592_UntitledDesign3.webp"
+  },
+  {
+   "corner": "insect",
+   "title": "ミツバチのおなかの細菌と寿命の関係",
+   "titleRuby": "ミツバチのおなかの<ruby>細菌<rt>さいきん</rt></ruby>と<ruby>寿命<rt>じゅみょう</rt></ruby>の<ruby>関係<rt>かんけい</rt></ruby>",
+   "lead": "産業技術総合研究所のチームは、ミツバチのおなかにいる5種類の主な腸内細菌について、組み合わせを変えて寿命を調べました。",
+   "summary": "産業技術総合研究所のチームは、ミツバチのおなかにいる5種類の主な<ruby>腸内<rt>ちょうない</rt></ruby><ruby>細菌<rt>さいきん</rt></ruby>について、組み合わせを変えて<ruby>寿命<rt>じゅみょう</rt></ruby>を調べました。<ruby>細菌<rt>さいきん</rt></ruby>を持たない場合から5種類すべてを持つ場合まで33通りを作り、合計660<ruby>匹<rt>ひき</rt></ruby>を1<ruby>匹<rt>ひき</rt></ruby>ずつ育てました。\n結果は予想と<ruby>違<rt>ちが</rt></ruby>い、<ruby>細菌<rt>さいきん</rt></ruby>を持つミツバチの多くは、持たないものより<ruby>寿命<rt>じゅみょう</rt></ruby>が短くなりました。ただし、これはえさが十分で病気の心配がない場所での実験です。自然では<ruby>細菌<rt>さいきん</rt></ruby>が消化を助けたり病気から守ったりするので、<ruby>細菌<rt>さいきん</rt></ruby>が悪いという意味ではありません。2種類や4種類では<ruby>寿命<rt>じゅみょう</rt></ruby>を<ruby>延<rt>の</rt></ruby>ばす方向、3種類や5種類では<ruby>縮<rt>ちぢ</rt></ruby>める方向に働く規則も見つかりました。\nこの規則は、<ruby>細菌<rt>さいきん</rt></ruby>同士が食べ物をめぐって競争することで説明できました。よい組み合わせを<ruby>探<rt>さが</rt></ruby>せば、ミツバチの健康や<ruby>養蜂<rt>ようほう</rt></ruby>を安定させる技術につながります。人のおなかの<ruby>細菌<rt>さいきん</rt></ruby>を理解する手がかりにもなる研究です。",
+   "words": [
+    {
+     "t": "腸内細菌",
+     "r": "ちょうないさいきん",
+     "m": "腸の中にすむ細菌。消化や健康に関係する。"
+    },
+    {
+     "t": "寿命",
+     "r": "じゅみょう",
+     "m": "生き物が生きる長さ。"
+    },
+    {
+     "t": "養蜂",
+     "r": "ようほう",
+     "m": "ミツバチを育てて、はちみつなどを取る仕事。"
+    }
+   ],
+   "date": "2026-12-15T00:00:00+09:00",
+   "source": "産業技術総合研究所",
+   "url": "https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261215_3/pr20261215_3.html",
+   "image": "https://www.aist.go.jp/Portals/0/resource_images/aist_j/press_release/pr2026/pr20261215_3/fig.jpg"
+  },
+  {
+   "corner": "insect",
+   "title": "ハチの巣の材料は土の中で分解する",
+   "titleRuby": "ハチの<ruby>巣<rt>す</rt></ruby>の<ruby>材料<rt>ざいりょう</rt></ruby>は土の中で<ruby>分解<rt>ぶんかい</rt></ruby>する",
+   "lead": "アメリカのミネソタ大学などのチームは、セロファンハナバチが巣の内側に塗る材料を調べました。",
+   "summary": "アメリカのミネソタ大学などのチームは、セロファンハナバチが<ruby>巣<rt>す</rt></ruby>の内側に<ruby>塗<rt>ぬ</rt></ruby>る<ruby>材料<rt>ざいりょう</rt></ruby>を調べました。この<ruby>材料<rt>ざいりょう</rt></ruby>は、プラスチックの一種であるポリエチレンに似た成分が主で、<ruby>結晶<rt>けっしょう</rt></ruby>の<ruby>割合<rt>わりあい</rt></ruby>は約60パーセント、<ruby>融点<rt>ゆうてん</rt></ruby>は約75度でした。強くて水をはじく性質を持っています。\nところが土の中に置くと、<ruby>材料<rt>ざいりょう</rt></ruby>は少しずつ<ruby>分解<rt>ぶんかい</rt></ruby>しました。主成分の<ruby>割合<rt>わりあい</rt></ruby>は、集めた直後の約73パーセントから、4か月後には約40パーセントに減りました。11か月後には、もろくなっていました。<ruby>材料<rt>ざいりょう</rt></ruby>の中にある<ruby>酵素<rt>こうそ</rt></ruby>の働きが、<ruby>分解<rt>ぶんかい</rt></ruby>を助けている可能性があります。\nポリエチレンは便利ですが、自然の中で長く残ることが問題になっています。ハチの<ruby>巣<rt>す</rt></ruby>のように、使う間は強く、役目が終われば土で<ruby>分解<rt>ぶんかい</rt></ruby>する<ruby>材料<rt>ざいりょう</rt></ruby>を作れれば、<ruby>包装<rt>ほうそう</rt></ruby>や<ruby>農業<rt>のうぎょう</rt></ruby>用のシートなどに役立ちます。ただし、同じ性能の人工<ruby>材料<rt>ざいりょう</rt></ruby>はまだ作られていません。",
+   "words": [
+    {
+     "t": "分解",
+     "r": "ぶんかい",
+     "m": "ものが細かく分かれて、別のものに変わること。"
+    },
+    {
+     "t": "酵素",
+     "r": "こうそ",
+     "m": "生き物の中で化学反応を進める物質。"
+    },
+    {
+     "t": "結晶",
+     "r": "けっしょう",
+     "m": "原子や分子が規則正しく並んだ固体の状態。"
+    }
+   ],
+   "date": "2026-12-14T00:00:00+09:00",
+   "source": "テック・アイ技術情報研究所",
+   "url": "https://tiisys.com/blog/2026/12/14/post-217277/",
+   "image": ""
+  }
+ ],
+ "quiz": [
+  {
+   "q": "月の<ruby>無人機<rt>むじんき</rt></ruby>がプロペラではなく「<ruby>跳<rt>と</rt></ruby>ぶ」ように動くのはなぜですか。",
+   "choices": [
+    "月には空気がほとんどなく、プロペラが空気を<ruby>押<rt>お</rt></ruby>せないから",
+    "月の重力が強すぎるから",
+    "プロペラの音で氷がとけるから",
+    "電池を節約するため"
+   ],
+   "answer": 0,
+   "explain": "プロペラは空気を<ruby>押<rt>お</rt></ruby>して進みます。月には空気がほとんどないので、小さなロケットエンジンで<ruby>跳<rt>と</rt></ruby>ぶように移動します。"
+  },
+  {
+   "q": "月の南極の近くで、<ruby>無人機<rt>むじんき</rt></ruby>が氷を<ruby>探<rt>さが</rt></ruby>すのはなぜですか。",
+   "choices": [
+    "南極は月で一番<ruby>暖<rt>あたた</rt></ruby>かいから",
+    "太陽の光が当たらない場所に氷が残っていると考えられているから",
+    "氷が光って見えやすいから",
+    "地球から一番近いから"
+   ],
+   "answer": 1,
+   "explain": "光が当たらない場所はとても冷たいので、水の氷が長い間残っていると考えられています。"
+  },
+  {
+   "q": "2027年1月から始まる防衛のための所得税で、当分の間、<ruby>払<rt>はら</rt></ruby>う金額が変わらないのはなぜですか。",
+   "choices": [
+    "税金が全員<ruby>免除<rt>めんじょ</rt></ruby>されるから",
+    "給料が上がるから",
+    "復興のための税金が同じ分だけ下がるから",
+    "税金を<ruby>払<rt>はら</rt></ruby>う人が減るから"
+   ],
+   "answer": 2,
+   "explain": "防衛のための税金が1パーセント上乗せされる一方、復興のための税金が同じ分下がるので、合計は変わりません。"
+  },
+  {
+   "q": "会社員と、個人で商売をする人では、所得税の<ruby>納<rt>おさ</rt></ruby>め方がどう<ruby>違<rt>ちが</rt></ruby>いますか。",
+   "choices": [
+    "どちらもお店で<ruby>払<rt>はら</rt></ruby>う",
+    "個人の人は<ruby>納<rt>おさ</rt></ruby>めなくてよい",
+    "会社員は確定申告、個人の人は給料から",
+    "会社員は給料から引かれ、個人の人は確定申告で<ruby>納<rt>おさ</rt></ruby>める"
+   ],
+   "answer": 3,
+   "explain": "会社員は給料から天引きされ、個人で商売をする人は1年分の<ruby>収入<rt>しゅうにゅう</rt></ruby>を申告する確定申告で<ruby>納<rt>おさ</rt></ruby>めます。"
+  },
+  {
+   "q": "ジュゴンが「<ruby>哺乳類<rt>ほにゅうるい</rt></ruby>」と言える理由はどれですか。",
+   "choices": [
+    "子に<ruby>乳<rt>ちち</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えて育てるから",
+    "海で泳ぐから",
+    "<ruby>牙<rt>きば</rt></ruby>があるから",
+    "海草を食べるから"
+   ],
+   "answer": 0,
+   "explain": "<ruby>哺乳類<rt>ほにゅうるい</rt></ruby>は、子に<ruby>乳<rt>ちち</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えて育てる動物の仲間です。ジュゴンは海に住みますが魚ではありません。"
+  },
+  {
+   "q": "セレナ（<ruby>雌<rt>めす</rt></ruby>のジュゴン）の<ruby>牙<rt>きば</rt></ruby>が見えないのはなぜですか。",
+   "choices": [
+    "<ruby>牙<rt>きば</rt></ruby>が折れてしまったから",
+    "<ruby>雌<rt>めす</rt></ruby>の<ruby>牙<rt>きば</rt></ruby>は<ruby>歯茎<rt>はぐき</rt></ruby>の中に<ruby>埋<rt>う</rt></ruby>まっているから",
+    "<ruby>牙<rt>きば</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>いたから",
+    "まだ子どもだから"
+   ],
+   "answer": 1,
+   "explain": "<ruby>雄<rt>おす</rt></ruby>の<ruby>牙<rt>きば</rt></ruby>は口から少しはみ出しますが、<ruby>雌<rt>めす</rt></ruby>の<ruby>牙<rt>きば</rt></ruby>は<ruby>歯茎<rt>はぐき</rt></ruby>の中に<ruby>埋<rt>う</rt></ruby>まっているため見えません。"
+  },
+  {
+   "q": "日<ruby>韓<rt>かん</rt></ruby>の<ruby>首脳<rt>しゅのう</rt></ruby>が<ruby>温泉<rt>おんせん</rt></ruby>地や<ruby>恐竜<rt>きょうりゅう</rt></ruby>博物館を<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>訪<rt>おとず</rt></ruby>れることのねらいは何ですか。",
+   "choices": [
+    "旅行を楽しむためだけ",
+    "博物館の入場料を上げるため",
+    "顔を合わせて話し、国の関係を安定させるため",
+    "<ruby>温泉<rt>おんせん</rt></ruby>の<ruby>宣伝<rt>せんでん</rt></ruby>のためだけ"
+   ],
+   "answer": 2,
+   "explain": "日本と<ruby>韓国<rt>かんこく</rt></ruby>は貿易や<ruby>安全保障<rt>あんぜんほしょう</rt></ruby>で協力する<ruby>隣国<rt>りんごく</rt></ruby>です。<ruby>首脳<rt>しゅのう</rt></ruby>同士が会うことで関係を安定させるねらいがあります。"
+  },
+  {
+   "q": "「<ruby>三権<rt>さんけん</rt></ruby>分立」で分けられる3つの力の組み合わせはどれですか。",
+   "choices": [
+    "国・県・市",
+    "首相・大臣・議員",
+    "<ruby>警察<rt>けいさつ</rt></ruby>・消防・自衛隊",
+    "国会・<ruby>内閣<rt>ないかく</rt></ruby>・<ruby>裁判<rt>さいばん</rt></ruby>所（立法・行政・司法）"
+   ],
+   "answer": 3,
+   "explain": "<ruby>法律<rt>ほうりつ</rt></ruby>を作る立法、政治を行う行政、<ruby>裁判<rt>さいばん</rt></ruby>をする司法を分けて、<ruby>権力<rt>けんりょく</rt></ruby>が一つに集まらないようにします。"
+  },
+  {
+   "q": "日経平均<ruby>株価<rt>かぶか</rt></ruby>は、何をもとに計算される指数ですか。",
+   "choices": [
+    "日本を代表する225の会社の<ruby>株価<rt>かぶか</rt></ruby>",
+    "日本中の会社の数",
+    "円とドルの<ruby>交換<rt>こうかん</rt></ruby>レート",
+    "米の<ruby>値段<rt>ねだん</rt></ruby>"
+   ],
+   "answer": 0,
+   "explain": "日経平均<ruby>株価<rt>かぶか</rt></ruby>は、日本を代表する225社の<ruby>株価<rt>かぶか</rt></ruby>をもとに計算され、市場全体の動きを表します。"
+  },
+  {
+   "q": "「東証プライム市場の<ruby>銘柄<rt>めいがら</rt></ruby>の約7<ruby>割<rt>わり</rt></ruby>が上がった」とは、どういう意味ですか。",
+   "choices": [
+    "<ruby>株価<rt>かぶか</rt></ruby>が7倍になった",
+    "10のうち約7つの会社の<ruby>株<rt>かぶ</rt></ruby>が<ruby>値上<rt>ねあ</rt></ruby>がりした",
+    "7<ruby>割<rt>わり</rt></ruby>の会社が<ruby>倒産<rt>とうさん</rt></ruby>した",
+    "取引が7時間続いた"
+   ],
+   "answer": 1,
+   "explain": "約7<ruby>割<rt>わり</rt></ruby>は、全体のおよそ70パーセントという意味です。多くの会社の<ruby>株<rt>かぶ</rt></ruby>が上がりました。"
+  },
+  {
+   "q": "ホームドアの設置が進みにくい理由として、記事にないものはどれですか。",
+   "choices": [
+    "1駅で数億円から十数億円かかる",
+    "工事は夜の短い時間しかできない",
+    "ホームドアが重すぎて電車が止まる",
+    "車両ごとにドアの位置が<ruby>違<rt>ちが</rt></ruby>う"
+   ],
+   "answer": 2,
+   "explain": "費用の高さ、夜だけの工事、ドア位置の<ruby>違<rt>ちが</rt></ruby>いが課題です。電車が止まるという話はありません。"
+  },
+  {
+   "q": "性能の高い半導体の輸出にルールがあるのはなぜですか。",
+   "choices": [
+    "重くて運べないから",
+    "<ruby>値段<rt>ねだん</rt></ruby>が高すぎるから",
+    "<ruby>壊<rt>こわ</rt></ruby>れやすいから",
+    "軍事にも使えるおそれがあるから"
+   ],
+   "answer": 3,
+   "explain": "<ruby>先端<rt>せんたん</rt></ruby>の半導体は人工知能の計算に使え、軍事利用のおそれもあるため、輸出のルールが決められています。"
+  },
+  {
+   "q": "<ruby>釧路<rt>くしろ</rt></ruby>港の<ruby>水揚<rt>みずあ</rt></ruby>げが大きく減った一番の理由は何ですか。",
+   "choices": [
+    "主力のマイワシがまったく取れなかったから",
+    "港が<ruby>閉鎖<rt>へいさ</rt></ruby>されたから",
+    "船が減ったから",
+    "魚の<ruby>値段<rt>ねだん</rt></ruby>が下がったから"
+   ],
+   "answer": 0,
+   "explain": "昨年10万トン以上あったマイワシが取れず、サンマも78パーセント減りました。"
+  },
+  {
+   "q": "魚の量が大きく減ったのに、<ruby>水揚<rt>みずあ</rt></ruby>げの金額が量ほど減らなかったのはなぜですか。",
+   "choices": [
+    "<ruby>補助金<rt>ほじょきん</rt></ruby>が出たから",
+    "魚の<ruby>値段<rt>ねだん</rt></ruby>が上がったから",
+    "計算を間<ruby>違<rt>ちが</rt></ruby>えたから",
+    "外国から魚を買ったから"
+   ],
+   "answer": 1,
+   "explain": "量が減っても1<ruby>匹<rt>ひき</rt></ruby>あたりの<ruby>値段<rt>ねだん</rt></ruby>が上がれば、金額の減り方は小さくなります。"
+  },
+  {
+   "q": "<ruby>宇宙<rt>うちゅう</rt></ruby>ステーションで、正常に動くもう一つの<ruby>冷却<rt>れいきゃく</rt></ruby>ポンプがあるのに<ruby>交換<rt>こうかん</rt></ruby>したのはなぜですか。",
+   "choices": [
+    "古いポンプを記念にするため",
+    "作業の練習のため",
+    "予備の仕組みを保ち、安全を守るため",
+    "ポンプが多すぎたから"
+   ],
+   "answer": 2,
+   "explain": "<ruby>宇宙<rt>うちゅう</rt></ruby>では<ruby>故障<rt>こしょう</rt></ruby>に備えて二重の仕組みを用意することが、安全を守る基本になっています。"
+  },
+  {
+   "q": "国連の<ruby>安全保障<rt>あんぜんほしょう</rt></ruby>理事会で、決議がまとまらないことがあるのはなぜですか。",
+   "choices": [
+    "参加する国が15もあるから",
+    "会合が夜中だから",
+    "<ruby>通訳<rt>つうやく</rt></ruby>が足りないから",
+    "常任理事国が<ruby>拒否権<rt>きょひけん</rt></ruby>を持つから"
+   ],
+   "answer": 3,
+   "explain": "アメリカなど常任理事国は、決議を止める<ruby>拒否権<rt>きょひけん</rt></ruby>を持っています。"
+  },
+  {
+   "q": "コウイカの研究で「性格」と<ruby>呼<rt>よ</rt></ruby>ばれたのは、どんな<ruby>違<rt>ちが</rt></ruby>いですか。",
+   "choices": [
+    "同じ個体にくり返し表れる、<ruby>模様<rt>もよう</rt></ruby>の出し方の<ruby>違<rt>ちが</rt></ruby>い",
+    "体の色の<ruby>違<rt>ちが</rt></ruby>い",
+    "泳ぐ速さの<ruby>違<rt>ちが</rt></ruby>い",
+    "大きさの<ruby>違<rt>ちが</rt></ruby>い"
+   ],
+   "answer": 0,
+   "explain": "遠くで<ruby>模様<rt>もよう</rt></ruby>を出す個体はくり返し遠くで出すなど、同じ個体にくり返し表れる<ruby>違<rt>ちが</rt></ruby>いを性格と<ruby>呼<rt>よ</rt></ruby>びます。"
+  },
+  {
+   "q": "レーザー高度計は、どうやって<ruby>距離<rt>きょり</rt></ruby>を測りますか。",
+   "choices": [
+    "音の大きさで測る",
+    "光が<ruby>戻<rt>もど</rt></ruby>ってくるまでの時間を測る",
+    "写真の明るさで測る",
+    "重さの変化で測る"
+   ],
+   "answer": 1,
+   "explain": "光を<ruby>発射<rt>はっしゃ</rt></ruby>して<ruby>戻<rt>もど</rt></ruby>るまでの時間を正確に測ると、<ruby>距離<rt>きょり</rt></ruby>が分かります。光の速さは一定だからです。"
+  },
+  {
+   "q": "コメの<ruby>値段<rt>ねだん</rt></ruby>が4416円から2727円になったのは、約何<ruby>割<rt>わり</rt></ruby>下がったことになりますか。",
+   "choices": [
+    "約1<ruby>割<rt>わり</rt></ruby>",
+    "約7<ruby>割<rt>わり</rt></ruby>",
+    "約4<ruby>割<rt>わり</rt></ruby>",
+    "約9<ruby>割<rt>わり</rt></ruby>"
+   ],
+   "answer": 2,
+   "explain": "下がった分は約1689円で、元の4416円の約38パーセント、つまり約4<ruby>割<rt>わり</rt></ruby>です。物の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>欲<rt>ほ</rt></ruby>しい量と売られる量のバランスで決まります。"
+  },
+  {
+   "q": "自民<ruby>党<rt>とう</rt></ruby>の<ruby>総裁選<rt>そうさいせん</rt></ruby>で、18<ruby>歳<rt>さい</rt></ruby>がすぐ投票できない問題があったのはなぜですか。",
+   "choices": [
+    "18<ruby>歳<rt>さい</rt></ruby>は入<ruby>党<rt>とう</rt></ruby>できないから",
+    "投票所が遠いから",
+    "<ruby>総裁選<rt>そうさいせん</rt></ruby>が4年に1度だから",
+    "<ruby>党員<rt>とういん</rt></ruby>になって2年分の<ruby>党費<rt>とうひ</rt></ruby>を<ruby>払<rt>はら</rt></ruby>わないと投票できない規則だったから"
+   ],
+   "answer": 3,
+   "explain": "18<ruby>歳<rt>さい</rt></ruby>で入<ruby>党<rt>とう</rt></ruby>しても2年分の<ruby>党費<rt>とうひ</rt></ruby>が必要で、投票は20<ruby>歳<rt>さい</rt></ruby>からになってしまうため、規則の改正が求められました。"
+  },
+  {
+   "q": "「<span class=\"noread\">弾劾</span>」の読み方はどれですか。",
+   "choices": [
+    "だんがい",
+    "たんがい",
+    "だんかい",
+    "はんがい"
+   ],
+   "answer": 0,
+   "explain": "<ruby>弾劾<rt>だんがい</rt></ruby>（だんがい）は、大切な役職の人を辞めさせるための手続きです。"
+  },
+  {
+   "q": "「<span class=\"noread\">奉納</span>」の読み方はどれですか。",
+   "choices": [
+    "ぼうのう",
+    "ほうのう",
+    "ほうとう",
+    "ふうのう"
+   ],
+   "answer": 1,
+   "explain": "<ruby>奉納<rt>ほうのう</rt></ruby>（ほうのう）は、神社などに物を<ruby>納<rt>おさ</rt></ruby>めることです。<ruby>絵馬<rt>えま</rt></ruby>を<ruby>奉納<rt>ほうのう</rt></ruby>しました。"
+  },
+  {
+   "q": "「<span class=\"noread\">哺乳類</span>」の読み方はどれですか。",
+   "choices": [
+    "ぼにゅうるい",
+    "ほゆうるい",
+    "ほにゅうるい",
+    "ほうにゅうるい"
+   ],
+   "answer": 2,
+   "explain": "<ruby>哺乳類<rt>ほにゅうるい</rt></ruby>（ほにゅうるい）は、子に<ruby>乳<rt>ちち</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えて育てる動物の仲間です。"
+  },
+  {
+   "q": "「<span class=\"noread\">拒否権</span>」の読み方はどれですか。",
+   "choices": [
+    "きょふけん",
+    "こひけん",
+    "きょひけい",
+    "きょひけん"
+   ],
+   "answer": 3,
+   "explain": "<ruby>拒否権<rt>きょひけん</rt></ruby>（きょひけん）は、決議を止めることができる強い<ruby>権限<rt>けんげん</rt></ruby>です。"
+  },
+  {
+   "q": "「<span class=\"noread\">水揚げ</span>」の読み方はどれですか。",
+   "choices": [
+    "みずあげ",
+    "すいあげ",
+    "みずよう",
+    "すいよう"
+   ],
+   "answer": 0,
+   "explain": "<ruby>水揚<rt>みずあ</rt></ruby>げ（みずあげ）は、取れた魚を港に上げることです。"
+  },
+  {
+   "q": "「<ruby>所得税<rt>しょとくぜい</rt></ruby>」の意味はどれですか。",
+   "choices": [
+    "土地を売ったときの税金",
+    "働いて得た<ruby>収入<rt>しゅうにゅう</rt></ruby>などにかかる税金",
+    "買い物のときの税金",
+    "車を持つ人の税金"
+   ],
+   "answer": 1,
+   "explain": "所得税は、働いて得た<ruby>収入<rt>しゅうにゅう</rt></ruby>などにかかる税金です。"
+  },
+  {
+   "q": "「<ruby>三権分立<rt>さんけんぶんりつ</rt></ruby>」の意味はどれですか。",
+   "choices": [
+    "3つの国が協力すること",
+    "選挙を3回行うこと",
+    "立法・行政・司法を分けて<ruby>権力<rt>けんりょく</rt></ruby>の集中を防ぐ仕組み",
+    "大臣を3人置くこと"
+   ],
+   "answer": 2,
+   "explain": "<ruby>三権<rt>さんけん</rt></ruby>分立は、政治と<ruby>裁判<rt>さいばん</rt></ruby>などが<ruby>干渉<rt>かんしょう</rt></ruby>し合わないようにする基本の仕組みです。"
+  },
+  {
+   "q": "「<ruby>指数<rt>しすう</rt></ruby>」の意味はどれですか。",
+   "choices": [
+    "指の数",
+    "会社の名前",
+    "お金の単位",
+    "全体の動きを表すための数字"
+   ],
+   "answer": 3,
+   "explain": "日経平均<ruby>株価<rt>かぶか</rt></ruby>は、225社の<ruby>株価<rt>かぶか</rt></ruby>をもとに全体の動きを表す指数です。"
+  },
+  {
+   "q": "「<ruby>養殖<rt>ようしょく</rt></ruby>」の意味はどれですか。",
+   "choices": [
+    "魚や貝を育てて増やすこと",
+    "海で魚を取ること",
+    "魚を<ruby>冷凍<rt>れいとう</rt></ruby>すること",
+    "港を大きくすること"
+   ],
+   "answer": 0,
+   "explain": "<ruby>釧路<rt>くしろ</rt></ruby>市はサーモンの<ruby>養殖<rt>ようしょく</rt></ruby>など、育てる漁業にも力を入れたいとしています。"
+  },
+  {
+   "q": "「<ruby>衛星<rt>えいせい</rt></ruby>」の意味はどれですか。",
+   "choices": [
+    "太陽の周りを回る星",
+    "<ruby>惑星<rt>わくせい</rt></ruby>の周りを回る天体",
+    "流れ星",
+    "月明かり"
+   ],
+   "answer": 1,
+   "explain": "フォボスとダイモスは、火星の周りを回る衛星です。月は地球の衛星です。"
+  }
+ ]
 }
